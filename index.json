@@ -3,8 +3,8 @@
  "description": "مكتبة عربية: علوم أخرى (طب وفلك وفلسفة واقتصاد وغيرها) - نصوص UTF-8",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدستابات. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 1855,
- "total_bytes": 1140991509,
+ "total_books": 1964,
+ "total_bytes": 1169398089,
  "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 636,
@@ -12,8 +12,8 @@
  "sections": [
   {
    "name": "_",
-   "books": 600,
-   "bytes": 372235347,
+   "books": 680,
+   "bytes": 376226247,
    "files": [
     {
      "title": "0",
@@ -232,6 +232,78 @@
      "path": "_/01-18-29824.txt"
     },
     {
+     "title": "01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 445289,
+     "bytes": 769981,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-35455.txt"
+    },
+    {
+     "title": "01 العقيدة الإسلامية وأثرها على الفرد والمجتمع",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 3979,
+     "bytes": 6926,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-alaqyda-alislamya-wathrha-ala-alfrd-walmjtma-34655.txt"
+    },
+    {
+     "title": "01 الإتقان سبيل الأمم المتحضرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 11692,
+     "bytes": 20776,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-alitqan-sbyl-alamm-almthdra-34361.txt"
+    },
+    {
+     "title": "01 من خصائص الشّريعة الإسلاميّة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 4418,
+     "bytes": 7691,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-mn-khsas-alshryaa-alislamya-34656.txt"
+    },
+    {
+     "title": "01 قيمة العلم والعلماء",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 6684,
+     "bytes": 11734,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-qyma-alalm-walalma-34654.txt"
+    },
+    {
+     "title": "( 01) تأمّلات في سورة التّكاثر لإرشاد الحائر عمّا شغل الناس عن الله واليوم الآخِ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 10072,
+     "bytes": 18052,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-tamlat-fy-swra-altkathr-lirshad-alhar-ama-shghl-alnas-an-34567.txt"
+    },
+    {
      "title": "010201 - كتاب اصول الفلسفة",
      "author": "واصف، امين",
      "year": "1921",
@@ -328,6 +400,18 @@
      "path": "_/016971-mdhahb-flsfya-w-qamws-mstlhat-21878.txt"
     },
     {
+     "title": "017 حينمـا تنهض الـهمم الـمعتنقة لـمبادئ الإسلام",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2341,
+     "bytes": 4165,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/017-hynma-tnhd-alhmm-almatnqa-lmbad-alislam-34560.txt"
+    },
+    {
      "title": "017166_فى_النفس_و_العقل_لفلاسفة_الاغريق_و_الاسلام",
      "author": "قاسم، محمود",
      "year": "1900",
@@ -410,6 +494,18 @@
      "section": "علوم أخرى",
      "collection": "library-part3",
      "path": "_/017946-rsal-akhwan-alsfa-w-khlan-alwfa-21752.txt"
+    },
+    {
+     "title": "018 كيف نفوز بأنواع النّجاح؟",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2311,
+     "bytes": 4105,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/018-kyf-nfwz-banwaa-alnjah-34561.txt"
     },
     {
      "title": "018068_شرح_الخبيصى_على_متن_تهذيب_المنطق",
@@ -592,6 +688,30 @@
      "path": "_/018755-mdkhl-lqraa-aflatwn-21762.txt"
     },
     {
+     "title": "019 العزّ والشّرف في الـمحافظة على مبادئ الدين",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2451,
+     "bytes": 4358,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/019-alaz-walshrf-fy-almhafza-ala-mbad-aldyn-34562.txt"
+    },
+    {
+     "title": "0190 محاورات كونفوشيوس",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 223444,
+     "bytes": 390168,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/0190-mhawrat-kwnfwshyws-35363.txt"
+    },
+    {
      "title": "019523 - علم الكلام و بعض مشكلاته",
      "author": "التفتازاني، أبو الوفا الغنيمي",
      "year": "1900",
@@ -602,6 +722,114 @@
      "section": "علوم أخرى",
      "collection": "library-part3",
      "path": "_/019523-alm-alklam-w-bad-mshklath-21763.txt"
+    },
+    {
+     "title": "02 8643",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 726426,
+     "bytes": 1255747,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-8643-35576.txt"
+    },
+    {
+     "title": "02 القرآن الكريم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 4680,
+     "bytes": 8085,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-alqran-alkrym-35673.txt"
+    },
+    {
+     "title": "02 مدخل علم التفسير",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 4682,
+     "bytes": 8162,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-mdkhl-alm-altfsyr-35675.txt"
+    },
+    {
+     "title": "( 02) تأمّلات في سورة التّكاثر لإرشاد الحائر قبل الحلول في المقابر وما يتبعها من",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 11780,
+     "bytes": 20054,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-tamlat-fy-swra-altkathr-lirshad-alhar-qbl-alhlwl-fy-almqa-35648.txt"
+    },
+    {
+     "title": "02 وسائل القرآن الكريم في تثبيت العقيدة الإسلامية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 5736,
+     "bytes": 9883,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-wsal-alqran-alkrym-fy-tthbyt-alaqyda-alislamya-35674.txt"
+    },
+    {
+     "title": "020 كونوا مثالا في نظامكم وحسن سلوككم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2611,
+     "bytes": 4593,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/020-kwnwa-mthala-fy-nzamkm-whsn-slwkkm-34563.txt"
+    },
+    {
+     "title": "021 في استقبال عام هجري جديد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2458,
+     "bytes": 4379,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/021-fy-astqbal-aam-hjry-jdyd-34564.txt"
+    },
+    {
+     "title": "022 لنخض الـميادين الّتي سلكتها الأمم لبناء مستقبلها",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2442,
+     "bytes": 4357,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/022-lnkhd-almyadyn-alty-slktha-alamm-lbna-mstqblha-34565.txt"
+    },
+    {
+     "title": "0221",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 88811,
+     "bytes": 155794,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/0221-34658.txt"
     },
     {
      "title": "022455 - اسس الفلسفة والمذهب الواقعى",
@@ -628,6 +856,42 @@
      "path": "_/022497-ahlam-alflasfa-21883.txt"
     },
     {
+     "title": "023 الاختيار الذي نريده",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1957,
+     "bytes": 3470,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/023-alakhtyar-aldhy-nrydh-34566.txt"
+    },
+    {
+     "title": "024 شعوب الدّنيا في دهشة إلى ما يجري على قطركم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2659,
+     "bytes": 4719,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/024-shawb-aldnya-fy-dhsha-ila-ma-yjry-ala-qtrkm-35642.txt"
+    },
+    {
+     "title": "025 لا نمثّل الإسلام إلّا بإخضاع الدّنيا لنفوذنا",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2516,
+     "bytes": 4498,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/025-la-nmthl-alislam-ila-bikhdaa-aldnya-lnfwdhna-35643.txt"
+    },
+    {
      "title": "025856 - السيرة النبوية",
      "author": "السقا، مصطفى",
      "year": "1900",
@@ -638,6 +902,30 @@
      "section": "علوم أخرى",
      "collection": "library-part4",
      "path": "_/025856-alsyra-alnbwya-24395.txt"
+    },
+    {
+     "title": "026 الـخير يُـحلّق أمامكم ولكن لا ترضون اغتنامه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2266,
+     "bytes": 4033,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/026-alkhyr-yhlq-amamkm-wlkn-la-trdwn-aghtnamh-35644.txt"
+    },
+    {
+     "title": "027 هما طريقان. فمـاذا نختار؟",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2307,
+     "bytes": 4018,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/027-hma-tryqan-fmadha-nkhtar-35645.txt"
     },
     {
      "title": "027546 - فلاسفة وجوديون",
@@ -736,6 +1024,18 @@
      "path": "_/027969-mkhtar-rsal-jabr-bn-hyan-25234.txt"
     },
     {
+     "title": "028 الأعمـال النّاهضة لا تكفي من فرد واحد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2562,
+     "bytes": 4500,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/028-alaamal-alnahda-la-tkfy-mn-frd-wahd-35646.txt"
+    },
+    {
      "title": "028121 - هياكل النور",
      "author": "السهروردي، عمر بن محمد",
      "year": "1335",
@@ -820,6 +1120,126 @@
      "path": "_/028663-qada-alfkr-21771.txt"
     },
     {
+     "title": "029 تجارب الأيّام ستعلّمنا",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2248,
+     "bytes": 3978,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/029-tjarb-alayam-stalmna-35647.txt"
+    },
+    {
+     "title": "03 الإسلام والرسالات السماوية الدين عند الله الإسلام",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 3245,
+     "bytes": 5545,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03-alislam-walrsalat-alsmawya-aldyn-and-allh-alislam-37078.txt"
+    },
+    {
+     "title": "03 المدّ وأحكـــامه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 8708,
+     "bytes": 14863,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03-almd-wahkamh-37079.txt"
+    },
+    {
+     "title": "03 مقدّمة في علم التجويد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 5127,
+     "bytes": 8849,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03-mqdma-fy-alm-altjwyd-37077.txt"
+    },
+    {
+     "title": "030 في ذكرى المولد النبوي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2221,
+     "bytes": 3916,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/030-fy-dhkra-almwld-alnbwy-37025.txt"
+    },
+    {
+     "title": "031 استسلامك لـخاصّة نفسك لا يُنجيك",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2090,
+     "bytes": 3665,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/031-astslamk-lkhasa-nfsk-la-ynjyk-37026.txt"
+    },
+    {
+     "title": "032 كيف تنهزم عقيدتكم أمام الأشباح والـخيالات؟",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2526,
+     "bytes": 4467,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/032-kyf-tnhzm-aqydtkm-amam-alashbah-walkhyalat-37027.txt"
+    },
+    {
+     "title": "033 يـجب علينا أن نصحّح عقيدتنا",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2148,
+     "bytes": 3799,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/033-yjb-alyna-an-nshh-aqydtna-37028.txt"
+    },
+    {
+     "title": "034 الـحياةُ مبنيّة على الإيمـان القويّ والعمل الصّالح",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2382,
+     "bytes": 4231,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/034-alhyaa-mbnya-ala-aliyman-alqwy-walaml-alsalh-37029.txt"
+    },
+    {
+     "title": "035 الارتقاء موقوف على حسن السّعي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2138,
+     "bytes": 3776,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/035-alartqa-mwqwf-ala-hsn-alsay-37030.txt"
+    },
+    {
      "title": "035271 - صلة العلم بالمجتمع",
      "author": "كراوثر، ج. ج",
      "year": "1900",
@@ -832,6 +1252,30 @@
      "path": "_/035271-sla-alalm-balmjtma-25235.txt"
     },
     {
+     "title": "036 الطغيان يجلب أنواع الويلات",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2246,
+     "bytes": 3986,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/036-altghyan-yjlb-anwaa-alwylat-37031.txt"
+    },
+    {
+     "title": "037 التّفاني في سبيل إعلاء كلمة الإسلام أكبر فخر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2118,
+     "bytes": 3753,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/037-altfany-fy-sbyl-iala-klma-alislam-akbr-fkhr-37032.txt"
+    },
+    {
      "title": "037972 - الايديولوجية الالمانية",
      "author": "ماركس، كارل",
      "year": "1900",
@@ -842,6 +1286,30 @@
      "section": "علوم أخرى",
      "collection": "library-part3",
      "path": "_/037972-alaydywlwjya-alalmanya-21772.txt"
+    },
+    {
+     "title": "038 مكابدة الـحياة مِن أهمّ أسباب الفوز",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2124,
+     "bytes": 3778,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/038-mkabda-alhyaa-mn-ahm-asbab-alfwz-37033.txt"
+    },
+    {
+     "title": "039 الإنسان الـحقيقيّ يـحطّم قيود الذّلّ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1930,
+     "bytes": 3427,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/039-alinsan-alhqyqy-yhtm-qywd-aldhl-37034.txt"
     },
     {
      "title": "039186 - عمليات البنوك التجارية",
@@ -868,6 +1336,126 @@
      "path": "_/039194-andmaj-wkhskhsa-albnwk-24185.txt"
     },
     {
+     "title": "04",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 565652,
+     "bytes": 948045,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-38255.txt"
+    },
+    {
+     "title": "04 الفطرة الإنسانية في القرآن الكريم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2718,
+     "bytes": 4631,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-alftra-alinsanya-fy-alqran-alkrym-38356.txt"
+    },
+    {
+     "title": "04 الإسلام والرسالات السماوية من الرسالات السماوية المحرفة اليهودية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2151,
+     "bytes": 3713,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-alislam-walrsalat-alsmawya-mn-alrsalat-alsmawya-almhrfa-a-38355.txt"
+    },
+    {
+     "title": "04 حكم النون والميم الساكنتين",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 10056,
+     "bytes": 17305,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-hkm-alnwn-walmym-alsakntyn-38354.txt"
+    },
+    {
+     "title": "04 إعلاء الإسلام لقيمة العلم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 14688,
+     "bytes": 26195,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-iala-alislam-lqyma-alalm-38227.txt"
+    },
+    {
+     "title": "04 كزن ميرج كى شرعى و طبى حيثيت",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 26048,
+     "bytes": 43012,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-kzn-myrj-ka-shraa-w-tba-hythyt-39339.txt"
+    },
+    {
+     "title": "040 الأمانة الدّينيّة لا يتحمّلها إلّا أصحاب النّفوس الكبيرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2302,
+     "bytes": 4072,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/040-alamana-aldynya-la-ythmlha-ila-ashab-alnfws-alkbyra-38310.txt"
+    },
+    {
+     "title": "041 الدّنيا تعطي منافعها لـمن عرف مسالكها",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1901,
+     "bytes": 3367,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/041-aldnya-taty-mnafaha-lmn-arf-msalkha-38311.txt"
+    },
+    {
+     "title": "042 تعاونوا على رفع منار الـحقّ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1587,
+     "bytes": 2797,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/042-taawnwa-ala-rfa-mnar-alhq-38312.txt"
+    },
+    {
+     "title": "043 زنوا كلّ ما يدور حولكم بميزان العقل",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1569,
+     "bytes": 2768,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/043-znwa-kl-ma-ydwr-hwlkm-bmyzan-alaql-38313.txt"
+    },
+    {
      "title": "043672 - الامم الغنية والامم الفقيرة",
      "author": "عمر، حسين",
      "year": "1900",
@@ -878,6 +1466,18 @@
      "section": "علوم أخرى",
      "collection": "library-part4",
      "path": "_/043672-alamm-alghnya-walamm-alfqyra-24186.txt"
+    },
+    {
+     "title": "044 النّور الإلـهيّ يـهزّ الأرواح الطّاهرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1910,
+     "bytes": 3401,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/044-alnwr-alilhy-yhz-alarwah-altahra-38314.txt"
     },
     {
      "title": "044410_السياسة_الاستعمارية_بعد_الحرب_العالمية_الثانية",
@@ -904,6 +1504,30 @@
      "path": "_/044951-ktab-flsfa-alqada-alfadl-ahmd-bn-ahmd-bn-rshd-a-awl-f-21773.txt"
     },
     {
+     "title": "045 أهمّيّة التّمسّك بالآداب الموروثة عن سلفنا الصّالح",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2205,
+     "bytes": 3905,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/045-ahmya-altmsk-baladab-almwrwtha-an-slfna-alsalh-38315.txt"
+    },
+    {
+     "title": "046 ما الّذي أبعدنا عن طريق ديننا وجلب لنا أنواع الشّقاء؟",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2182,
+     "bytes": 3874,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/046-ma-aldhy-abadna-an-tryq-dynna-wjlb-lna-anwaa-alshqa-38316.txt"
+    },
+    {
      "title": "046278 - الاغنياء والفقراء",
      "author": "ثيوبالد، روبرت",
      "year": "1900",
@@ -914,6 +1538,90 @@
      "section": "علوم أخرى",
      "collection": "library-part4",
      "path": "_/046278-alaghnya-walfqra-24187.txt"
+    },
+    {
+     "title": "047 الـحياة لا تطاوعكم إلّا إذا تـمسّكم بأسباب السّعي والإنتاج",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1805,
+     "bytes": 3191,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/047-alhyaa-la-ttawakm-ila-idha-tmskm-basbab-alsay-walintaj-38317.txt"
+    },
+    {
+     "title": "048 علينا أن نزيل النّقص والضّعف الّذي ألـمّ بنا",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2269,
+     "bytes": 4011,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/048-alyna-an-nzyl-alnqs-waldaf-aldhy-alm-bna-38318.txt"
+    },
+    {
+     "title": "049 التّحذير من الصّفات الدّنيئة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2226,
+     "bytes": 3972,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/049-althdhyr-mn-alsfat-aldnya-38319.txt"
+    },
+    {
+     "title": "05 الغزو الثقافيّ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 3762,
+     "bytes": 6469,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05-alghzw-althqafy-39657.txt"
+    },
+    {
+     "title": "05 الإسلام والرسالات السماوية من الرسالات السماوية المحرفة النصرانية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2432,
+     "bytes": 4164,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05-alislam-walrsalat-alsmawya-mn-alrsalat-alsmawya-almhrfa-a-39655.txt"
+    },
+    {
+     "title": "05 من دلائل قدرة الله",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 3177,
+     "bytes": 5467,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05-mn-dlal-qdra-allh-39653.txt"
+    },
+    {
+     "title": "050 الـحقّ يزيد في تأييد أصحاب الإيمـان الرّاسخ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2091,
+     "bytes": 3724,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/050-alhq-yzyd-fy-tayyd-ashab-aliyman-alraskh-38320.txt"
     },
     {
      "title": "050292_الاوراق_التجارية_واعمال_البنوك_والافلاس",
@@ -952,6 +1660,18 @@
      "path": "_/050872-thdhyb-alakhlaq-21774.txt"
     },
     {
+     "title": "051 تـحقيق السّعادة والفوز بصيام رمضان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2590,
+     "bytes": 4593,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/051-thqyq-alsaada-walfwz-bsyam-rmdan-38321.txt"
+    },
+    {
      "title": "051305_الجزء_الاول_الثانى_من_كتاب_الازمنه_والامكنه",
      "author": "المرزوقي، أحمد بن محمد",
      "year": "1332",
@@ -976,6 +1696,18 @@
      "path": "_/051376-mswlya-alatba-waljrahyn-almdnya-fa-altshrya-almsra-wa-25161.txt"
     },
     {
+     "title": "052 أهـمّيّة التّجديد في تغييـر الأحوال",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2723,
+     "bytes": 4839,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/052-ahmya-altjdyd-fy-tghyyr-alahwal-38322.txt"
+    },
+    {
      "title": "052319_قانون_تنظيم_بعض_اوضاع_واجراءات_التقاضى_فى_مسائل_ال_لشخصية",
      "author": "محمد، عصام احمد",
      "year": "1900",
@@ -986,6 +1718,18 @@
      "section": "علوم أخرى",
      "collection": "library-part4",
      "path": "_/052319-qanwn-tnzym-bad-awdaa-wajraat-altqada-fa-msal-al-lshk-24189.txt"
+    },
+    {
+     "title": "053 في ذكرى غزوة بدر الكبرى",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1981,
+     "bytes": 3546,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/053-fy-dhkra-ghzwa-bdr-alkbra-38323.txt"
     },
     {
      "title": "053195 - المقتطف",
@@ -1022,6 +1766,18 @@
      "section": "علوم أخرى",
      "collection": "library-part3",
      "path": "_/053804-ktab-alasharat-waltnbyhat-21905.txt"
+    },
+    {
+     "title": "054 متى نصبح أرقى أمّة؟",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1547,
+     "bytes": 2754,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/054-mta-nsbh-arqa-ama-38324.txt"
     },
     {
      "title": "054761_الكلم_الروحانية_فى_الحكم_اليونانية",
@@ -1180,6 +1936,18 @@
      "path": "_/057935-rjal-aashwa-llalm-25237.txt"
     },
     {
+     "title": "058 فائدة تقدّم الشّعب فـي علومه وثقافته",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2533,
+     "bytes": 4466,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/058-fada-tqdm-alshab-fy-alwmh-wthqafth-39613.txt"
+    },
+    {
      "title": "058042_علماء_العرب_وما_اعطوه_للحضارة",
      "author": "طوقان، قدري حافظ",
      "year": "1900",
@@ -1240,6 +2008,18 @@
      "path": "_/058796-ktab-alazmna-walamkna-20321.txt"
     },
     {
+     "title": "059 فضل مَنْ كَمُل إيمـانـهم وحسنت نواياهم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2435,
+     "bytes": 4287,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/059-fdl-mn-kml-iymanhm-whsnt-nwayahm-39614.txt"
+    },
+    {
      "title": "059750_كتاب_الهداية_العباسية_فى_التواريخ_الفلكية",
      "author": "زكى، احمد",
      "year": "1891",
@@ -1274,6 +2054,42 @@
      "section": "علوم أخرى",
      "collection": "library-part4",
      "path": "_/059909-altb-alnfsa-25216.txt"
+    },
+    {
+     "title": "06 الإسلام والرسالات السماوية الإسلام الرسالة الخاتمة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2757,
+     "bytes": 4770,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/06-alislam-walrsalat-alsmawya-alislam-alrsala-alkhatma-39656.txt"
+    },
+    {
+     "title": "06 من ركائز الإيمان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2983,
+     "bytes": 5174,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/06-mn-rkaz-aliyman-39654.txt"
+    },
+    {
+     "title": "060 أسباب حفظ الكرامة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2539,
+     "bytes": 4484,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/060-asbab-hfz-alkrama-39615.txt"
     },
     {
      "title": "060533_تذكرة_اولى_الالباب_والجامع_للعجب_العجاب",
@@ -1312,6 +2128,18 @@
      "path": "_/060603-ktab-alathar-albaqya-an-alqrwn-alkhalya-25198.txt"
     },
     {
+     "title": "061 النّفوس الأبيّة لا ترضى بحياة الذّلّ والـهوان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2287,
+     "bytes": 4019,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/061-alnfws-alabya-la-trda-bhyaa-aldhl-walhwan-39616.txt"
+    },
+    {
      "title": "061059_اسس_علم_وتكنولوجيا_البذور_التقاوى_والبذور_الزراعية_الخ_مل",
      "author": "الباجوري، ألفت",
      "year": "1900",
@@ -1334,6 +2162,18 @@
      "section": "علوم أخرى",
      "collection": "library-part4",
      "path": "_/061154-almdn-walkwarth-walhrwb-24444.txt"
+    },
+    {
+     "title": "062 أحوال النّاس مع الدّنيا والآخرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2157,
+     "bytes": 3827,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/062-ahwal-alnas-ma-aldnya-walakhra-39617.txt"
     },
     {
      "title": "062045_محاضرات_فى_السجلات_والمحاسبة_الزراعية",
@@ -1432,6 +2272,18 @@
      "path": "_/062920-almwjz-fa-tarykh-altb-walsydla-and-alarb-25219.txt"
     },
     {
+     "title": "063 فائدة الـمشارك فـي البناء والتّشييد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2105,
+     "bytes": 3726,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/063-fada-almshark-fy-albna-waltshyyd-39618.txt"
+    },
+    {
      "title": "063059_مقامات_السيوطى_الادبية_الطبية",
      "author": "سليم، محمد ابراهيم",
      "year": "1900",
@@ -1480,6 +2332,30 @@
      "path": "_/063518-bnwk-msr-24192.txt"
     },
     {
+     "title": "064 من معانـي عيد الأضحى",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2320,
+     "bytes": 4124,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/064-mn-maany-ayd-aladha-39619.txt"
+    },
+    {
+     "title": "065 التّحذير من الاغترار",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2232,
+     "bytes": 3920,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/065-althdhyr-mn-alaghtrar-39620.txt"
+    },
+    {
      "title": "065063_الجزء_الاول_الثانى_من_كتاب_الازمنه_والامكنه",
      "author": "المرزوقي، أحمد بن محمد",
      "year": "1332",
@@ -1516,6 +2392,18 @@
      "path": "_/065596-mwjz-tarykh-altb-lmrhla-ma-qbl-alaslam-25166.txt"
     },
     {
+     "title": "066 الإسلام دين النّظافة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2532,
+     "bytes": 4478,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/066-alislam-dyn-alnzafa-39621.txt"
+    },
+    {
      "title": "066314 - مواقع النجوم",
      "author": "ابن العربي",
      "year": "1900",
@@ -1528,6 +2416,30 @@
      "path": "_/066314-mwaqa-alnjwm-20325.txt"
     },
     {
+     "title": "067 الاعتبار بالعام الهجريّ",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2328,
+     "bytes": 4114,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/067-alaatbar-balaam-alhjry-39622.txt"
+    },
+    {
+     "title": "068 الـهدف الأسمى",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2330,
+     "bytes": 4104,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/068-alhdf-alasma-39623.txt"
+    },
+    {
      "title": "068194_المرجع_فى_مصطلحات_العلوم_الاجتماعية",
      "author": "دار المعرفة الجامعية",
      "year": "1900",
@@ -1538,6 +2450,18 @@
      "section": "علوم أخرى",
      "collection": "library-part4",
      "path": "_/068194-almrja-fa-mstlhat-alalwm-alajtmaaya-25240.txt"
+    },
+    {
+     "title": "069 الرّاحة الكاذبة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2375,
+     "bytes": 4206,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/069-alraha-alkadhba-39624.txt"
     },
     {
      "title": "069224 - اداب الفتى",
@@ -1562,6 +2486,18 @@
      "section": "علوم أخرى",
      "collection": "أجزاء المكتبة 16-19",
      "path": "_/07-29886.txt"
+    },
+    {
+     "title": "070 روح النّهضة الـحقيقيّة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1886,
+     "bytes": 3353,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/070-rwh-alnhda-alhqyqya-39625.txt"
     },
     {
      "title": "070449_الكلم_الروحانية_فى_الحكم_اليونانية",
@@ -1598,6 +2534,18 @@
      "section": "علوم أخرى",
      "collection": "library-part3",
      "path": "_/070699-qada-alfkr-21884.txt"
+    },
+    {
+     "title": "071 فضل العمل بتوجيهات القرآن",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2231,
+     "bytes": 3960,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/071-fdl-alaml-btwjyhat-alqran-39626.txt"
     },
     {
      "title": "071227 - كتاب النقش فى الحجر",
@@ -1670,6 +2618,18 @@
      "section": "علوم أخرى",
      "collection": "library-part4",
      "path": "_/071620-asbab-alhrb-alaalmya-bad-fajaa-syrajyfw-24397.txt"
+    },
+    {
+     "title": "072 دور الأسرة في التربية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2137,
+     "bytes": 3792,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/072-dwr-alasra-fy-altrbya-39627.txt"
     },
     {
      "title": "073379_الزراعة_القديمة_المصرية_بحث_اثرى_تاريخى_زراعى_مزين_بال_والصور",
@@ -7219,8 +8179,8 @@
   },
   {
    "name": "a",
-   "books": 133,
-   "bytes": 86375797,
+   "books": 135,
+   "bytes": 86689192,
    "files": [
     {
      "title": "ا",
@@ -7593,6 +8553,18 @@
      "section": "علوم أخرى",
      "collection": "openiti-rest-part4",
      "path": "a/ahd-abqrat-12593.txt"
+    },
+    {
+     "title": "احلام الفلاسفة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 117016,
+     "bytes": 207269,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/ahlam-alflasfa-34458.txt"
     },
     {
      "title": "احم",
@@ -8277,6 +9249,18 @@
      "section": "علوم أخرى",
      "collection": "openiti-rest-part3",
      "path": "a/alf-lyl-wlyl-11820.txt"
+    },
+    {
+     "title": "ألغاز ومسابقات ثقافات فكاهات معلومات قصص رائعة محمد عدنان غنام 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 63838,
+     "bytes": 106126,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/alghaz-wmsabqat-thqafat-fkahat-malwmat-qss-raaa-mhmd-adnan-g-34352.txt"
     },
     {
      "title": "(الجرءالامس) ( العا الاس واٹلاون )",
@@ -10364,8 +11348,8 @@
   },
   {
    "name": "h",
-   "books": 111,
-   "bytes": 79089370,
+   "books": 113,
+   "bytes": 80669841,
    "files": [
     {
      "title": "الهدية المقبولة في الطب",
@@ -10798,6 +11782,18 @@
      "section": "علوم أخرى",
      "collection": "archive-ar-pd-part5",
      "path": "h/hashya-abrahym-albyjwra-ala-mkhtsr-mhmd-bn-ywsf-almntq-05338.txt"
+    },
+    {
+     "title": "حاشية الپێنجوێني علی تقریب المرام نسخة نوری",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 88650,
+     "bytes": 155117,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/hashya-al-njw-ny-al-tqr-b-almram-nskha-nwr-39586.txt"
     },
     {
      "title": "حاشية الكلنبوى،على شرح جلال الدين الدوانى الصديقى",
@@ -11554,6 +12550,18 @@
      "section": "علوم أخرى",
      "collection": "أجزاء المكتبة 16-19",
      "path": "h/hqwq-alaasm-hfwza-lamw-aa-29854.txt"
+    },
+    {
+     "title": "حرب أكتوبر مذكرات (طبعة رؤية ) سعد الدين الشاذلي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 803463,
+     "bytes": 1425354,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/hrb-aktwbr-mdhkrat-tbaa-rya-sad-aldyn-alshadhly-34554.txt"
     },
     {
      "title": "حساب التفاضل والتكامل",
@@ -12509,8 +13517,8 @@
   },
   {
    "name": "k",
-   "books": 283,
-   "bytes": 146410780,
+   "books": 290,
+   "bytes": 147520747,
    "files": [
     {
      "title": "الكاب الاول",
@@ -12787,6 +13795,42 @@
      "section": "علوم أخرى",
      "collection": "archive-ar-pd-part5",
      "path": "k/khlq-almraa-walmqabla-byn-tbaaha-wtbaa-alrjl-05360.txt"
+    },
+    {
+     "title": "خطبة عيد الفطر السعيد 02 05 2022 2",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 12658,
+     "bytes": 22933,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/khtba-ayd-alftr-alsayd-02-05-2022-2-34568.txt"
+    },
+    {
+     "title": "خطبة عيد الفطر السعيد 02 05 2022",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 10429,
+     "bytes": 17973,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/khtba-ayd-alftr-alsayd-02-05-2022-34569.txt"
+    },
+    {
+     "title": "خطبة مختصرة لعيد الفطر 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 3784,
+     "bytes": 6310,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/khtba-mkhtsra-layd-alftr-01-34570.txt"
     },
     {
      "title": "Khulāṣat al ḥisāb",
@@ -14109,6 +15153,18 @@
      "path": "k/ktab-almdkhl-ala-snaaa-ahkam-alnjwm-12615.txt"
     },
     {
+     "title": "كتاب المهدي وقرب الظهور الطبعه الثالثه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 381144,
+     "bytes": 675019,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-almhdy-wqrb-alzhwr-altbah-althalthh-39334.txt"
+    },
+    {
      "title": "كتاب المجالس في الطب",
      "author": "أحمد بن عيسى الهاشمي (ت 470هـ)",
      "year": "",
@@ -14611,6 +15667,18 @@
      "section": "علوم أخرى",
      "collection": "openiti-rest-part3",
      "path": "k/ktab-alshar-tlkhys-ma-fy-ktab-arstwtalys-fy-alshar-11904.txt"
+    },
+    {
+     "title": "كتاب الشفاء - ابن سينا (النسخة الكاملة مع ربط المجلدات)",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 208224,
+     "bytes": 354003,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alshfa-abn-syna-alnskha-alkamla-ma-rbt-almjldat-38267.txt"
     },
     {
      "title": "كتاب السموم",
@@ -15885,6 +16953,30 @@
      "path": "k/ktab-zbda-alshaf-fa-aswl-almaarf-05539.txt"
     },
     {
+     "title": "كتب مقولات العشرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 9430,
+     "bytes": 16862,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktb-mqwlat-alashra-34649.txt"
+    },
+    {
+     "title": "كتب مقولات العشرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 9434,
+     "bytes": 16867,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktb-mqwlat-alashra-35465.txt"
+    },
+    {
      "title": "كوكب منهج الفلاح فى الرد على الفلاسفة فى العقول و لارواح",
      "author": "الشرشيمى، عبد الرحمن السيد",
      "year": "1884",
@@ -16135,8 +17227,8 @@
   },
   {
    "name": "m",
-   "books": 178,
-   "bytes": 103892891,
+   "books": 185,
+   "bytes": 118085872,
    "files": [
     {
      "title": "al-Mabdaʼ wa-al-maʻād",
@@ -16245,6 +17337,18 @@
      "section": "علوم أخرى",
      "collection": "openiti-rest-part4",
      "path": "m/al-mdkhl-alsghyr-ala-alm-altb-12557.txt"
+    },
+    {
+     "title": "المفيد في خطب الجمعة والعيد إبراهيم بن محمد الحقيل - مفصل",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1009718,
+     "bytes": 1784624,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mfyd-fy-khtb-aljmaa-walayd-ibrahym-bn-mhmd-alhqyl-mfsl-39585.txt"
     },
     {
      "title": "المحاسن والمساوى المحاسن والمساوئ",
@@ -16569,6 +17673,18 @@
      "section": "علوم أخرى",
      "collection": "archive-ar-pd-part5",
      "path": "m/al-mwjz-almhsha-balthshya-aljdyda-05288.txt"
+    },
+    {
+     "title": "الموسوعة الطبية المتخصصة ( المجلدات 06 إلى 10 ) ، أمراض الغدد ، أمراض الجلد ، ال",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 5283634,
+     "bytes": 9330730,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mwswaa-altbya-almtkhssa-almjldat-06-ila-10-amrad-alghdd-a-39587.txt"
     },
     {
      "title": "المزعالانل",
@@ -17075,6 +18191,18 @@
      "path": "m/mjmwa-aljwahr-almkya-fa-alkhtb-aljmaya-wfa-awl-fa-wj-05590.txt"
     },
     {
+     "title": "مجموع نفيس في علم الكلام والمنطق",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 567488,
+     "bytes": 1008608,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjmwa-nfys-fy-alm-alklam-walmntq-34650.txt"
+    },
+    {
      "title": "مجموع يشتمل على ثلاث رسائل",
      "author": "ابن زيني دحلان، أحمد",
      "year": "1875",
@@ -17121,6 +18249,18 @@
      "section": "علوم أخرى",
      "collection": "archive-ar-pd-part5",
      "path": "m/mjmwaa-alqrarat-walmnshwrat-sna-1920-05594.txt"
+    },
+    {
+     "title": "مجموعة الرسائل الفلسفية لصدر الدين الشيرازي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 464434,
+     "bytes": 817962,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjmwaa-alrsal-alflsfya-lsdr-aldyn-alshyrazy-35597.txt"
     },
     {
      "title": "مجموعة خطب محمد طلعت حرب بك",
@@ -18131,6 +19271,42 @@
      "path": "m/mwjz-altarykh-fy-alqrn-altasa-ashr-05626.txt"
     },
     {
+     "title": "موسوعة الثقافة والمعلومات الجزء 01 مهدي سعيد كريزم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 244737,
+     "bytes": 422443,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwswaa-althqafa-walmalwmat-aljz-01-mhdy-sayd-kryzm-35482.txt"
+    },
+    {
+     "title": "موسوعة الثقافة والمعلومات الجزء 02 مهدي سعيد كريزم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 200769,
+     "bytes": 346258,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwswaa-althqafa-walmalwmat-aljz-02-mhdy-sayd-kryzm-36795.txt"
+    },
+    {
+     "title": "موسوعة الثقافة والمعلومات الجزء 03 مهدي سعيد كريزم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 277390,
+     "bytes": 482356,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwswaa-althqafa-walmalwmat-aljz-03-mhdy-sayd-kryzm-38085.txt"
+    },
+    {
      "title": "موسوعات العلوم العربية = Etude bibliographique s على رس",
      "author": "زكى، احمد",
      "year": "1890",
@@ -18278,9 +19454,21 @@
   },
   {
    "name": "n",
-   "books": 21,
-   "bytes": 5497612,
+   "books": 22,
+   "bytes": 6562729,
    "files": [
+    {
+     "title": "النشاط الاقتصادي في المغرب الإسلامي خلال القرن 06هـ لعز الدين أحمد موسى",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 617964,
+     "bytes": 1065117,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "n/al-nshat-alaqtsady-fy-almghrb-alislamy-khlal-alqrn-06h-laz-a-40678.txt"
+    },
     {
      "title": "النسيم المعبق في توجيه الخلاف في المنطق",
      "author": "عبد السلام بن الطيب القادري (ت 1110هـ)",
@@ -19873,8 +21061,8 @@
   },
   {
    "name": "s",
-   "books": 72,
-   "bytes": 37673572,
+   "books": 78,
+   "bytes": 39179923,
    "files": [
     {
      "title": "السلان - السار الروطاتيزم _ أمراطل الضداو والوللية _",
@@ -19997,6 +21185,18 @@
      "path": "s/sadidi-05102.txt"
     },
     {
+     "title": "صديقتنا الطبيعة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 3241,
+     "bytes": 5428,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/sdyqtna-altbyaa-37060.txt"
+    },
+    {
      "title": "SEE EDD DN ER Dag Nag",
      "author": "ANINA",
      "year": "",
@@ -20019,6 +21219,18 @@
      "section": "علوم أخرى",
      "collection": "openiti-rest-part3",
      "path": "s/sfa-sahb-aldhwq-alslym-11887.txt"
+    },
+    {
+     "title": "صحة وطب",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 92569,
+     "bytes": 158629,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/sha-wtb-35668.txt"
     },
     {
      "title": "شاف",
@@ -20453,6 +21665,18 @@
      "path": "s/shrh-fswl-abqrat-llkylany-12586.txt"
     },
     {
+     "title": "شرح حكمة الإشراق لقطب الدين الشيرازي نسخت 715 هجرية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 480816,
+     "bytes": 841449,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shrh-hkma-alishraq-lqtb-aldyn-alshyrazy-nskht-715-hjrya-38282.txt"
+    },
+    {
      "title": "شرح جالينوس ل كتاب أبقراط المسمى افيذيميا",
      "author": "هنين بن اسحاق (ت 259هـ)",
      "year": "",
@@ -20537,6 +21761,18 @@
      "path": "s/shrh-mla-hsn-llslm-ma-alqwl-alaslm-hl-almghlq-fa-almtlq-05396.txt"
     },
     {
+     "title": "شرح رسالة في المنطق في الفرق بين الكل والكلي والكلية، مجهولة المؤلف",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1852,
+     "bytes": 2806,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shrh-rsala-fy-almntq-fy-alfrq-byn-alkl-walkly-walklya-mjhwla-34493.txt"
+    },
+    {
      "title": "شرح سلم مولوى مبين، المسمى، مرآة الشروح",
      "author": "المولوي، محمد مبين",
      "year": "1851",
@@ -20597,6 +21833,18 @@
      "path": "s/shrwq-alanwar-alabasya-fa-maalja-alhywanat-alahlya-05397.txt"
     },
     {
+     "title": "صحتك في سؤال وجواب",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 105814,
+     "bytes": 185657,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shtk-fy-sal-wjwab-34438.txt"
+    },
+    {
      "title": "Silāḥ al dīn wa turs al yaqīn. ܣܠܐܚ ܐܠܕܝܢ ܘܬܪܣ ܐܠܝܩܝܢ",
      "author": "Shemʻūn II, Mafrian of Ṭur ʻAbdin, approximately 1670-1740",
      "year": "1861",
@@ -20619,6 +21867,18 @@
      "section": "علوم أخرى",
      "collection": "archive-ar-pd-part5",
      "path": "s/slm-alaflak-05384.txt"
+    },
+    {
+     "title": "سلسلة الأعداد الخاصة للدكتور أحمد خالد توفيق - كاملة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 184172,
+     "bytes": 312382,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/slsla-alaadad-alkhasa-lldktwr-ahmd-khald-twfyq-kamla-38332.txt"
     },
     {
      "title": "سلسلة أوقاف أشيقر 12 وقف المدرسة في وثائق الأوقاف بأشيقر",
@@ -20744,8 +22004,8 @@
   },
   {
    "name": "t",
-   "books": 116,
-   "bytes": 74737173,
+   "books": 119,
+   "bytes": 79203580,
    "files": [
     {
      "title": "al Talwiḥ ilaʹ asrār al Tanqīḥ",
@@ -21492,6 +22752,30 @@
      "path": "t/tbqat-alzydya-alkbra-alqsm-althalth-12590.txt"
     },
     {
+     "title": "طبيعة الإنسان في ضوء فسلجة بافلوف ج 01♦",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 778102,
+     "bytes": 1386524,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tbyaa-alinsan-fy-dw-fslja-baflwf-j-01-34637.txt"
+    },
+    {
+     "title": "○طبيعة الإنسان في ضوء فسلجة بافلوف ج 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 524227,
+     "bytes": 902248,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tbyaa-alinsan-fy-dw-fslja-baflwf-j-02-38103.txt"
+    },
+    {
      "title": "تداعى الحيوانات على الانسان",
      "author": "دار الترقى",
      "year": "1900",
@@ -21562,6 +22846,18 @@
      "section": "علوم أخرى",
      "collection": "openiti-rest-part4",
      "path": "t/tfsyr-ma-tdmnth-klmat-khyr-albrya-mn-ghamd-asrar-alsnaaa-alt-12566.txt"
+    },
+    {
+     "title": "تفسير روح البيان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1217425,
+     "bytes": 2177635,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tfsyr-rwh-albyan-37063.txt"
     },
     {
      "title": "تهافت التهافت",
@@ -22234,9 +23530,21 @@
   },
   {
    "name": "w",
-   "books": 12,
-   "bytes": 7914077,
+   "books": 13,
+   "bytes": 8095068,
    "files": [
+    {
+     "title": "الوجودية فلسفة الوهم الإنساني",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 106239,
+     "bytes": 180991,
+     "section": "ulum-other",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "w/al-wjwdya-flsfa-alwhm-alinsany-39588.txt"
+    },
     {
      "title": "و",
      "author": "",
