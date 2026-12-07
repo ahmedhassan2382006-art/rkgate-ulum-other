@@ -163,21 +163,21 @@ raclères européens, la transcription a été établie d'après les
 équivalences conventionnelles portées au tableau ci-dessous. 
 
 
-Consonnes :‏ 
-d‏ ص °4 ع 
+Consonnes : 
+d ص °4 ع 
 ! ط ب 
-z‏ ظ ث 
+z ظ ث 
 ا 2 1 ث 
-4 ع J‏ ج 
-f‏ ټک h‏ ح 
-q4‏ ف k‏ خ 
-k‏ ل d‏ د 
-1 ل d‏ د 
+4 ع J ج 
+f ټک h ح 
+q4 ف k خ 
+k ل d د 
+1 ل d د 
 7 ِ ۳ ر 
-"n‏ 5 3 ر 
-h‏ 3 $ س 
+"n 5 3 ر 
+h 3 $ س 
 # د ۽ شش 
-J‏ یگ صن 
+J یگ صن 
 
 
 1. Il n'est pas question ici de alif: quand il supporte le hamzd, il se 
@@ -188,8 +188,8 @@ d'un mot; en pareil cas, la voyelle qu’il supporte a seule été transcrite.
 
 
 خ 
-ayy, eYY‏ 
-îy‏ 
+ayy, eYY 
+îy 
 
 
 V1 AVERTISSEMENT 
@@ -200,25 +200,25 @@ a) brèves:
 2 @, € 
 2 
 b) longues : 
-ل‎ 4 
+ل 4 
 2 d 
-رک‎ 
+رک 
 Diphtongues : 
-ا‎ aw 
-< م‎ ۹ 
-ی‎ dy , ey 
+ا aw 
+< م ۹ 
+ی dy , ey 
 Notations diverses : 
-1م ی‎ 
+1م ی 
 0 
-گ‎ „ au milieu d'un mot 
-و‎ 
-غو‎ 
+گ „ au milieu d'un mot 
+و 
+غو 
 § lorsque le š reste muet 
 ` ( lorsque le ëš devient sonore 
-ءا‎ lorsque le š reste muet 
+ءا lorsque le š reste muet 
 7 ( lorsque le š devient sonore 
 1 
-اء‎ 
+اء 
 
 
 après une voyelle 
@@ -537,7 +537,7 @@ Ahmed ibn El-Qêsim ibn Kalifa ibn Yûnes Es-sa'dîi Bl-
 Kazrajî, habituellement désigné par son surnom d’[bn Abî 
 
 
-41. Ce nom s’est iransformé en Xativa, Sur emploi de حفن‎ dans le 
+41. Ce nom s’est iransformé en Xativa, Sur emploi de حفن dans le 
 sens d’ « enceinte, partie d’ une ville entourée de murailles », cf. Dozy, 
 Supplément aux dictionnaires arabes (Leyde, Brill, Paris, Maisonneuve, 
 1881, 2 vol. in-4°). — Au sujet de I'origine des Avenzoar, cf, Kitûh et- 
@@ -788,7 +788,7 @@ pas mention des Aveszoar).
 E. Fagnan (Alger, Jourdan, 1893, in-4), p,. 63. 
 
 
-AVENZOAR, SA VIE ET SES OEUVRES ڈ1‎ 
+AVENZOAR, SA VIE ET SES OEUVRES ڈ1 
 
 
 avec les précautions nécessaires et suivant la gradation 
@@ -837,7 +837,7 @@ I'hégire correspond aux années 1077-1078 de IJ'ère chrétienne.,
 16 AVENZOAR, SA VIE ET SES OEUVRES 
 
 
-Abt ’I1-“Ald' Zohr ibn Abi Merwdûn ‘؟Abdelmalık‎ ibn 
+Abt ’I1-“Ald' Zohr ibn Abi Merwdûn ‘؟Abdelmalık ibn 
 Mohammed ibn Merwûn. 
 
 
@@ -908,8 +908,8 @@ frappé. Au nombre des euvres attribuées a Abû ’İ-'Al4’
 figure un livre qu’il composa pour son fils Abû Merwêûn 
 sous le titre de « Traité répondant ù Abû ‘Alî ibn Sîna 
 sur certains points de son ouvyrage concernant les médi- 
-caments simples » (مفالة وى ألرد على آہی على بن سينا ڊ_‎ 
-.مواضع مس كتابه هى لادوبة المعردة)‎ Or il est impossible 
+caments simples » (مفالة وى ألرد على آہی على بن سينا ڊ_ 
+.مواضع مس كتابه هى لادوبة المعردة) Or il est impossible 
 d'admettre que la réfulalion dont il s'agit ait été écrite 
 sans qu Abû ’I-‘Alê’ ait pris la précaution de lire et de 
 méditer les théories qul voulait combattre. Sil se peut 
@@ -1013,7 +1013,7 @@ feld désigne les conquérants berbères par les noms de « Morabiten »
 arabe : il est le résultat d'une erreur de déchiffrement qui a amené le 
 
 
-savant orientaliste ù prendre pour un r l'r final de Mulattemin (. :ع‎ ) 
+savant orientaliste ù prendre pour un r l'r final de Mulattemin (. :ع ) 
 qui figure dans le texte d’ Ibn Abî Oşaybi‘a, Le mot Mulattemin signifie 
 « ceux qui portent le litûm ». On appelle lifûm la partie du hã'ik qui 
 passe sous le menton et que l'on remonte de manière èù couvrir la portion 
@@ -1043,7 +1043,7 @@ forme Alguazir. D’autre part, le mot ‘Ald (se), ayant été
 mal orthographié par des copistes ignorants qui en avaient 
 
 
-fall ‘Old ,(عتّى)‎ a été confondu avec ‘Alf (فلى)‎ et lu ‘El; 
+fall ‘Old ,(عتّى) a été confondu avec ‘Alf (فلى) et lu ‘El; 
 de telle sorte qu’ Abû ’1-ٌ“ Alê’ est devenu Abzuleli et Ebilule. 
 Au nom ainsi modifié on a ensuite soudé Zohr, nom per- 
 sonnel du grand médecin, et l'on a supprimé lA qui n'était 
@@ -1085,7 +1085,7 @@ textes dans la Bibliotheca arabico-hispana.
 Sur ce point, c’est encore Ihn El-Abbûr qui va nous 
 éclairer*. Il nous apprend qu’ Abû ’1]-‘Alê’, succombant ù une 
 maladie qui affectait Tépaule*, mourut ù Cordoue d’où son 
-corps fut transporté ۾‎ Séville. Il y fut inhumé en l'an 525 
+corps fut transporté ۾ Séville. Il y fut inhumé en l'an 525 
 de ['hégire. Cette date qui correspond aux années 1130- 
 1131 de l'ère chréltienne est bien celle qu’ indique Wüs- 
 tenfeld; mais cet auteur, tout comme [bn Abî Oşaybi'è, 
@@ -1108,8 +1108,8 @@ je ne l’avais pas naguère foulée aux pieds!
 
 
 1, Kitûb et-tekmilda, op. laud,, t. 1, pp. 76-77. 
-2. .3وھقى بغرطية منکوبا‎ bn Kalikûn dit, de son cêté, ووي بنقغلة‎ 
-بمدينة قرطمة‎ ٥۲١ .بین کتعیه سنة‎ 
+2. .3وھقى بغرطية منکوبا bn Kalikûn dit, de son cêté, ووي بنقغلة 
+بمدينة قرطمة ٥۲١ .بین کتعیه سنة 
 
 
 22 AVENZOAR, SA VIE ET SES OEUYRES 
@@ -1129,7 +1129,7 @@ célèbre dans Europe entière.
 
 
 ترحم بعضلک يا وافها وابصر مكانا دوعنا اليه .1 
-STE‏ ج و ا 
+STE ج و ا 
 تراب الضربے على ععتی کائی لے امشی یوما علیہ 
 
 
@@ -1256,7 +1256,7 @@ appelle notre auteur ‘“Abdelmalik ibn Zohr ibo ‘Abdeimalik,
 2. Celui d’El-Bukèrî et celui de Muslim. 
 
 3. C'est Pouvrage intitulé « Signes de la mission du Prophète » 
-مم ,(دلائل التہوة)‎ Abû *-Qîsim Ismail ibn Mohammed El-Işfahûnî, 
+مم ,(دلائل التہوة) Abû *-Qîsim Ismail ibn Mohammed El-Işfahûnî, 
 mort en 535 H (1140-1141 C). Cf. Hûjjî Kûla, Lexicon bibliographicum, 
 op. laud., lettre 2, 
 
@@ -1300,11 +1300,11 @@ ceux-ci furent remplacés par les Almohades, il passa au
 1, Ibn El!l-Abbûr donne le nom de cet ouvrage d'une manière inexacte ; 
 
 
-i1 6er : مە ,كتا افتتاء‎ qui ne rimerait pas avec le sous-titre J3 
-.املاح انیس وااحساد‎ Mais il est possible qu'en raison du mauvais 
+i1 6er : مە ,كتا افتتاء qui ne rimerait pas avec le sous-titre J3 
+.املاح انیس وااحساد Mais il est possible qu'en raison du mauvais 
 état du manuscrit, M. Codera ait commis une erreur de lecture. Quoi 
 qu'il en soit, le mauuserit de Paris (n° 2959) porte bien comme titre 
-کتات ااقتصاد‎ et زe‎ montrerai pus loin gui ne s'agit pas dune faute 
+کتات ااقتصاد et زe montrerai pus loin gui ne s'agit pas dune faute 
 de copie. 
 
 3. Ibu Abî Oşaybi'a, ‘Oyûn el-anbd’, op. İlaud., t. Il, p, 66, 
@@ -1347,8 +1347,8 @@ nûtre, et il ne manquait jamais de se plaindre de ses souf-
 frances au médecin, lui demandant d'examiner son cas. 
 
 
-. ۔بنفعها فة‎ 
-. .بغلیاد معة‎ 
+. ۔بنفعها فة 
+. .بغلیاد معة 
 Ibn Abî Oşaybi' a, 'Oyûn el-anbê', op. laud., t. I1I, p. 66, 
 
 
@@ -1491,7 +1491,7 @@ des nerfs » donné par les lexiques, il est ù peine besoin d'en souliguer
 I'inexactitude : les nerfs ne se contractent pas, ils provoquent seulement 
 la contraction des muscles, 
 
-4, Avenzoar lui-même dit, dans le Kifûb elardiyû : بجالينوس يفول‎ 
+4, Avenzoar lui-même dit, dans le Kifûb elardiyû : بجالينوس يفول 
 
 
 وى الشين والعنب اتهما مميد البواكه والتين حار رطب يُخل 
@@ -1506,7 +1506,7 @@ raissaient pas ù entourage d’Avenzoar.
 
 De son cûté, celui-ci avait, sans doute, remarqué chez 
 El-far quelque manifestation d'un tempérament sec, pour 
-parler le langage des anciens, quelque tendance èڍ‎ urémie 
+parler le langage des anciens, quelque tendance èڍ urémie 
 par exemple. L’alimentation végétarienne, usage des 
 figues qui sont « chaudes et humides », eussent été de 
 nature ãù conjurer les accidents possibles. En s’en abste- 
@@ -1590,13 +1590,13 @@ Dr Lucien Leclerc a mal lu ce mot et a transcrit Alendou {JHist. de la
 médecine arabe, op laud., t. Il, p. 96). — Abû ’1-Hakam était compa- 
 triote d'’Avenzoar ; il fut médecin du kalife El-Manşûr. 
 
-.فرا علیہ هذا التالیی :“جن مراکشی وی اخر صعر شنة o‏ .4 
+.فرا علیہ هذا التالیی :“جن مراکشی وی اخر صعر شنة o .4 
 
 5. Mort en 537 H. — Cf. Histoire des Aimohades, trad, E. Fagnan, 
 
 
 op. laud., p. 176. 
-6. .الشغى على‎ 
+6. .الشغى على 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 33 
@@ -1637,7 +1637,7 @@ entra en Espagne, Avenzoar n’hésita pas û se rallier ã son
 autorité : il n’eut pas ù s’en repentir, car il fut comblé de 
 
 
-1. .ایام اسان امیر على بن يوسي لی‎ 
+1. .ایام اسان امیر على بن يوسي لی 
 2. Ct. Al-Bayano l-Moghrib, trad. E. Fagnan, op. laud., t. İ, p. 461. 
 3, Jbid., Pp. 465. 
 
@@ -1682,7 +1682,7 @@ dans ses ouvrages. Cette raison ne serait pas suffisante,
 1. Ibn Abî Oşaybi‘a ne le dit pas, mais nous le savons par le manu= 
 scrit 2960 de la Bibliolhèque nationale, Après le titre du Teysîr, on Tit, 
 en effet : « CEuvre du très illustte vizir Abû Merwûn *Abdelmalik ibn 
-Zohr, que Dieu lui fasse miséricorde! » (قالیي الوزدر ٭ حل ایی مروات‎ 
+Zohr, que Dieu lui fasse miséricorde! » (قالیي الوزدر ٭ حل ایی مروات 
 
 2, Casiri, Bibliotheca arabico-hispana escurialensis (Antonio Perez de 
 Soto, Madrid 1760-1770 in-fo), t. I, p. 273; on y lit « religione Jadao ». 
@@ -1733,10 +1733,10 @@ met, — Je puis moi-même citer un exemple du même genre, Au folio 47 v
 du manuscerit 844 de 'Escurial, dont je possède la photographie figurait, 
 parmi les formules finales, la phrase suivante ; « Que Dieu répande ses 
 graces sur Mohammed, Son illustre prophète et Son serviteur, ainsi que 
-sur sa famille, et qu'il leur accorde le salut! » aيين (وصلى الله على جى‎ 
+sur sa famille, et qu'il leur accorde le salut! » aيين (وصلى الله على جى 
 
 
-Or toute cette ligne, sauf les deux‏ .الکریم وعیدة وعلی آله وسم سلبما) 
+Or toute cette ligne, sauf les deux .الکریم وعیدة وعلی آله وسم سلبما) 
 
 
 derniers mots, a été presque effacée après hımectation, Malgré tout, on 
@@ -1821,9 +1821,9 @@ zoar, et Ibn Abî Oşaybi a, en notant les relations qui upis-
 
 
 1. Une note se référant ù « Medicamentorum liber » porte : « Titulus 
-کیا لادوية‎ «, c'esا-d-dire‎ » Titre : Livre des médicaments »; une 
-autre se rapportant au nom de l'auteur se lit « Auctor (sie) aڍl‎ gıلJli‎ 
-)وأء١ بن زوهر‎ ilgya » (Bibliotheca arabico-hispana escurialensis, Op. 
+کیا لادوية «, c'esا-d-dire » Titre : Livre des médicaments »; une 
+autre se rapportant au nom de l'auteur se lit « Auctor (sie) aڍl gıلJli 
+)وأء١ بن زوهر ilgya » (Bibliotheca arabico-hispana escurialensis, Op. 
 laud., t. I, p. 273). 
 
 2. Geschichte der arabischen Acerste, op. laud., p. 91. 
@@ -2059,7 +2059,7 @@ même com posa. Sa mémoire était prodigieuse et Uinspira-
 tion personnelle ne lui manquait pas. On a de lul un recueil 
 
 
-1. اپو پکر جن اچد‎ )K40 e-em, op. lad ., t. 1, p.21). 
+1. اپو پکر جن اچد )K40 e-em, op. lad ., t. 1, p.21). 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 43 
@@ -2106,7 +2106,7 @@ f. Ibn Abî Oşaybi'a, ‘Oyin el-anbd’, t. II, p. 70
 3. Il eat difficile de fair2 passer dans la traduction la délicieuse image 
 
 
-du texte arabe : le verbe تخليې‎ s"emploie en parlant d'un voyageur 
+du texte arabe : le verbe تخليې s"emploie en parlant d'un voyageur 
 qui reste ù [êcart de la troupe dont il fail partie et se laisse devancer par 
 elle, Il semble ã Abû Bakr que, lorsqu'il a quitté Espagne, sa person- 
 nalité s’est dédoublée et que son corps s'est transporté au Maroc tandis 
@@ -2158,7 +2158,7 @@ vit en songe et lui dit : « Ma s@eur, je ten prie, fais-moi
 savoir combien de temps je vivrai? » Elle répondit 
 
 
-AVENZOAR, SA VIE ET SES OEUVRES ڈ4‎ 
+AVENZOAR, SA VIE ET SES OEUVRES ڈ4 
 
 
 « Deux t{ãbiyè et demie »'. Abû Mohammed reprit : « Je te 
@@ -2198,10 +2198,10 @@ laud., t. IH, p. 75.
 
 3. Geschichte der arabischen Aerszte, op. laud., p, 92. 
 
-4, Ibn Abî Oşaybi‘è dit, en parlaot d'eux 4سفÙن کل منہما فاضل فی‎ 
+4, Ibn Abî Oşaybi‘è dit, en parlaot d'eux 4سفÙن کل منہما فاضل فی 
 
 
-e1- arb, ap. laud., p. 75).‏ 077 ') کریم فی جنسهةه 
+e1- arb, ap. laud., p. 75). 077 ') کریم فی جنسهةه 
 
 
 CHAPITRE II 
@@ -2236,8 +2236,8 @@ neuse;
 
 كاب الرينه .5 
 
-6. .مفالة فی علل الک‎ 
-فUلاو‎ @ Au sujet de ces deux affections, cf. Teystfr, livre IH, tr. VII, 
+6. .مفالة فی علل الک 
+فUلاو @ Au sujet de ces deux affections, cf. Teystfr, livre IH, tr. VII, 
 ch, ır et 1v. On remarquera que j’assimile le bakag aux dermatoses 
 variées que "on confondait naguère sous le nom de « dartre farineuse », 
 tandis que le D* de Koning (Trois traités d@anatomte arabe..., Lexique) 
@@ -2392,7 +2392,7 @@ ten in Wien, — Wien, 1905, p. 56).
 Faculté de Médecine de Paris et médecin en chef des camps et armées 
 du roi ». Il figure au catalogue général sous les noms de Razî et de Zoar, 
 
-3. Ce livre qui porte en arabe le titre de فصول ھی عام لط‎ est dû 
+3. Ce livre qui porte en arabe le titre de فصول ھی عام لط est dû 
 au médecin juif Rabbi Mûsiù ibn Meymûn, plus connu sous le nom de 
 Maîimonide (1139-1208 C.). 
 
@@ -2417,7 +2417,7 @@ memorialis » est aussi tout ù fait inconnu, bien que cet
 orientaliste dise en le citant « qu’il doit être imprimé en 
 latin » *. Je ne suis pas éloigné de croire qu'il s’agit la 
 d'une erreur commise par [bn Abî Oşaybi'a qui aurait 
-attribué ã Abû Merwan un ouvrage dû û۾‎ son père Abû 
+attribué ã Abû Merwan un ouvrage dû û۾ son père Abû 
 1-°Alã’. En effet, lhistorien arabe ne fait aucune mention 
 de la Tedkirê d Abû 1-Ala’ qui a bien vu le jour pourtant, 
 puisquil en existe un manuscrit tronqué û la Bibliothèque 
@@ -2566,7 +2566,7 @@ zoar. Toutefois il lui donne précisément le titre erroné
 sous lequel Hammer-Purgstall nous le fait connaitre, ce qui 
 
 
-1. Supplément aux dictionnaires arabes, op. laud., art, .أفتصذ‎ 
+1. Supplément aux dictionnaires arabes, op. laud., art, .أفتصذ 
 
 2. Bibliotheca arabico-hispana escurialensis, op. laud., t. Il, p. 132. 
 
@@ -2751,10 +2751,10 @@ section en deux sous-sections dont chacune, appelée fizb, représente
 exactement la soixantième partie du texte, Avec un personnel de soixante 
 récitateurs (hazzdbîin), la lecture du Qoran n’exige plus qu’un temps 
 minime. 
-1. اثرٽت ما اشاربه وامردبه وچل عليه من ان انمت له له‎ 
-ختصرة جمع بين الطريفين وتاخذ بالطريغين مى الطب والرتية‎ 
-لیکون کما انه بین يديه پذكرة یما *ختصره ولینعع به هیکل‎ 
-3 حلسة العظم ما پتکرر لدیه‎ 
+1. اثرٽت ما اشاربه وامردبه وچل عليه من ان انمت له له 
+ختصرة جمع بين الطريفين وتاخذ بالطريغين مى الطب والرتية 
+لیکون کما انه بین يديه پذكرة یما *ختصره ولینعع به هیکل 
+3 حلسة العظم ما پتکرر لدیه 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 59 
@@ -2854,7 +2854,7 @@ cal : celle qui consiste ã soigner les maladies et qu'il
 
 appelle {bb (Jb), et celle qui s’efforce de les prévenir par 
 une sage organisation de [existence et qu’il nomme rutbê 
-«(رثية)‎ 
+«(رثية) 
 
 Eu égard au but ù atteindre, il admet deux médecines, 
 I'une s’appliquant au corps et [autre ù esprit, « La méde- 
@@ -2875,20 +2875,20 @@ L’esprit se présente sous un triple aspect aux yeux
 d'Avenzoar qui établit, a ce sujet, les distinctions sui- 
 vantes, admises, dit-il, par les médecins et par les philo- 
 sophes. Au premier rang est Pesprit raisonnable will), 
-(ةblil‎ c’est-a-dire intelligence ; il siège dans le cerveau 
-الدماع)‎ lue), il est apanage de homme, et l'on ne sau- 
+(ةblil c’est-a-dire intelligence ; il siège dans le cerveau 
+الدماع) lue), il est apanage de homme, et l'on ne sau- 
 rait en admettre existence chez les animaux. Il se mani- 
 feste par la pensée s’appliquant aux cieux et ù la terre, aux 
 sciences et aux arts. 
 
-Au second rang se place Pesprit animal (i ,(النفس ايوا‎ 
+Au second rang se place Pesprit animal (i ,(النفس ايوا 
 
 
-qui a son siège dans le ceur الل(‎ like) : cest de lui 
-que procèdent la colère ,)|ض(‎ la haine لڪرد)‎ Î) et 'orgueil 
+qui a son siège dans le ceur الل( like) : cest de lui 
+que procèdent la colère ,)|ض( la haine لڪرد) Î) et 'orgueil 
 (SN. 
 
-Enfin au troisième rang vient l’esprit physique (النفيس‎ 
+Enfin au troisième rang vient l’esprit physique (النفيس 
 
 
 .الطب طبان طب لليدن وطب للتجس .1 
@@ -2897,21 +2897,21 @@ Enfin au troisième rang vient l’esprit physique (النفيس‎
 62 AVENZOAR, SA VIE ET SES OEUVRES 
 
 
-et dont dépendent‏ (eسکنqا‏ الكبد) qui siège dans 1e foie‏ الطيعية) 
-I'appétit ainsi quae le désir sexuel.‏ 
+et dont dépendent (eسکنqا الكبد) qui siège dans 1e foie الطيعية) 
+I'appétit ainsi quae le désir sexuel. 
 
 Dieu a subordonné les deux derniers esprits au premier, 
 pour distinguer homme. Aussi la faculté de raisonner 
 
 
-doit-e11e toujours conserver la suprématie sur‏ (القوة الناطفة) 
-les deux autres facultés, afin de les exalter et de leur per-‏ 
-mettre dagir quand elle le veut, ou, au contraire, de les‏ 
-inhiber si bon lui semble, L’appétence pour la nourriture‏ 
-a été créée pour assurer la continuité de la vie indivi-‏ 
-duelle, ainsi que le penchant sexuel pour assurer celle de‏ 
-la race. Mais l'exercice de ces facultés veut être surveillé‏ 
-par la raison è laquelle elles doivent rester asservies.‏ 
+doit-e11e toujours conserver la suprématie sur (القوة الناطفة) 
+les deux autres facultés, afin de les exalter et de leur per- 
+mettre dagir quand elle le veut, ou, au contraire, de les 
+inhiber si bon lui semble, L’appétence pour la nourriture 
+a été créée pour assurer la continuité de la vie indivi- 
+duelle, ainsi que le penchant sexuel pour assurer celle de 
+la race. Mais l'exercice de ces facultés veut être surveillé 
+par la raison è laquelle elles doivent rester asservies. 
 
 Après ce préambule qui n'occupe pas plus de cinq pages, 
 Pauteur déclare que ces principes concernant la conforla- 
@@ -2956,11 +2956,11 @@ TRaAITÉ İ.
 
 Fol. 4 r a fol. 18 o. 
 De la langue et de la bouche. 
-Des tumeurs .ورام(‎ 
+Des tumeurs .ورام( 
 Du chancre (SÎ). 
 De la distorsion de la bouche, dans la paralysie faciale 
-لفوة)‎ Î 
-De la paralysie de la langue (ءÎخرتl).‎ 
+لفوة) Î 
+De la paralysie de la langue (ءÎخرتl). 
 
 
 Des dents. 
@@ -2974,7 +2974,7 @@ Des yeux et des maladies qui les affectent.
 
 
 De la blépharite cilio-glandulaire (2jJ). 
-Du ptéry gion ."(الظعرة)‎ 
+Du ptéry gion ."(الظعرة) 
 
 
 4. Pour éviter les longueurs, je ne citerai en arabe que les mots tech- 
@@ -2984,28 +2984,28 @@ bisants,
 2. Sur le sens de ce terme fort mal expliqué par les dictionnaires, cf. 
 Ali ibn Isa, Erinnerungsbuch für Augenurste, aus arabiscken Hand- 
 schriften ibersetst und erlautert von J, Hirschberg und J. Lippert (Leip- 
-zig, Veit, 1904, in-8), p. 173. — Le mot ظعرة‎ est encore employé de nos 
+zig, Veit, 1904, in-8), p. 173. — Le mot ظعرة est encore employé de nos 
 Jours par les oculistes indigènes de Afrique mineure qui le prononcent 
 dofrk; cf, Dr Dercle, De la pratique de notre médecine chez les Arabes 
-(Alger, Jourdan, 1904, in-8), p, 130. — I1 faut remarquer que م ظهرة‎ 
+(Alger, Jourdan, 1904, in-8), p, 130. — I1 faut remarquer que م ظهرة 
 
 
 64 AVENZOAR, SA VIE ET SES OEUVRES 
-Du pannus “(السبّل)‎ 
+Du pannus “(السبّل) 
 
-De Yinduration des paupières (الجساً)‎ 
+De Yinduration des paupières (الجساً) 
 
-Du picotement الحكة)‎ 
+Du picotement الحكة) 
 
-De la taie de la cornéêe (ضٺژıلl).‎ 
+De la taie de la cornéêe (ضٺژıلl). 
 
-Des prunelles .(العداف)‎ 
+Des prunelles .(العداف) 
 
 Du strabisme (gly). 
 
 
 ر سے 
-De la cataracte (ã3.‏ 
+De la cataracte (ã3. 
 
 
 TRAITE III. 
@@ -3016,17 +3016,17 @@ Fol. 36 r a fol. 58 r.
 
 Des maladies des oreilles. 
 Des maladies du nez : 
-a) Du coryza .(الزكام)‎ 
-ù) Des polypes .(الكتير الآرجل)‎ 
-c) De Pépistaxis .(الرعای)‎ 
+a) Du coryza .(الزكام) 
+ù) Des polypes .(الكتير الآرجل) 
+c) De Pépistaxis .(الرعای) 
 Des maladies du front. 
 Des maladies du cuir chevelu. 
 
 
-a) De I'alopécie .(دآء أل(‎ 
+a) De I'alopécie .(دآء أل( 
 
 
-rattache logiquement par sa signification û la racine ظطعر‎ (égratigner); 
+rattache logiquement par sa signification û la racine ظطعر (égratigner); 
 en effet, dans le ptérygion, la partie épaissie de la conjonctive prend la 
 forme d'une griffe dont la base correspond ù la caroncule lacrymale et 
 la pointe ã la cornée, et qui semble ainsi menacer IJ'iris et la pupille. 
@@ -3036,7 +3036,7 @@ dun réseau vasculaire plas ou moins adhérent ã organe, qu’il recouvre
 en partie. Cest ce que veut exprimer Avenzoar quand il dit : « Ce sont 
 
 
-des veines qui se remplissent d'un sang épais (lalê e» .(عروف آل نتملا‎ 
+des veines qui se remplissent d'un sang épais (lalê e» .(عروف آل نتملا 
 Les médecins arabes parlent de accumulation dun sang épais lù où 
 
 
@@ -3044,9 +3044,9 @@ nous dirions aujourd’huî qu’il y a stase veineuse,
 
 
 AVENZOAR, SA Y¥IE ET SES OEUVRES 65 
-b) De I'herpès tonsurant (دآء الم‎ 
+b) De I'herpès tonsurant (دآء الم 
 c) Des poux (Jll). 
-d) Des lentes ا‎ 
+d) Des lentes ا 
 e) De la canitie (ıd). 
 /) De la teinture des cheveux. 
 
@@ -3072,16 +3072,16 @@ nerf’,
 
 Des fractures du bras. 
 
-De écrasement des doigts .(مطس کلاصابع)‎ 
+De écrasement des doigts .(مطس کلاصابع) 
 
-De la hernie .(فشف)‎ 
+De la hernie .(فشف) 
 
 
 u 
 
 
-Du développement exagéré (الکیر الميّرط)‎ de abdomen. 
-De la réduction exagérée du volume (الصغر المبرط)‎ de 
+Du développement exagéré (الکیر الميّرط) de abdomen. 
+De la réduction exagérée du volume (الصغر المبرط) de 
 
 
 abdomen. 
@@ -3096,20 +3096,20 @@ latin a tenté de la rendre.
 66 AVENZOAR, SA VIE ET SES OEUVRES 
 
 
-Des borborygmes ( .(الفرقرة)‎ 
+Des borborygmes ( .(الفرقرة) 
 
-De la colique .'(الفوئے)‎ — Avenzoar distingue, d’ une part, 
+De la colique .'(الفوئے) — Avenzoar distingue, d’ une part, 
 les douleurs dues ã existence d’un abcès profond (abcès 
 péritonéal), et il conseille d’inciser; dٌ’autre part, les 
 
 
-souffrances causées par de simples flatuosités (ةضb.ê .(ریاح‎ 
-De l'atrophie testiculaire (يiۃضبl «(صغر‎ 
+souffrances causées par de simples flatuosités (ةضb.ê .(ریاح 
+De l'atrophie testiculaire (يiۃضبl «(صغر 
 
 
-De Yanorchidie .عدم لضت(‎ 
+De Yanorchidie .عدم لضت( 
 
-De la spermatorrhée et de êmission (_şذف)‎ irrégulière de 
+De la spermatorrhée et de êmission (_şذف) irrégulière de 
 la liqueur séminale. 
 
 De la fétiditê (zil). 
@@ -3120,29 +3120,29 @@ malformation* : c’est de Pallongement hypertrophique
 et du raccourcissement du col de la matrice qu'il veut 
 parler. 
 
-De [’éloignement de J'utérus (التطي)‎ 
+De [’éloignement de J'utérus (التطي) 
 
-De Y'induration de Putérus .)الصأ(‎ 
+De Y'induration de Putérus .)الصأ( 
 
-De la flexion de utérus (ضصافلl).‎ 
+De la flexion de utérus (ضصافلl). 
 
 
 Du rétrécissement du col utérin (Jli). 
 
 
-.(ماکول او شروب بطاف الطيث) Des emménagogues‏ 
+.(ماکول او شروب بطاف الطيث) Des emménagogues 
 
 
 1, Le dictionnaire de Kasimirski, tout en indiquant que ce mot est 
 
 
-. e ۾‎ : 
-persan, le vocalise ;فولحي‎ or les lexiques persans n’admettent que 
-ي ل‎ 
+. e ۾ : 
+persan, le vocalise ;فولحي or les lexiques persans n’admettent que 
+ي ل 
 
 
-deux lectures ; _ قود‎ et a ا‎ 
-2. قصر الرحم او طولة فلا علاج له‎ Lela. 
+deux lectures ; _ قود et a ا 
+2. قصر الرحم او طولة فلا علاج له Lela. 
 3. Cest une malformation dans laquelle le museau de tanche et la vulve 
 
 
@@ -3151,26 +3151,26 @@ maşdar, signifie « être situé ù une grande distance ».
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 67 
-Des pertes (ةضlaiîل).‎ 
-Du flux menstruel (-eطJl .(استجرأغ‎ 
-Du prolapsus de la matrice .(الحروج ا خارج)‎ 
+Des pertes (ةضlaiîل). 
+Du flux menstruel (-eطJl .(استجرأغ 
+Du prolapsus de la matrice .(الحروج ا خارج) 
 Du chaucre de Uutérus (i JI). — Avenzoar dit que la gué- 
 
 
 rison en est extrêmement difficile. 
 
 
-Des tameurs .(الاورأم)‎ 
+Des tameurs .(الاورأم) 
 
 
 De Panaphrodisie. — A ce propos, Uauteur distingute par= 
-faitement Pimpuissance (فلّة الانشار)‎ de l’aspermatisme 
-فة المآء)‎ ( et de Panaphrodisie proprement dite ou inap- 
-pétence sexuelle (ıl ãJف).‎ 1L donne la formule dın 
+faitement Pimpuissance (فلّة الانشار) de l’aspermatisme 
+فة المآء) ( et de Panaphrodisie proprement dite ou inap- 
+pétence sexuelle (ıl ãJف). 1L donne la formule dın 
 êélectuaire aphrodisiaque qui convient aux malades 
 atteints de ces affections. 
 
-Des végétations de la verge (JlJ J .“ا‎ 
+Des végétations de la verge (JlJ J .“ا 
 
 Du chancre (3S YJI) de la verge. 
 
@@ -3179,10 +3179,10 @@ TRaITÉ V.
 Fol. 86 o d fol. 104 v. 
 
 
-Des maladies du fondement .(آباٹت المفعدة)‎ 
+Des maladies du fondement .(آباٹت المفعدة) 
 
 
-1. Les dictionnnaires donnent pour le mot ثالول‎ (ou (نولول‎ le sens 
+1. Les dictionnnaires donnent pour le mot ثالول (ou (نولول le sens 
 de verrue : c'est une traduclion beaucoup trop étroite. On peut déjÃ 
 observer que, dans le langage, ce terme désigne couramment le « poi- 
 reau », c’est-a-dire une production épidermique qui, bien qu’ analogue è 
@@ -3190,7 +3190,7 @@ la verrue par son origine histologique, en differe notablement taut au
 point de vue de aspect qud celui du traitement dont elle est justiciable. 
 
 
-En réalité, la technologie médicale entend par ثألول‎ toules lea produc- 
+En réalité, la technologie médicale entend par ثألول toules lea produc- 
 tions épidermiques anormales qui sont bénignes et indolores, 
 
 
@@ -3199,39 +3199,39 @@ tions épidermiques anormales qui sont bénignes et indolores,
 
 Des végétations (JıJlyill)j' du fondement. 
 
-De la tumeur ( (الورم‎ ) du fondement. 
+De la tumeur ( (الورم ) du fondement. 
 
 De la blessure 80 du fondement. 
 
 Des maladies des jambes. 
 
-De la luxation .(المك)‎ 
+De la luxation .(المك) 
 
-De la luxation tibio-tarsienne ( Jڻٽٹlڊ‎ aلاصناا .*(بك الفدم عند‎ 
+De la luxation tibio-tarsienne ( Jڻٽٹlڊ aلاصناا .*(بك الفدم عند 
 Des blessures des orteils. 
 
-Des durillons de la plante du pied (صلابة الفاع)‎ . 
+Des durillons de la plante du pied (صلابة الفاع) . 
 
 
 Des meurtrissures causées par Jentre-choquement des 
 
 
-pieds .الارنہاس)‎ 
-De I'écrasement des orteils en flexion sur le pied (مَطُس‎ 
+pieds .الارنہاس) 
+De I'écrasement des orteils en flexion sur le pied (مَطُس 
 
 
 .الاصابع للفدم) 
-des ongles *.‏ (زتكسار ( De friabilité‏ 
+des ongles *. (زتكسار ( De friabilité 
 
 
-1. C'est le pluriel vulgaire (pour ;(ثاليل‎ il est formé comme si Ja 
+1. C'est le pluriel vulgaire (pour ;(ثاليل il est formé comme si Ja 
 deuxième lettre du singulier ne portait pas de hamzd., 
 
 2. Avenzoar ne distingue pas entre la luxation tibio-tarsienne et la 
 luxation OOS: On pourrait songer ici ù une ou ù autre, 
 
 
-puisque le mot دم‎ désigne le pied dans son ensemble sans s”appliquer 
+puisque le mot دم désigne le pied dans son ensemble sans s”appliquer 
 d'une façon particulière ù aucun des os qui en constituent le squelette. 
 En absence de toute précision, je m’en tiens au sens rigoureux du texte 
 « Luxation du pied au point où il s’attache ã la jambe », », et je traduis par 
@@ -3244,7 +3244,7 @@ pied entre eux ne subissent aucune modification.
 pied ». C’est lù pourtant une signification qu’il affecte couramment dans 
 
 
-le langage et èù laquelle il convient de rattacher la cinquième forme فوع‎ 
+le langage et èù laquelle il convient de rattacher la cinquième forme فوع 
 « marcher sur le bord externe de la planle du pied (comme on ferait sur 
 un sol hérissé d'épines) ». Cf, Beaussier, Dictionnaire pratique arabe- 
 français (Alger, Jourdan, 1887, in-f°). 
@@ -3258,8 +3258,8 @@ Masson, 1883, in-8), p. 720.
 AVENZOAR, SA VIE ET SES OEUVRES 69 
 
 
-De la cannelure (تکمیش)‎ des ongles!. 
-De I'onychogrypصose‎ (رlaضړال! .)شن‎ 
+De la cannelure (تکمیش) des ongles!. 
+De I'onychogrypصose (رlaضړال! .)شن 
 CC 
 
 
@@ -3269,24 +3269,24 @@ TRraıTé VI.
 Fol. 105 o. d fol. 124 v. 
 
 
-De la gale (الجرب)‎ 
+De la gale (الجرب) 
 
-Des furoncles (رlndll)*.‎ 
+Des furoncles (رlndll)*. 
 
-Des tumeurs «(الاورام)‎ 
+Des tumeurs «(الاورام) 
 
-Des traumatismes (الجراحاث)‎ et des inflammations diverses 
+Des traumatismes (الجراحاث) et des inflammations diverses 
 qu'ils déterminent (ly lali). 
 
-Des coups de fouet (bıl mرضll)"‎ et des ecchymoses 
+Des coups de fouet (bıl mرضll)" et des ecchymoses 
 (yl gl)* consécutives. 
 
-De la lèpre blanche .“(البرص !لأڊبيض(‎ 
+De la lèpre blanche .“(البرص !لأڊبيض( 
 
-De la dartre farineuse .")الف لںبيض(‎ 
+De la dartre farineuse .")الف لںبيض( 
 
 
-De la lèpre noire )الف لٺڊ(‎ *. 
+De la lèpre noire )الف لٺڊ( *. 
 
 
 1. C'est un phénomène fréquent chez les sujets atteints d'hypertrophie 
@@ -3299,7 +3299,7 @@ tionné par Kasimirski dans cette acception.
 bien des suites des coups appliqués avec un fouet : on sait que c’est un 
 supplice fort usité chez les Musulmans particulièrement au Maroc, 
 
-4, Le mot الوان‎ (littéralement « couleurs ») dêésigne bien ce que nous 
+4, Le mot الوان (littéralement « couleurs ») dêésigne bien ce que nous 
 appelons « ecchymoses » ; mais tandis que le terme français rappelle, par 
 son étymologie grecque, la formation de la tache ecchymotique, le molt 
 arabe fait allusion ù ses tonalités successives, 
@@ -3307,7 +3307,7 @@ arabe fait allusion ù ses tonalités successives,
 5. A la lèpre blanche on opposait autrefois la lèpre noueuse dite aussi 
 
 
-lèpre tuberculeuse et appelée en arabe judûm جام‎ Le b2araېş (ڊرص)‎ 
+lèpre tuberculeuse et appelée en arabe judûm جام Le b2araېş (ڊرص) 
 s'appelait en latin « morphea alba » ou « vitiligo alba », 
 
 6. V. infrè : Teystr, livre II, traité VII, chap. 1v. 
@@ -3316,7 +3316,7 @@ s'appelait en latin « morphea alba » ou « vitiligo alba »,
 
 
 10 AVENZOAR, SA VIE ET SES OEUVRES 
-De l’eczéma .*(الحزاز)‎ 
+De l’eczéma .*(الحزاز) 
 De la parésie (Jll! sî»). 
 
 
@@ -3333,12 +3333,12 @@ particulièrement les souverains, telle la formule d’une
 nous allons de nouveau le suivre pas ù pas. 
 
 
-De la fièvre éphémère ou diaire .(جى يوم)‎ 
-De la fièvre tierce (qil .")حى‎ 
-Des fièvres continues .(المميات النصlة ث4(‎ 
+De la fièvre éphémère ou diaire .(جى يوم) 
+De la fièvre tierce (qil .")حى 
+Des fièvres continues .(المميات النصlة ث4( 
 
 
-De la syncope .(الغشى)‎ — Ãvenzoar distingue celle qui 
+De la syncope .(الغشى) — Ãvenzoar distingue celle qui 
 
 
 1. V. infra : Teystr, livre U, tr. VII, chap. 1x. 
@@ -3349,8 +3349,8 @@ Beaussier (op. laud.) donne bien, pour Jbe, le sens d’ «avoir perdu usage
 d'un membre », lequel est courant en arabe vulgaire, Toute erreur est 
 
 
-impossible, d’ailleurs, car Avenzoar écrit : ةJJkذخإ العطال وهو‎ sl»; or le 
-classique خکل‎ signifie « être faible, sans nerf », 
+impossible, d’ailleurs, car Avenzoar écrit : ةJJkذخإ العطال وهو sl»; or le 
+classique خکل signifie « être faible, sans nerf », 
 
 رة تصلے للملوك ھی زمن الششاآء .3 
 
@@ -3361,16 +3361,16 @@ merus » ou « feþbricula », Le plus souvent elle n'a qu une durée de vingt-
 quatre heures, et il est rare qu'elle se prolonge au-delèa de deux jours, Le 
 
 
-dictionnaire de Kasimirski cite expression gall حمی‎ qui n’est pas cor- 
+dictionnaire de Kasimirski cite expression gall حمی qui n’est pas cor- 
 
 
-recle : c'est bien ضoڍ حمی‎ qu'il faut êcrire, Sa traduction « fièvre de 
+recle : c'est bien ضoڍ حمی qu'il faut êcrire, Sa traduction « fièvre de 
 Jour » ne vaut pas mieux, car Phyperthermie se maintient pendant la 
 période nocturne. 
 
 
-5. On T'appelle aussi ۔حمی غب‎ 
-ر‎ 
+5. On T'appelle aussi ۔حمی غب 
+ر 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 14 
@@ -3384,19 +3384,19 @@ TRaıréê VII.
 Fol. 199 r û fol. 139 v. 
 
 
-De la crise (JÎ .الجر‎ 
-Des fièvres infectieuses (ill .)جات‎ 
+De la crise (JÎ .الجر 
+Des fièvres infectieuses (ill .)جات 
 
 
-De la fièvre pituiteuse “'(جی البلغم)‎ 
+De la fièvre pituiteuse “'(جی البلغم) 
 
-Du frisson .(الاختلاج)‎ 
+Du frisson .(الاختلاج) 
 
 Des jours critiques *. 
 
-Des myrméciles “[التملة‎ 
+Des myrméciles “[التملة 
 
-De la tuméfaction scléreuse (الورم الشلت)‎ de la rate *. 
+De la tuméfaction scléreuse (الورم الشلت) de la rate *. 
 
 
 De la tuméfaction scléreuse du foie®. 
@@ -3426,7 +3426,7 @@ sensation que feraient éprouver des fourmis qui se promèneraient sur la
 partie malade. Cest ce qu’ indiquait le grec Tx pupuiura (de ppmk, fourmi) 
 
 
-dont Jarabe نَيّلة‎ (ou (تمّل‎ est la traduction parfaite, 
+dont Jarabe نَيّلة (ou (تمّل est la traduction parfaite, 
 5. C'est la splénomégalie. 
 6. C'est la cirrhose hypertrophique. 
 
@@ -3436,7 +3436,7 @@ Du tympanisme’.
 
 De engorgement (lta). 
 
-.*(حتباس أللحم ) eصedè' De‏ 
+.*(حتباس أللحم ) eصedè' De 
 
 
 Cest sur ce septième traité que se termine le premier 
@@ -3458,7 +3458,7 @@ la division du Livre sacré.
 Après le paragraphe de clöture, on lit encore une assez 
 
 
-longue formule de médicament galactagogue ($ (عر‎ ui ۾‎ 
+longue formule de médicament galactagogue ($ (عر ui ۾ 
 peut-être été emprunté ã quelque autre ouvrage par le 
 copiste. 
 
@@ -3472,15 +3472,15 @@ n'a pas été écrit pour des hommes de Part et qu’il constitue
 
 
 borne ù le décrire ainsi : « Les entrailles se remplissent de fatuosités 
-grossières » (lbılغÊ .(¥حشاء انملا رعا‎ Le tym panisme sٌ appelle 
-| .اسقسغاء‎ 
+grossières » (lbılغÊ .(¥حشاء انملا رعا Le tym panisme sٌ appelle 
+| .اسقسغاء 
 
 
 3. Dans la technologie médicale, le mot ¢ ne désigne pas seulement 
 la chair musculaire; il s’applique è tous les tissıus, On en trouve un autre 
 
 
-exemple dans l'expression ya=ll سسقغاأء‎ qui designe "ا‎ anasarque, 
+exemple dans l'expression ya=ll سسقغاأء qui designe "ا anasarque, 
 c"est-ã-dire Uenvahissement par le İiquide sêreux de tout le tissu cellu- 
 laire sous-cutané, 
 
@@ -3509,8 +3509,8 @@ LE TEYSÎR
 Le Teysîr est ouvrage capital d’ Avenzoar, celui sur 
 lequel s’est fondée la réputation que son nom acquit dans 
 VEurope entière au moyen ûge. Son titre complet est 
-Kitdb et teysîr fi 'l-mudûwa wa ’'t-tedbir (كتاب اdتıسير ذ_‎ 
-الداواة والتدبير)'‎ esا-ê-dire‎ » Livre de la SpiNOA con 
+Kitdb et teysîr fi 'l-mudûwa wa ’'t-tedbir (كتاب اdتıسير ذ_ 
+الداواة والتدبير)' esا-ê-dire » Livre de la SpiNOA con 
 cernant la thérapeutique et la diététique ». 
 
 Il est impossible de fixer d’ une façon exacte époque ù 
@@ -3536,7 +3536,7 @@ Teysir nexiste plus qu’en trois exemplaires dans les
 
 
 ادەد ,کشعی الظغنون عن اسامی الكتب والعنون) خااغ‰ اززة8 .1 
-.تسیر فی الداواة والتدبير : er‏ (3816 °« 
+.تسیر فی الداواة والتدبير : er (3816 °« 
 
 
 16 AVENZOAR, SA VIE ET SES OEUVRES 
@@ -3581,8 +3581,8 @@ qu'il a mesuré les marges, J'ai dit plus haut quels inconvénients présente
 ce sysltème de mensuration. 
 
 
-Le souhait qui termine cette for-‏ .مروات عمد املك بن زهر رچه الله 
-mule ne s’emploie qu’en parlant des personnes décédées; il suffit done‏ 
+Le souhait qui termine cette for- .مروات عمد املك بن زهر رچه الله 
+mule ne s’emploie qu’en parlant des personnes décédées; il suffit done 
 
 
 ã montrer que le manuscrit est postérieur ã la mort d'Ayenzoar, La date 
@@ -3635,8 +3635,8 @@ titre arabe.
 جعدث فى اليدن من الامراض والاعراض جعول الله ۹ 
 
 4. Correspondant au mardi 21 décembre 1165 de ère chrétienne. 
-5. كمل الكتاب باسرة ببرجلونة هى النصي من شير صعر سنة‎ 
-9 احدی وستين وچس ماتة وا محمد نه رب العاطين‎ 
+5. كمل الكتاب باسرة ببرجلونة هى النصي من شير صعر سنة 
+9 احدی وستين وچس ماتة وا محمد نه رب العاطين 
 
 
 18 AVENZOAR, SA YIE ET SES OEUVRES 
@@ -3659,7 +3659,7 @@ schneider signale une traduction hébraique sans date, due
 ã un anonyme et contenant un Antidotaire correspondant 
 û celui des manuscrits de la Bibliothèque Bodlélienne et 
 de la Bibliothèqae nationale de Paris, Cette version existe 
-en manuscrit èڍ‎ Ja Bibliothèque de I’Académie de Leyde'. 
+en manuscrit èڍ Ja Bibliothèque de I’Académie de Leyde'. 
 
 Une autre traduction vit le jour au moyen age. Stein- 
 schneider affirme qu’elle fut connue en Italie vers 1260, 
@@ -3719,7 +3719,7 @@ patavinus », d’après une version hébraique que Jacob
 PHébreu traduisit en langue vulgaire pour son propre 
 
 
-1. Le traducteur a, saus doute, lu gıڍÎ‎ (fils) au lieu de gڊl‎ (père). 
+1. Le traducteur a, saus doute, lu gıڍÎ (fils) au lieu de gڊl (père). 
 
 2. Malik est un des quatre-vingt-dix-neuf noms que on donne ù Dieu 
 dans la récitation dı chapelet musulman. 
@@ -4163,7 +4163,7 @@ incorrections et ses fluctuations : bien souvent on trouvera le même mot
 Fune manière uniforme, Les uns débutent par le nom de la maladie, qui 
 sert de sujet ù la phrase; d’autres, par ce même nom précédé de liı pré- 
 position J3 ou du substantif 3; d’ autres enfin, par la formule « H se 
-produit parfois... (؟خعىتثت مرارا)‎ qui amêne la description de Paffec- 
+produit parfois... (؟خعىتثت مرارا) qui amêne la description de Paffec- 
 tion. Mon but étant ici non pas de reproduire le texte mais de donner le 
 
 
@@ -4178,10 +4178,10 @@ LIBER PRIMUS
 
 
 TRACTATUS PRIMUS. — De gegritudinibus capitis. 
-علل الراس‎ )٤ه1.‎ 53 ('. 
+علل الراس )٤ه1. 53 ('. 
 Des affections qui siègent ù la tête. 
 Capttulum primum, — De scabie capitis. 
-(فروح الرأس خاصة بالاطعال)‎ )1. 53 ۰ 
+(فروح الرأس خاصة بالاطعال) )1. 53 ۰ 
 De Peczéma séborrhéique (de Unna) et de 
 Teczéma chronique infantile. 
 
@@ -4190,14 +4190,14 @@ Cap. Il. — De tinea capitis.
 
 
 54 .1ه) *الفرع 
-De la teigne.‏ 
+De la teigne. 
 
 Cap. IH. — De alopicia. 
-.1ه) *دأء الثعلب‎ 54 (. 
+.1ه) *دأء الثعلب 54 (. 
 De IFalopécie. 
 
 Cap. IV. — De thiria’. 
-.)ا 54 .اهf) دآء الحية‎ 
+.)ا 54 .اهf) دآء الحية 
 
 
 De Fherpès tonsurant. 
@@ -4207,11 +4207,11 @@ De Fherpès tonsurant.
 contre. 
 
 2. C'est Paffeclion connue sous le nom usuel de ecroûtes de lait, Le 
-traducteur latin a rendu فروح‎ par « scabıes » qui signifie « gale », On 
+traducteur latin a rendu فروح par « scabıes » qui signifie « gale », On 
 trouvera ce mot employé avec son véritabie sens, |, I, tr, 8, ch. 1v. 
 
 3. Cf. le participe ğgyãne qui signifie « teigneux » en arabe vulgaire 
-de Syrie; les Arabes d’Algêrie le remplacent par .فرطاس‎ 
+de Syrie; les Arabes d’Algêrie le remplacent par .فرطاس 
 
 &. L'expression arabe signifant « maladie du renard » est 'équivalent 
 exact du français alopécie qui dérive soit de didm (renard), soit de 
@@ -4223,19 +4223,19 @@ seulement « thirus, serpens veneuosissimus de quo fit thiriaca (a Greco
 
 90 AVENZOAR, SA VIE ET SES OEUVRES 
 Cap. V. — De calvitie. 
-الصلع‎ (fol. 54 v°). 
+الصلع (fol. 54 v°). 
 De la calvitie. 
 Cap VI. — De scissura capillorum. 
-ت الشعر‎ (fol. 54 vw). 
+ت الشعر (fol. 54 vw). 
 De Paplasie moniliforme des cheveux ou moni- 
 lithrix*. 
 Cap. VII. — De sahaphat. 
-ألسععة‎ )fه1.‎ 54 v°(. 
+ألسععة )fه1. 54 v°(. 
 De I'acné. 
 
 
 Cap. VIII. — De canitie capillorum. 
-.1ا) نض موضع من الشعر‎ 55 (. 
+.1ا) نض موضع من الشعر 55 (. 
 
 
 De la canitie partielle. 
@@ -4244,9 +4244,9 @@ De la canitie partielle.
 Cap. IX. — De mala dispositione et figura capillorun. 
 
 
-v°(.‏ 55 .1هf)‏ نبات الشعر بى غر موضعه 
-De implantation anormale des cheveux (asy-‏ 
-métrie capillaire),‏ 
+v°(. 55 .1هf) نبات الشعر بى غر موضعه 
+De implantation anormale des cheveux (asy- 
+métrie capillaire), 
 
 
 fp, npc) ». L'expression arabe signifiant « maladie du serpent » a done 
@@ -4264,19 +4264,19 @@ original. Quant aux dictionnaires arabes, ils restent muets sur 'expres-
 
 
 .د اء اة صنو 
-Cf. Hallopeau et Leredde, Traité pratique de dermatologie (Paris,‏ .1 
-Bailtère et fils, 1900, in-8), pp. 165-167.‏ 
+Cf. Hallopeau et Leredde, Traité pratique de dermatologie (Paris, .1 
+Bailtère et fils, 1900, in-8), pp. 165-167. 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 04 
 Cap. X. — De furfuribus capitis. 
 
-(fol. 55 v°).‏ الابرية 
+(fol. 55 v°). الابرية 
 
 Du pityriasis alba simplex’. 
 Cap. XI. — De pediculis. 
 
-)f01. 56 r).‏ الفیل 
+)f01. 56 r). الفیل 
 
 Des poux de la tête. 
 Cap. Xl]. — De lendibus. 
@@ -4289,8 +4289,8 @@ Des lentes.
 
 TRacTaATus II]. — De egritudinibus capitis accidentibus ex 
 extrinseco sicut a percussione. 
-مایعرص ہی الراس من الجراحات بالحدائد والىجارة‎ 
-والعیدان‎ )٥1. 56 .ا‎ 
+مایعرص ہی الراس من الجراحات بالحدائد والىجارة 
+والعیدان )٥1. 56 .ا 
 Des blessures qui peuvent être causées è la tête 
 par les agents extérieurs tels que pointes, 
 
@@ -4310,7 +4310,7 @@ Des maladies de la tête.
 1. C’est affection cutanée qui donne naissance aux pellicules., 
 
 2. Dans Ja traduction latine, le titre de ce traité est semblable ù celui 
-du traité I, Mais Avenzoar distingue entre Je ¢ jضأ امر‎ : le premier 
+du traité I, Mais Avenzoar distingue entre Je ¢ jضأ امر : le premier 
 mot désigne les affections externes bénignes ou les infirmités ; le second 
 s" applique ã des maladies internes et plus sérieuses, Ce troisième traité 
 est consacré aux maladies de Yencéphale, 
@@ -4320,7 +4320,7 @@ est consacré aux maladies de Yencéphale,
 
 
 Cap. I. — De dolore capitis ex frigiditate. 
-وجع الرس عں سبب البرد‎ (fol. 57 vw). 
+وجع الرس عں سبب البرد (fol. 57 vw). 
 
 
 De la céphalée provenant de la froideur'’. 
@@ -4336,7 +4336,7 @@ De la céphalée provenant de la chaleur.
 
 
 Cap III. — De dolore capitis ex humiditate., 
-وجع الراس قر سبب الرطبة‎ (fol. 57 °). 
+وجع الراس قر سبب الرطبة (fol. 57 °). 
 
 
 De la céphalée provenant de Thumidité. 
@@ -4345,7 +4345,7 @@ De la céphalée provenant de Thumidité.
 Cap. IV. — De dolore capitis ex siccitate. 
 
 
-(fol. 58 r).‏ وجع الراس عر سبب اليس 
+(fol. 58 r). وجع الراس عر سبب اليس 
 
 
 De la céphalée provenant de la sécheresse, 
@@ -4354,8 +4354,8 @@ De la céphalée provenant de la sécheresse,
 Cap. V. — De apostematibus panniculorum capitis. 
 
 
-(fol. 58 r).‏ اورام الغشاء الذى بو العظم 
-Des tumeurs extra-crûniennes’*.‏ 
+(fol. 58 r). اورام الغشاء الذى بو العظم 
+Des tumeurs extra-crûniennes’*. 
 
 
 Cap. VI. — De apostematibus cerebri?, 
@@ -4384,7 +4384,7 @@ dêépourvue de périoste et que la dure-mère en lient lieu.
 AVENZOAR, SA VIE ET SES OEUYRES 93 
 
 اورم ألاغضشة الى تحت العظم أورام جوهر الدماغٍ نعسه 
-(fol. 58 r).‏ 
+(fol. 58 r). 
 
 Des tumeurs des membranes intra-craniennes 
 
@@ -4393,24 +4393,24 @@ et de la substance cérébrale proprement dite.
 
 
 TaacraTus IV. — De egritudinibus aurium. 
-امراص الادنیں‎ )٤٥. 60 .ا‎ 
+امراص الادنیں )٤٥. 60 .ا 
 Des maladies des oreilles. 
 Cap. 1. — De apostematibus aurium. 
-تورم الاذنین‎ )٥1. 60 
+تورم الاذنین )٥1. 60 
 Des tumeurs des oreilles. 
 Cap. II. — De dolore auris. 
-وجع الاذں‎ (fol. 60 vo). 
+وجع الاذں (fol. 60 vo). 
 De Jotalgie. 
 Cap. III. — De gravedine auris. 
-ثفل السمع‎ )fo1. 61 r°(. 
+ثفل السمع )fo1. 61 r°(. 
 De la diminution de Pacuité auditive. 
 Cap. IV. — De percussione auris. 
-ثفل السمع حجر بصيب الاذن‎ )٥1. 61 
+ثفل السمع حجر بصيب الاذن )٥1. 61 
 De la diminution de Pacuité auditive causée 
 par le choc des pierres. 
 Cap. V. — De grossedine auris. 
-الغاظ لحار عن الطبيعة الذى يعرص بى الاذن لاهل‎ 
-التہامة‎ )fo1. 61 °. 
+الغاظ لحار عن الطبيعة الذى يعرص بى الاذن لاهل 
+التہامة )fo1. 61 °. 
 De Yépaississement anormal du pavillon de 
 
 
@@ -4419,22 +4419,22 @@ Toreille chez les gros man geurs.
 
 94 AVENZOAR, SA VIE ET SES OEUVRES 
 TRacTaTUs V. — De egritudine’ nasi. 
-امراض الانف‎ )1. 61 (۰ 
+امراض الانف )1. 61 (۰ 
 Des maladies du nez. 
 Cap. I. — De privatione odoratus. 
-بعرض ټی الانى ان يكون العليل لاجد الرواے‎ 
+بعرض ټی الانى ان يكون العليل لاجد الرواے 
 (fol. 61 r). 
 De Fanosmie. 
 Cap. 11. — De fetore narium. 
-الرائحة الفبة الق سببها س الاط الخاطى المتراكم‎ 
-یی الان‎ fo. 61 (. 
+الرائحة الفبة الق سببها س الاط الخاطى المتراكم 
+یی الان fo. 61 (. 
 De la félidité due aux mucosités qui s’accu- 
 mulent dans le nez (ozène). 
 Cap. II. — De excoratione ex scabie qu&® fit in naribus. 
-الاراکل داخل الان‎ )]٥1. 61 
+الاراکل داخل الان )]٥1. 61 
 Des chancres des fosses nasales. 
 Cap. IV. — De polipo quod multotiens* nominatur. 
-الكثير الارجل‎ )٥1. 61 (. 
+الكثير الارجل )٥1. 61 (. 
 
 
 Du polype. 
@@ -4443,7 +4443,7 @@ Du polype.
 TRacTaTUs VI. — De mgritudinibus oris. 
 
 
-)٤٥1. 61 °.‏ امراض العم 
+)٤٥1. 61 °. امراض العم 
 
 
 Des maladies de la bouche. 
@@ -4457,24 +4457,24 @@ Freund; mais le sens qu’il prend ici n'y est pas indiqué.
 
 
 AVENZOAR, SA VIE ET SES OËUVRES 95 
-Cap. 1. — De diminutione et corruptione sensus lingueۍ.‎ 
-عسر حس الذوف‎ )٥1 62 
+Cap. 1. — De diminutione et corruptione sensus lingueۍ. 
+عسر حس الذوف )٥1 62 
 De la diminution et de la dépravation du sens 
 du goût. 
 Cap. II. — De apostemate' seu inflatione lingua. 
-الورم أو الغلظ ارج عن الطييعة الذى يعرص هى اللسان‎ 
+الورم أو الغلظ ارج عن الطييعة الذى يعرص هى اللسان 
 (fol. 62 r). 
 De la tumeur de la langue, ou de son épaisseur 
 anormale (macro glossie). 
 Cap. 1H. — De duritie et difficultate motus linguie. 
-عسراجس وسر حركة اللسان‎ )٤1. 62 (. 
+عسراجس وسر حركة اللسان )٤1. 62 (. 
 De Yinsensibilité gustative et de la parésie lin- 
 guale. 
 Cap. IY. — De apostematibus amigdalarum gulee. 
-ورام لہاة الم ولوزتیه‎ ‘fol. 62 r). 
+ورام لہاة الم ولوزتیه ‘fol. 62 r). 
 Des tumeurs de la luette et des amygdales ”. 
 Cap. VY. — De bothor’. 
-بثور الم وأورآمه وفروحه‎ )٤٥. 62 (. 
+بثور الم وأورآمه وفروحه )٤٥. 62 (. 
 Des aphtes, des tumeurs et des ulcères de la 
 
 
@@ -4485,7 +4485,7 @@ Ll. Le traducteur latin a employé improprement tpostema qui signifie
 « abcès », au lien de furor qui rend exactement e) 9. 
 
 2. IH esl ù remarquer que le titre latin re fait pas mention de la luette. 
-En outre, اورام‎ est rendu par apostemata qui signifie « abcès » et non 
+En outre, اورام est rendu par apostemata qui signifie « abcès » et non 
 « tumeurs ». 
 
 3. On a ici un nouvel exemple de ces mots techniques qui ont été sim- 
@@ -4495,39 +4495,39 @@ latiniste.
 
 96 AVENZOAR, SA VIE ET SES OEUVRES 
 Cap. VI. — De conquassatione dentium. 
-اهتزاز الاسنان‎ (fol. 62 r). 
+اهتزاز الاسنان (fol. 62 r). 
 De ébranlement des dents. 
 Cap. VII. — De perforatione dentium. 
-ثفب الاسنان‎ )٥1. 62 (. 
+ثفب الاسنان )٥1. 62 (. 
 De la carie dentaire. 
 
 
 Cap. VIII. — De stupore vel alligatione vel congelatione 
 dentium'!. 
-.1؟) ضرس الاسنان‎ 62 v(. 
+.1؟) ضرس الاسنان 62 v(. 
 
 
 De Pagacement des dents. 
 
 
 TRACTATUS VII. — De @gritudinibus Iabiorum et oris 
-امراض الشعاه وام‎ )]٥1. 62 (. 
+امراض الشعاه وام )]٥1. 62 (. 
 Des maladies des lèvres et de la bouche. 
 Cap. I. — De scissuris labiorum. 
-ششغفف الشهاه‎ )ا٥1.‎ 62 (. 
+ششغفف الشهاه )ا٥1. 62 (. 
 Des gerçures des lèvres. 
 Cap. II. — De alcola’. 
-الفلاع‎ (fol. 63 r). 
+الفلاع (fol. 63 r). 
 
 
 1. Les trois ablatifs que le traducteur a réunis dans ce titre ont un 
 sens unique, car, dans ce chapitre, il est question seulement de Pagace- 
 ment des dente qui, d'après Avenzoar, « est produit par J usage de mets 
-aids ل .« (الطعوم الفابضة) sادءعدنءاءة ده (الطعوم اغامضة)‎ "auteur 
+aids ل .« (الطعوم الفابضة) sادءعدنءاءة ده (الطعوم اغامضة) "auteur 
 indique le remêède qu'il applique ù cet accident. « Quant ù moi, dit-il, je 
 me borne ã employer le pourpier, choisi dans cette espèce qui est presque 
-complètement dépourvue d'acidité (ةذغيلll وانا انما استعملل من‎ 
-(احمغاء مى ذلك النوع الذى لايكاد يوجد له چضة‎ «. 
+complètement dépourvue d'acidité (ةذغيلll وانا انما استعملل من 
+(احمغاء مى ذلك النوع الذى لايكاد يوجد له چضة «. 
 
 2. Ce Traité n'est que la suite du précédent; le traducteur aurait done 
 
@@ -4547,17 +4547,17 @@ Cap. IH. — De nigritudine lingua.
 De la mélanoglossie. 
 Cap. 1¥. — De fetore oris. 
 
-)fo. 63 r.‏ شس الم 
+)fo. 63 r. شس الم 
 
 De la fétidité de la bouche. 
 Cap. V. — De tortura oris, 
 
-)f01. 63 r(.‏ لفوة الم 
+)f01. 63 r(. لفوة الم 
 
 De la distorsion de la bouche’. 
 Cap. Y1. — De corrosione labiorum. 
 
-.ا 63 f٥1.‏ ) اواکل الشھاة 
+.ا 63 f٥1. ) اواکل الشھاة 
 
 
 Des chancres des lèvres. 
@@ -4572,8 +4572,8 @@ Des maladies des yeux.
 Cap. 1. — De halahol’. 
 
 
-)f. 63‏ الحول 
-De la diplopie’.‏ 
+)f. 63 الحول 
+De la diplopie’. 
 
 
 1. Cest un des symptûmes de l'hémiplégie. 
@@ -4581,13 +4581,13 @@ De la diplopie’.‏
 š. Le texte dit que cette affection consiste en ce que le malade perçoit 
 
 
-deux images au lieu d'une. Dans usage courant, le mot حول‎ signifie 
+deux images au lieu d'une. Dans usage courant, le mot حول signifie 
 « strabisme » : c’est le sens que lui attribuent Hirschberg et Lippert 
 (Due Augenheilkunde des Ibn Sina, op. laud., p. 170). Les deux affections 
 ne sont pas toujours réunies, et on peut rencontrer la diplopie en dehors 
 
 
-du strabisme qu’ 4venzoar appelle non pas J mais .عراف‎ 
+du strabisme qu’ 4venzoar appelle non pas J mais .عراف 
 1 
 
 
@@ -4598,21 +4598,21 @@ Cap. II, — De inversatione* palpebrarum.
 
 
 .( 63 .01) الشتر ال اسعل 
-De Pectropion.‏ 
+De Pectropion. 
 
 
 Cap. IH. — De pustulis et exituris oculorum. 
-ثواليل الاججان وسُلعا‎ )]٥1. 63 (. 
+ثواليل الاججان وسُلعا )]٥1. 63 (. 
 Des excroissances et des kystes des pau- 
 
 pières. 
 
 Cap. IV. — De scabie oculorum. 
-جرب الاجعان‎ )fo1. 64 .ا‎ 
+جرب الاجعان )fo1. 64 .ا 
 De la blépharite ciliaire*, 
 
 Cap. V. — De conjonctione seu sigillatione’ oculorum. 
-.م 64 .1هf) العزاى الاجعان ويستى التحامها‎ 
+.م 64 .1هf) العزاى الاجعان ويستى التحامها 
 De l'agglutination des paupières. 
 
 
@@ -4644,16 +4644,16 @@ et dans plusieurs autres mots.
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 99 
-اعوجاج الشعر الى داخل منبتا وانفلابا‎ (fol. 64 ve). 
+اعوجاج الشعر الى داخل منبتا وانفلابا (fol. 64 ve). 
 Du trichiasis et de entropion. 
 
 Cap. VII. — De casu palpebrarum. 
-.1ه]) “انتشار الاشعار‎ 64 
+.1ه]) “انتشار الاشعار 64 
 Du ptosis. 
 
 
 Cap. VIII. — De generatione patularum* in palpebris. 
-الفہل ی الاشعار‎ )fه.‎ 65 (. 
+الفہل ی الاشعار )fه. 65 (. 
 
 
 De la phtiriase des paupières. 
@@ -4662,7 +4662,7 @@ De la phtiriase des paupières.
 Cap. IX. — De ordeolo in palpebris. 
 
 
-)٥1. 65 (.‏ الشعيرة 
+)٥1. 65 (. الشعيرة 
 
 
 De Forgelet. 
@@ -4671,8 +4671,8 @@ De Forgelet.
 Cap. X. — De fistula lacrimalium. 
 
 
-65 .1٥؟)‏ ناسور آمای العين 
-De la fistule lacrymale’.‏ 
+65 .1٥؟) ناسور آمای العين 
+De la fistule lacrymale’. 
 
 
 Cap. XI. — De carne addita in angulo lacrimali. 
@@ -4685,7 +4685,7 @@ De I'hypertrophie de la caroncule lacrymale'*.
 
 
 1, Le dietionnaire de Dozy traduit ,lZÈ] par « dilatation de la mem” 
-brane palpébrale »; ¢’ est « relãchement » qu'il faut dire, Quant ù ,سعر‎ 
+brane palpébrale »; ¢’ est « relãchement » qu'il faut dire, Quant ù ,سعر 
 il désigne non pas la paupière elle-même (¢yz>-) mais seulement son bord 
 libre; en arabe vulgaire il prend le sens de « cil », 
 
@@ -4704,34 +4704,34 @@ intéressant de remarquer que ce détail n’avait pas échappéê aux anciens,
 
 100 AVENZOAR, SA VIE ËT SES OEUVRES 
 Cap. XII. — De diminutione carnis in! lacrimali. 
-ن اللحة الق بى آمآی العین‎ (fol. 65 vo). 
+ن اللحة الق بى آمآی العین (fol. 65 vo). 
 
 De I'atrophie de la ET 
 
 Cap. XIH. — De «gritudinibus accidentibus in ipso oculo. 
-الاسراص الق عدث مى ذات العيس نمسا‎ )1٠ 
+الاسراص الق عدث مى ذات العيس نمسا )1٠ 
 
 65 v°). 
 
 Des maladies qui affectent ail lui-même. 
 
-Cap. XIV. — De ا‎ oculorum. 
-اجزاء العحين وترکیبا‎ )؟o1.‎ 66 (. 
+Cap. XIV. — De ا oculorum. 
+اجزاء العحين وترکیبا )؟o1. 66 (. 
 Des parties constitatives de Peil; de leur 
 
 agencement. 
 Cap. XV. — De propriis egritudinibus oculorum et prius 
 de pustulis et parvis apostematibus. 
-مراص العیں نھسہا وخصوصا البثرہ‎ )٤٥1. 66 (. 
+مراص العیں نھسہا وخصوصا البثرہ )٤٥1. 66 (. 
 Des maladies propres de Feil, et, en particulier, 
 des pustules (kératite phlycténoide). 
 
 Cap. XVI. — De variolis oculorum et dicitur eminentia. 
-النتوة‎ ) 01. 66 v°(. 
+النتوة ) 01. 66 v°(. 
 Du staphylome. 
 
 Cap. XVI. — De dilatatione pupillse et ejus coastrictione. 
-ااتساع الممدفة وضيفا‎ 1. 67 (. 
+ااتساع الممدفة وضيفا 1. 67 (. 
 
 
 De la mydriase et du myosis. 
@@ -4742,7 +4742,7 @@ De la mydriase et du myosis.
 2. C'est Téquivalent du grec qauxtic. 
 
 3, Sur ce mot, cf. ‘Alî ibn ‘Isa, traduil par Hirschberg et Lippert, 
-p. 201. Ces auteurs ont rendu şgîãڌ‎ par « saillie de la cornée » (Vorwöl- 
+p. 201. Ces auteurs ont rendu şgîãڌ par « saillie de la cornée » (Vorwöl- 
 buog der Hornhaut). 
 
 
@@ -4750,19 +4750,19 @@ AVENZOAR, SA VIE ET SES OEUVRES 101
 
 Cap. XVII. — De descensu aqu&® ad oculum. 
 
-(fol. 68 r°).‏ الانتشار' 
+(fol. 68 r°). الانتشار' 
 
 De la cataracte. 
 Cap. XIX. — De extractione cataractarum ab oculis. 
 
-(fol. 68 vw).‏ الفدح 
+(fol. 68 vw). الفدح 
 
 De l’abaissement* de la cataracte. 
 Cap. XX.— De obstructione vente seu pupille naturalis et 
 
 
 non naturalis’. 
-الصيف الذى يكون جى الحدفة طبعا او بغير طبع‎ ). 
+الصيف الذى يكون جى الحدفة طبعا او بغير طبع ). 
 69 r). 
 Du rétrécissement congénital ou accidentel de 
 la pupille. 
@@ -4777,15 +4777,15 @@ Lippert traduisent Ll par « Erweiterung der Pupille », c”est-a-dire
 mydriase. Il est trop clair que le mot n’a pas ici ce sens ; cela résulte ù 
 la fois du texte d'Avenzoar et de cette double observation que, dune 
 part, la mydriase et le myosis ont déjè fait objet du chapitre précédent, 
-et que, d’autre part, 'opération de la maladie ,انتشار ام مھ‎ décrite 
+et que, d’autre part, 'opération de la maladie ,انتشار ام مھ décrite 
 dans le chapitre suivant, est désignée sous le nom de „Ab : or ce terme 
 s”applique exclusivement ù Uopération de la cataracte, 
 
 2. Dans la cataracte, les oculistes arabes ne pratiquent pas Y'extraction, 
 mais seulement I"abaissement du cristallia opacifié, L’expression „ji 
-العين‎ signifie donc « abaisser le cristallin d’un ceil atteint de cataracte », 
+العين signifie donc « abaisser le cristallin d’un ceil atteint de cataracte », 
 et non « extraire la cataracte » comme écrit Dozy en s’inspirant des 
-pratiques modernes. Du reste, au sens propre, فدح‎ signife « percer, 
+pratiques modernes. Du reste, au sens propre, فدح signife « percer, 
 trouer », et non « inciser»; or cٌest une incision qu'il faut pratiquer pour 
 Yextraction, tandis qu’ une simple paracentèse sufft pour U'abaissement 
 du cristallin. 
@@ -4796,24 +4796,24 @@ elles montrent que le traducteur na rien compris au texte arabe, I] fallait
 
 
 1023 AVENZOAR, SA VIE ET SES dEUVRES 
-عى البصر بسبب كمية الروح الباصر‎ )]٥1. 69 (. 
+عى البصر بسبب كمية الروح الباصر )]٥1. 69 (. 
 De Ja diminution de Jacuité visuelle par affai- 
 blissement de la puissance sensorielle 
 (Amaurose). 
 Cap. XXII. — De constrictione nervi optici. 
-ضيف العصبة المجووة‎ )fه.‎ 69 (. 
+ضيف العصبة المجووة )fه. 69 (. 
 De « Jobstruclion »* du nerf optique. 
 Cap. XXHI. — De bhumiditate oculorum. 
-افراس رطوبات العیں‎ )f01. 70 .ا‎ 
+افراس رطوبات العیں )f01. 70 .ا 
 Des maladies des humeurs de eil. 
 Cap. XXIV. — De egritudinibus qu® fiunt in cunjunctiva 
 seu albedine oculorum. 
-اعراصس اللتم” واعراص بياص العين‎ ) 1. 70 (. 
+اعراصس اللتم” واعراص بياص العين ) 1. 70 (. 
 Des maladies qui atteignent la conjonctive ou 
 la sclérotique. 
 Cap. XXV. — De inflatione conjunctive absque aposte- 
 mate. 
-.اها) انتما ال لتحم من غير ورم‎ 1 
+.اها) انتما ال لتحم من غير ورم 1 
 De Y'enflure de la conjonctive en l'absence de 
 
 
@@ -4825,7 +4825,7 @@ dû ã « obstruction » du nerf optique par une humeur claire, De la le
 nom de « goutte sereine » que lon donnait jadis ã cette maladie, Le nerf 
 
 
-optique est appelé « nerf concave » جووة)‎ Aaeg) parce qu'il s’épanouit 
+optique est appelé « nerf concave » جووة) Aaeg) parce qu'il s’épanouit 
 sur la réltine comme dans la ¢coneavité dune cupule. 
 
 2. L’arabe He rêpond exactement, par sa formation, au latin « con - 
@@ -4835,26 +4835,26 @@ unctiva » et au français conjonctive.,
 AYENZOAR, SA VIE ET SES OEUVRES 103 
 
 
-Cap. XXVI. — De taffa’ qu»® est gutta rubra quۍ®‎ fit in 
+Cap. XXVI. — De taffa’ qu»® est gutta rubra quۍ® fit in 
 albedine oculoruın. 
-.اه) الطُروة‎ 1 
+.اه) الطُروة 1 
 Des taches hémorragiques de la sclérotique. 
 Cap. XXVII. — De granulis generatis in albedine" oculo- 
 rum. 
-البثرة ی اللتحم‎ )fo. 71 (. 
+البثرة ی اللتحم )fo. 71 (. 
 Des granulations de la conjonctive. 
 Cap. XXVIII. — De sciliel*. 
-السّبّل‎ )fها.‎ 71. 
+السّبّل )fها. 71. 
 . Du pannus. 
 Cap. XXIX. — De conjunctiva cum apostemate et sine 
 apostemate *. 
-.اه) الامعلاء الذی جدث بى اللتعم رشن تورم‎ 
+.اه) الامعلاء الذی جدث بى اللتعم رشن تورم 
 71 vo). 
 De la congestion de la conjonctive sans produc- 
 tion de tumeur. 
 Cap. XXX. — De subtilitate spiritus visibilis et ipsius in- 
 grossitie. 
-لطاوة الروح البأاصر وغلظه‎ )٤٥1. 71 (۰ 
+لطاوة الروح البأاصر وغلظه )٤٥1. 71 (۰ 
 De I'augmentation et de la diminution de 
 Tacuité visuelle. 
 1. Corruption de l'arabe farft. 
@@ -4870,26 +4870,26 @@ aurait dû imprimer,
 104 AVENZOAR, SA VIE ET SES GEUVRES 
 Cap. XXXI. — De his qu® extrinsecus* cadunt ad oculos 
 vel in nares vel in aures. 
-ما فط ټی العیں وما يفع ی الادن أو ټی الانى‎ 
+ما فط ټی العیں وما يفع ی الادن أو ټی الانى 
 (fol. 72 v° ã 73 r). 
 Des corps étrangers qui tombent dans Vail, 
 dans [oreille ou dans le nez. 
 Cap. XXXII. — De animalibus subintrantibus in aurem. 
-الهيرانات الق ننن بی الاذن‎ (fol. 72 v°). 
+الهيرانات الق ننن بی الاذن (fol. 72 v°). 
 Des animaux qui sont précipités dans l'oreille. 
 Cap. XXXII]. — De sanguisugis nares subintrantibus. 
-العلف الق تدخل چ الانيي‎ )fها.‎ 3. 
+العلف الق تدخل چ الانيي )fها. 3. 
 
 
 Des sangsues qui pénètrent dans les narines, 
 
 
 TracTaTus IX. — De egritudinibus cerebri. 
-امرأاض اجزاء الدماغ‎ (fol. 73 r”). 
+امرأاض اجزاء الدماغ (fol. 73 r”). 
 Des maladies des diverses parties de Pencé- 
 phale. 
 Cap. JI. — De #«gritudinibus anterioris partis cerebri. 
-.ا 73 .۵1) افراص اجزء القدم (وفيل المفدم) من الدماغ‎ 
+.ا 73 .۵1) افراص اجزء القدم (وفيل المفدم) من الدماغ 
 Des maladies de la portion antérieure de Pen- 
 céphale»*. 
 Cap. IH. — De egritudinibus media partis cerebri, 
@@ -4913,7 +4913,7 @@ interioris cerebri ex mala complexione fri-
 gida. 
 
 ما حدث بی البطن الاوسط ن الدماغ میں سوء الزأج 
-(fol. 74 r°).‏ 
+(fol. 74 r°). 
 
 Des accidents qui se produisent dans le ven- 
 tricule moyen du cerveau par suite dune 
@@ -4934,14 +4934,14 @@ provenientibus ex destructione seu corrup-
 
 tione complexionis totius cerebri. 
 
-(fol.‏ الاعرأاضس والامرأاشس التابعة لاختلال مزاج الدماغ 
+(fol. الاعرأاضس والامرأاشس التابعة لاختلال مزاج الدماغ 
 .)۷° 74 
 
 Des accidents et des maladies dus ã un trouble 
 de la complexion cérébrale. 
 
 Cap. VI. — De curatione punctur® nervi. 
-خسة العصب وعلاجہا‎ )fها.‎ 75 (. 
+خسة العصب وعلاجہا )fها. 75 (. 
 De la piqûre des nerfs et du traitement qui lui 
 
 
@@ -4958,7 +4958,7 @@ convient.
 Cap. VII. — De epilentia’ procedente a cerebro. 
 
 
-(fol. 75 v°).‏ الصرع و اليفظة او النوم 
+(fol. 75 v°). الصرع و اليفظة او النوم 
 
 De Fépilepsie survenant pendant la veille ou 
 pendant le sommeil. 
@@ -4968,14 +4968,14 @@ Cap. VII. — De epilentia procedente ex colligantia* ali-
 quorum membrorum a cerebro. 
 
 الصرع الذى يكون بيشاركة الاعضاء الوووة للدماغ 
-(fol. 77 r).‏ 
+(fol. 77 r). 
 
 De I'épilepsie due ã une connexion vicieuse 
 des parties du eorps avec Pencéphale’. 
 
 
 Cap. IX. — De mirath* que fit a partibus inferioribus. 
-الوسواس* الذى يكرن عن علة بى أليعدة وجيما فرب‎ 
+الوسواس* الذى يكرن عن علة بى أليعدة وجيما فرب 
 
 
 1. Mis incorrectement pour « epilepsia ». Le titre latin donne une idée 
@@ -4987,50 +4987,50 @@ bien imparfaite de la nature des matières traitées dans ce chapitre,
 
 4. Ce mot, qui ne figure pas dans le texte du manuscrit 2960 est arabe, 
 bien que les dictionraires ne le mentionnent pas : cest le part, actif de 
-la 4* forme de اورت زورث‎ signifie « causer ù quelqu’ un une peine », et 
-ممر اٿ‎ désigne toute affection Iypémaniaque. 
+la 4* forme de اورت زورث signifie « causer ù quelqu’ un une peine », et 
+ممر اٿ désigne toute affection Iypémaniaque. 
 
 5, Le chapitre commence par ces mots :; « ll est un waswds qui pro- 
 vient dune affection de Pestomac ou des organes voisins et qui porte le 
 
 
-و يکوت وسواس عن عله ھی العدة وما ھliلكکك( nom de m@rêûqqiyû‏ 
-ق est un adjectif relatif tiré de‏ مرافية Le mot‏ .» (تسمی لمرد 2 
+و يکوت وسواس عن عله ھی العدة وما ھliلكکك( nom de m@rêûqqiyû 
+ق est un adjectif relatif tiré de مرافية Le mot .» (تسمی لمرد 2 
 
 
-pluriel de ج‎ , qui désigne les parties molles situées au-dessous des 
+pluriel de ج , qui désigne les parties molles situées au-dessous des 
 cûtes flottantes et des cartilages costaux, ec’ est-a-dire les régions ombili- 
 cale et hypogastrique- Avenzoar dit que le malade s”imagine des choses 
 im possibles et absurdes, par exemple, qu'il est d'argile et qu’il doit éviter 
 le contact des murailles an de ne pas se casser. Les illusions de ce 
 genre sont accom pagnées de soliloquie, ce qui justifie le nom arabe de 
 
-4 9 ۴ gu “r ے ج م‎ 
-وسواس‎ donné è cette maladie, expression وسوس ا نفسة‎ 
+4 9 ۴ gu “r ے ج م 
+وسواس donné è cette maladie, expression وسوس ا نفسة 
 signifant « se parler tout bas û soi-même », L’auteur ajoute que, dans 
 cette affection, le malade est obsédé par des idées noires qui souvent le 
 
 
-AVENZOAR, SA VIE ET SES OEUVRES 1017‏ 
+AVENZOAR, SA VIE ET SES OEUVRES 1017 
 + 1 . 
 ما دن البطن الاسعل ورعن حرارة ره ج عو 
 
 
-(fol. 39 r°).‏ شرلېی رشیس 
-Du trouble mental causé par quelque maladie‏ 
+(fol. 39 r°). شرلېی رشیس 
+Du trouble mental causé par quelque maladie 
 
 
 de Festomac et de la région hypogastrique 
 voisine, ou par Il inflammation d’ une des 
 parties nobles. 
 Cap. X. — De opilatione’. 
-السدد‎ )fo1. 81 (۰ 
+السدد )fo1. 81 (۰ 
 De la thrombose. 
 Cap. XI. — De apoplexia. 
-السكحة ول اللرء‎ )fه1.‎ 81 
+السكحة ول اللرء )fه1. 81 
 De I'apoplexie. 
 Cap. XII. — De congelatione’. 
-علة الجمود رل الل‎ )٤1. 82 (. 
+علة الجمود رل الل )٤1. 82 (. 
 
 
 De la catalepsie. 
@@ -5044,14 +5044,14 @@ cêlite chronique, è l'hystérie, et peut-être aussi ù la pellagre qui amène
 si souvent ceux qui en sont alteints au suicide par submersion, en raison 
 d’un état d'esprit pathologique qui a reçu le nom d’hydromanie de Strum- 
 bio. — J’ajoute que sous le nom de « parties nobles » les médecins arabes 
-comprenaient ; le cerveau (gغlesl|),‎ le ceur ,(الفلب)‎ le foie (aıSJ|) et 
-les testicules .(الانتيان)‎ bL Rk de ces parties pouvait produire 
+comprenaient ; le cerveau (gغlesl|), le ceur ,(الفلب) le foie (aıSJ|) et 
+les testicules .(الانتيان) bL Rk de ces parties pouvait produire 
 le délire appelé communément « fièvre chaude »., 
 
 1. Ce terme n’est mentionné ni par Dı Cange ni par TE on le 
 trouve pourtant dans Diefenbach qui le traduit par « Stopfung », 
 
-2. L'expression él] ,ڪول‎ « par la puissance de Dieu », indique que 
+2. L'expression él] ,ڪول « par la puissance de Dieu », indique que 
 cet accident est subit, imprévu et inexpliqué ; Ja traduction latine a cherché 
 a rendre cette idée en ajoutant au titre : « De privatione motus subiti », 
 
@@ -5061,18 +5061,18 @@ porê ».
 
 108 AVENZOAR, SA VIE ET SES OEUVRES 
 Cap. XIII, — De subet'. 
-علة السبات‎ )٤٥1. 82 v(. 
+علة السبات )٤٥1. 82 v(. 
 De la léthargie. 
 Cap. XIV. — De sirsen!* caldo cum alienatione., 
-الىشرسام لجاز‎ )01. 83 
+الىشرسام لجاز )01. 83 
 Du délire aigu. 
 Cap. XV. — De perturbatione intellectus cum frigiditate, 
-الشرسام البأرد‎ (fol. 84 r). 
+الشرسام البأرد (fol. 84 r). 
 Du délire chronique. 
 
 
 Cap. XVI. — De manid. 
-الجنون‎ (fol. 84 v°). 
+الجنون (fol. 84 v°). 
 
 
 De la folie furieuse’. 
@@ -5083,7 +5083,7 @@ De la folie furieuse’.
 2. C'est une mauvaise transcription de arabe cirsdm, inconnu des lexi- 
 cographes, Avenzoar dit que Pon peut lire cirsûm, ou birsdm suivant la 
 prononciation courante adoptée par plusieurs auteurs anciens, On voit 
-que les lexiques se trompent gravement en attribuant û birsûrm (pl )ڊ,‎ le 
+que les lexiques se trompent gravement en attribuant û birsûrm (pl )ڊ, le 
 sens exclusif de « pleurésie », ~— Il est û peine besoin de dire que « caldo » 
 est mis, en bas-latin, pour « ealido ». 
 
@@ -5110,16 +5110,16 @@ dans la folie furieuse; elle n'existe que dans la rage et il est évident qu'il
 AVEÊNZOAR, SA VIE ET SES (OEUVRES 109 
 Cap. XVII. — De humididate qu&® oritur in cellula anterio- 
 ris partis cerebri et circa cerebrum. 
-الرطوبة الى تحدث فى البطن امفدم تول الدماغ‎ 
+الرطوبة الى تحدث فى البطن امفدم تول الدماغ 
 (fol. 86 r). 
 De Phydrocéphalie. 
 Cap. XVIII. — De scothomia quse in arabico dicitur 
 abscedar'’. 
-السدر‎ )٥1. 86 ٣. 
+السدر )٥1. 86 ٣. 
 Du vertige stomacal’*. 
 Cap. XIX. — De dolore totius capitis qui quidem in ara- 
 bico dicitur baidda. 
-البيضة‎ )foا.‎ 87 
+البيضة )foا. 87 
 De la cêéphalalgie . 
 
 
@@ -5142,8 +5142,8 @@ troubles digestifs et auquel elle donne le nom de « vertige stomacal » ou
 le déerit ainsi : « Il se produit un seder dû a des vapeurs fortes dont le 
 
 
-principe amer remonte par les artères jusqu’au cerveau » (ويعرض السد‎ 
-وهو عن المخرة سحاد الاختلاط مرارته تصعد فى العروف الضوارب الى‎ 
+principe amer remonte par les artères jusqu’au cerveau » (ويعرض السد 
+وهو عن المخرة سحاد الاختلاط مرارته تصعد فى العروف الضوارب الى 
 (glosJl. Notre auteur dit que, dans ce vertige, İe malade voit les objets 
 tournoyer autour de lui et qu'il finit par tomber par suile de son êtour- 
 dissement. 
@@ -5153,47 +5153,47 @@ passagèere, de la céphalée, douleur sourde et prolongée, souvent même
 
 
 110 AVENZOAR, SA VIE ET SES OEUVRES 
-Cap. XX. — De emigranea qu&ڱ‎ in arabico dicitur sechi- 
+Cap. XX. — De emigranea qu&ڱ in arabico dicitur sechi- 
 chia’. 
-الشفيغة‎ )]01. 89 v°(. 
+الشفيغة )]01. 89 v°(. 
 
 
 De la migraine. 
 
 
 TracTATUs X. — De egritudinibus colli. 
-أمرأس الرفبة‎ )]٥1. 90 
+أمرأس الرفبة )]٥1. 90 
 Des maladies du cou. 
 
 Cap. I. — De opilatione. 
-.1ه) السدد‎ 90 9. 
+.1ه) السدد 90 9. 
 De Pengorgement’. 
 
 
 Cap. II. — De relaxatione. 
 
 
-u م‎ 
+u م 
 
 
-)٥1. 90 (.‏ الرض والمسن 
+)٥1. 90 (. الرض والمسن 
 
 
 chronique. « Il survient parfois, dit-il, de la beyda : c’est une douleur 
 violente qui est la plupart du temps précédée d’une céphalée tenace ». 
 
 (وفد يعرض البمضة وذلكي وجع دید یتقدمهے فی اكتر الاحوال 
-on peut la rattacher soit‏ بيضة Quant a Porigine du mot‏ .صاع مرمن 
-au sens de « euf » soit ã celui de « casque de métal » que prend ce mot‏ 
-dans la langue classique : dans le premier cas, il y aurait une allusion ã‏ 
-la souffrance éprouvêée par le malade, ù qui il semble qu’ une bouie pesante‏ 
-se déplace ã 'iatérieur de son crêne chaque fois qu'il fait un mouvemeut;‏ 
-dans le second cas, on aurait cherché ù rappeler la localisation der la‏ 
-douleur répartie sur la surface du crane de manière ã donper la sensa-‏ 
-tion d'un casque qui le recouvrirait com plètement. C’est ce que les ınéde-‏ 
-cins modernes appellent « douleur en casque »; elle se rencontre dans‏ 
-certaines névroses el notamment dans la neurasthénie, Les dictionnaires‏ 
-.بيضة arabes ne notent pas la signification médicale de‏ 
+on peut la rattacher soit بيضة Quant a Porigine du mot .صاع مرمن 
+au sens de « euf » soit ã celui de « casque de métal » que prend ce mot 
+dans la langue classique : dans le premier cas, il y aurait une allusion ã 
+la souffrance éprouvêée par le malade, ù qui il semble qu’ une bouie pesante 
+se déplace ã 'iatérieur de son crêne chaque fois qu'il fait un mouvemeut; 
+dans le second cas, on aurait cherché ù rappeler la localisation der la 
+douleur répartie sur la surface du crane de manière ã donper la sensa- 
+tion d'un casque qui le recouvrirait com plètement. C’est ce que les ınéde- 
+cins modernes appellent « douleur en casque »; elle se rencontre dans 
+certaines névroses el notamment dans la neurasthénie, Les dictionnaires 
+.بيضة arabes ne notent pas la signification médicale de 
 
 1. Transcription incorrecte de l'arabe ceqiqa. 
 
@@ -5209,30 +5209,30 @@ Des fractures et des luxations (des vertèbres
 , cervicales). 
 
 Cap. III]. — De spasmo. 
-العشنے‎ (fol. 90 vo). 
+العشنے (fol. 90 vo). 
 Du torticolis, 
 
 Cap. IV. — De tremore. 
-الرعشة‎ ) 01. 91 (. 
+الرعشة ) 01. 91 (. 
 Du tremblement rythmique'. 
 
 Cap. VY. — De mgritudinibus spondilium colli. 
-امراض المفار‎ )1. 92 (. 
+امراض المفار )1. 92 (. 
 Des maladies des vertèbres cervicales. 
 
 Cap. VI. — De dislocatione spondilium colli, 
-انخزال بفار الرفبة ذأاڻثت اليمين وذاٹ االشمال‎ )1. 
+انخزال بفار الرفبة ذأاڻثت اليمين وذاٹ االشمال )1. 
 
 93 r). 
 De la luxation des vertèbres cervicales vers la 
 droite ou vers la gauche. 
 
 Cap. VII. — De egritudinibus nuch®. 
-.01ا) انراصس النضاع‎ 93 °. 
+.01ا) انراصس النضاع 93 °. 
 Des maladies de la moelle. 
 
 Cap. VIII. — De apostemate nuche. 
-التورم الذی چجدث فی النخاع‎ (fol. 94 r). 
+التورم الذی چجدث فی النخاع (fol. 94 r). 
 
 
 Des tumeurs de la moelle. 
@@ -5248,28 +5248,28 @@ arabe.
 
 112 AVENZOAR, SA VIE ET SES CEUVRES 
 Cap. IX. — De opilatione nucha. 
-الستة الق تحدث بى الخضاع‎ )٤ها.‎ 94 ٠ 
+الستة الق تحدث بى الخضاع )٤ها. 94 ٠ 
 De engorgement de la moelle. 
 Cap. X. — De apostematibus que= fiunt circa guttur. 
-رام الق تحدث هى الرفبة‎ gy (fol. 95 r). 
+رام الق تحدث هى الرفبة gy (fol. 95 r). 
 Des tumeurs du cou. 
 Cap. XI. — De solutione continuitatis colli. 
-عرض ټی ألرفبة ن تورف لاتصال‎ la (fol. 96 r). 
+عرض ټی ألرفبة ن تورف لاتصال la (fol. 96 r). 
 De la solution de continuité du cou. 
 Cap. XII. — De inflatione facta in epigloto. 
-انعجاخ اللہاة‎ (fol. 96 vo). 
+انعجاخ اللہاة (fol. 96 vo). 
 De J enflure de la luette’. 
 Cap. XIII. — De squinantia’. 
-امراص اللوز‎ )٤1. 97 .ا‎ 
+امراص اللوز )٤1. 97 .ا 
 Des amygdalites. 
 Cap. XIV. — De apostematibus accidentibus cann® pul- 
 monis. 
-اورم فصبة الرية‎ (fol. 98 r°). 
+اورم فصبة الرية (fol. 98 r°). 
 Des tameurs de la trachée. 
 Cap. XV. — De raucedine vocis. 
 
 
-(fol. 99 r).‏ ا 
+(fol. 99 r). ا 
 
 
 De enrouement. 
@@ -5283,23 +5283,23 @@ glotte.
 3. Dans le langage algérien, cette racine a donnê naissance au quadri- 
 
 
-litère .بے‎ 
+litère .بے 
 
 
 AVENZOAR, SA VIE ET SES (OEUVRES 113 
 Cap. XVI. — De pustulis in meri seu in ysofago. 
-الفروح والبشر الق تحدث وی المری‎ (fol. 100 r°). 
+الفروح والبشر الق تحدث وی المری (fol. 100 r°). 
 Des ulcères et des pustules de Taesophage. 
 Cap. XVII. — De corruptione et putrefactione in gula et 
 meri et eorum partibus adjacentibus in tem- 
 pore epidemig&., 
-الع الذنى عدث فى ألرى عند الموتان العظيم‎ 
-ووفىت الوباء‎ ))01. 100 r°(. 
+الع الذنى عدث فى ألرى عند الموتان العظيم 
+ووفىت الوباء ))01. 100 r°(. 
 De la gangrène de Yasophage pendant les 
 grandes épidémies et en temps de peste. 
 Cap. XVIII. — De privatione sensus et motus et de relaxa- 
 tione meri ysofagi. 
-ما چدث فى العضل الذى فى المرى‎ )٥1. 100. 
+ما چدث فى العضل الذى فى المرى )٥1. 100. 
 Des affections de la tunique musculaire de l’ee- 
 
 
@@ -5307,11 +5307,11 @@ sopha ge.
 
 
 TRacTATUs XI. — De egritudinibus pulmonis. 
-امراش اأرية‎ (fol. 101 v°). 
+امراش اأرية (fol. 101 v°). 
 Des maladies du poumon. 
 
 Cap. I. — De @gritudinibus pulmonis*. 
-امراص الرية‎ )٤٥1. 101 (۰ 
+امراص الرية )٤٥1. 101 (۰ 
 
 
 Des maladies du poumon. 
@@ -5327,14 +5327,14 @@ dans les détails du suvjet.
 114 AVENZOAR, SA VIE ET SES OEUVRES 
 Cap. II. — De apostemate pulmonis., 
 
-(fol. 102 vy).‏ الورم الذی د ټی الربة 
+(fol. 102 vy). الورم الذی د ټی الربة 
 
 Des tumeurs du poumon. 
 Cap. II. — De tussi qu» provenit a mala complexione et 
 
 omnibus aliis speciebus. 
-ر د‎ 
-السعال الذی ٭دث م سوہ امزاج‎ )]٥1. 108 v(. 
+ر د 
+السعال الذی ٭دث م سوہ امزاج )]٥1. 108 v(. 
 De la toux causée par une mauvaise idiosyn- 
 
 
@@ -5342,14 +5342,14 @@ crasie.
 
 
 TRacTaTus X[l. — De egritudinibus cordis. 
-امراض الفاب‎ )1. 109 (. 
+امراض الفاب )1. 109 (. 
 Des maladies du ceur. 
 Cap. I — De #gritudinibus in generali!. 
-امرایں الفلب‎ )٥1. 109 (. 
+امرایں الفلب )٥1. 109 (. 
 Des maladies du ceur en général. 
 Cap. IH. — De tremore cordis qute“ arabice dicitur alta- 
 dech?. 
-گلا ختادے*‎ (fol. 109 v°)., 
+گلا ختادے* (fol. 109 v°)., 
 Des palpitations. 
 
 
@@ -5374,14 +5374,14 @@ assimile donc les palpitations aux tremblements fibrillaires et au frisson,
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 115 
-الخمفان؛‎ )]٥1. 110 
+الخمفان؛ )]٥1. 110 
 
 
 De la tachycardie, 
 
 
 Cap. I¥Y.— De aqua qut congregatur in marsupio cordis. 
-الرطوبة الق تعرس بى غفاآء الفلب‎ )۴۵1. 110 (. 
+الرطوبة الق تعرس بى غفاآء الفلب )۴۵1. 110 (. 
 
 
 De la péricardite avec épanchement. 
@@ -5402,14 +5402,14 @@ carde.
 
 
 Cap. VI. — De ethica’* cordis. 
-.اه]) دف الفالب‎ 111 
+.اه]) دف الفالب 111 
 
 
 De la myocardite. 
 
 
 Cap. VII. — De apostemate qrod fit in marsupio cordis. 
-.ا) اورام غذاء الفلب‎ 11 
+.ا) اورام غذاء الفلب 11 
 
 
 Des tumeurs du péricarde. 
@@ -5417,8 +5417,8 @@ Des tumeurs du péricarde.
 
 1. Cest ù tort que les diclionnaires traduisent ce mot par « palpita~ 
 tion », comme JAl. Avenzoar nous en donne la définilion : « Le kafa- 
-qûn est simplement une accélération des mouvements normaux » (اخعغان‎ 
-هو اثرید کف حرکة الطسيعة)‎ Lil. C'est assez dire qu'il n'y a pas 
+qûn est simplement une accélération des mouvements normaux » (اخعغان 
+هو اثرید کف حرکة الطسيعة) Lil. C'est assez dire qu'il n'y a pas 
 d’arythmie comıne dans I’iktilûj. 
 
 3. I s°agit des concrétions fibro-calcaires et des fausses membranes 
@@ -5434,30 +5434,30 @@ suivre avec assurance.
 116 AVENZOAR, SA VIE ET SES OEUVRES 
 
 TRacrTaTus XIII. — De egritudinibus epatis'. 
-امراض اککید‎ )1. 111 
+امراض اککید )1. 111 
 Des maladies du foie. 
 
 Cap. I. — De epate et de tribus speciebus hydropisis. 
-.اتا) الكبد والانواع الثلائه من الاستسفاء‎ 112 ٠(. 
+.اتا) الكبد والانواع الثلائه من الاستسفاء 112 ٠(. 
 Du foie et des trois sortes d' hydropisie®. 
 
 Cap. II. — De apostemate hepatis. 
 
 .( 112 .1) ورم الكبد 
-De la tumeur du foie.‏ 
+De la tumeur du foie. 
 
 Cap. III. — De opilatione epatis. 
-.01ا) سدة الکید‎ 113 (. 
+.01ا) سدة الکید 113 (. 
 De engorgement du foie. 
 
 Cap. IV. — De dolore epatis. 
-وجع الكيد‎ (fol. 113 r). 
+وجع الكيد (fol. 113 r). 
 
 De la colique hépatique. 
 
 Cap. V. — De mgritudinibus splenis. 
 
-)٥1. 113 (.‏ امراض الطحال 
+)٥1. 113 (. امراض الطحال 
 
 
 Des maladies de la rate’. 
@@ -5466,9 +5466,9 @@ Des maladies de la rate’.
 1. Pour « hepadis », hellénisme substitu aut latin « jeeoris ». 
 
 
-2. Avenzoar distingue Y'anasarque (ى”n=il| ,(الاستسسغاأء‎ "ede me 
-tympanvique ou météorisme (ıطزl) (الاستلسغاأء ء٤أءءة' ا» ,(الاستسغاء‎ 
-.الرقیى)‎ Il attribue ces trois sortes dhydropisie û un trouble des fonec-= 
+2. Avenzoar distingue Y'anasarque (ى”n=il| ,(الاستسسغاأء "ede me 
+tympanvique ou météorisme (ıطزl) (الاستلسغاأء ء٤أءءة' ا» ,(الاستسغاء 
+.الرقیى) Il attribue ces trois sortes dhydropisie û un trouble des fonec-= 
 tions digestives Par suite duquel le chyme (y0gwaS) est incom plètement 
 élaboré, joint ù une insuffisance rénale, 
 
@@ -5478,39 +5478,39 @@ rapport ã ceux qui s"occupent des maladies du foie, non pas une annexe
 mais une enclave, Avenzoar indique divers spécifiques contre la sclêérose 
 
 
-de la rate إلطعال)‎ = Ed 5 
+de la rate إلطعال) = Ed 5 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 111 
 Cap. VI. — De ytericia' citrina. 
 
 
-)٥1. 114‏ الیرفاںن لاصعر 
+)٥1. 114 الیرفاںن لاصعر 
 
 
 De Pictère. 
 
 
 TRACTATUS XIV. — De egritudinibus que funt in sysac*. 
-راض مراف البطن‎ (fol. 115 r). 
+راض مراف البطن (fol. 115 r). 
 Des maladies de abdomen. 
 
 Cap. I. — De scissura sysac. 
-عرش ټی مراف البطن س الفترف‎ la (fol. 115 1°). 
+عرش ټی مراف البطن س الفترف la (fol. 115 1°). 
 De la hernie abdominale. 
 
 Cap. II. — De vulnere ventris. 
-جراحات البطن‎ )٤1. 116 (۰ 
+جراحات البطن )٤1. 116 (۰ 
 
 
 Des blessures de abdomen. 
 
 
 TRACGTATUS XV. — De passionibus stomaci. 
-أمراضص العدة‎ )؟٥1.‎ 117 (۰ 
+أمراضص العدة )؟٥1. 117 (۰ 
 Des maladies de estomac. 
 Cap. I. — De ethica? stomaci. 
-دی العدة‎ )fه1.‎ 117 (. 
+دی العدة )fه1. 117 (. 
 
 
 De Jatrophie de Festomac. 
@@ -5521,7 +5521,7 @@ Avenzoar menlionne cet accident comme consécutif aux maladies du foie,
 et il déclare qu'il y reviendra ultérieurement. 
 
 2. Ce mot paraît provenir d’uae mauvaise lecture de Parabe merdgg 
-.(مراف)‎ A propos de ce terme, v, supra, tr. IX, cap. IX, note. 
+.(مراف) A propos de ce terme, v, supra, tr. IX, cap. IX, note. 
 
 3. A propos de ce mot, v. supra, p. A15, n. 3. 
 
@@ -5529,7 +5529,7 @@ et il déclare qu'il y reviendra ultérieurement.
 118 AVENZOAR, SA VIE ET SES OEUVRES 
 Cap. II. — De apostemate stomaci. 
 
-(fol. 118 r°).‏ اورم اإعدة 
+(fol. 118 r°). اورم اإعدة 
 
 Des tumeurs gastriques. 
 
@@ -5537,10 +5537,10 @@ Des tumeurs gastriques.
 Cap. JIH. — De veruca qute oritur in stomaco. 
 
 
-(fol. 119 r).‏ النوع ص الل الذى عرض ټی إأعدة 
-De 'espèce de verrue qui prend naissance dans‏ 
-Festomac' (cancer).‏ 
-Cap. IV, — De ficu quۍ® fit in stomacho que in arabico‏ 
+(fol. 119 r). النوع ص الل الذى عرض ټی إأعدة 
+De 'espèce de verrue qui prend naissance dans 
+Festomac' (cancer). 
+Cap. IV, — De ficu quۍ® fit in stomacho que in arabico 
 
 
 dicitur dalebari*. 
@@ -5551,7 +5551,7 @@ dicitur dalebari*.
 homme... qui ne pouvait digérer ses aliments el qui était sujet ù une 
 fièvre rémittente, tantöt violente, tantêt faible. }| accusait une diarrhée 
 légère avec lientérie, et on une savait ù quoi attribuer le mal dont il se 
-(رایت عند ما "نى الشقى على رجلا... لا ينی اضم طعامة « اادد چ نودام‎ 
+(رایت عند ما "نى الشقى على رجلا... لا ينی اضم طعامة « اادد چ نودام 
 
 سکوای). 
 
@@ -5577,28 +5577,28 @@ de celle-ci justifie, dans le classement systématique adoplé par Avenzoar,
 la place attribuée par lui ã cette affeclion qu'il range parmi les Lumeurs 
 
 
-(فرو ع) et non parmi les ulcères‏ (اورام) 
+(فرو ع) et non parmi les ulcères (اورام) 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 119 
-.اها) الدبيلة‎ 120 (. 
-De Iulcère de ێFestomac.‎ 
+.اها) الدبيلة 120 (. 
+De Iulcère de ێFestomac. 
 Cap. Y. — De humoribus diversis imbibitis in flegmatico 
 stomacho. 
-ما شرب أإعحدة ن لاخلاط المخيتلمة‎ (fol. 120 °). 
+ما شرب أإعحدة ن لاخلاط المخيتلمة (fol. 120 °). 
 Du catarrhe gastrique. 
 Cap. VI. — De motu stomaci qui dicitur in arabico folab', 
 latine vero singultus. 
-الفواف‎ )f٥1. 123 (. 
+الفواف )f٥1. 123 (. 
 Du hoquet®. 
 
 
 TRacrTaTus XVI. — De egritudinibus pectoris. 
-امراضس الصدر‎ )1. 124 (. 
+امراضس الصدر )1. 124 (. 
 Des maladies de la poitrine. 
 
 Cap. I. — De aposlemate pectoris et privatione anhelitus, 
-اورم الصدر ولاخسعای الذى بتعا‎ (fol. 125 r). 
+اورم الصدر ولاخسعای الذى بتعا (fol. 125 r). 
 Des tumeurs de la cavité thoracique et de Fop- 
 
 
@@ -5615,7 +5615,7 @@ cst pris ici non pas dans le sens de « sanglot » qui lui est attribué en
 arabe litléral, mais dans celui de « hoquet » qu'il prend dans arabe vul- 
 gùire des pays barbaresques. 
 
-2. Aveuzoar distingue neltement le hoquet (فlgs)‎ de la nausée ,(تىهوع)‎ 
+2. Aveuzoar distingue neltement le hoquet (فlgs) de la nausée ,(تىهوع) 
 lnquelle est produite, dit-il, par une surabondance de la pilnite de Pes- 
 10mac. 1 
 
@@ -5624,36 +5624,36 @@ lnquelle est produite, dit-il, par une surabondance de la pilnite de Pes-
 
 
 Cap. H.— De ulcerihus et scissuris' que funt in pectore. 
-الجراحات وا روف الى تعر مى الصدر‎ ) 01.125 
+الجراحات وا روف الى تعر مى الصدر ) 01.125 
 Des blessures et des perforations de la cage 
 thoracique. 
 Cap. HI. — De scabusia, item de pleuresi. 
-* .(°ء 125 .1هf) الشوصة‎ 
+* .(°ء 125 .1هf) الشوصة 
 Des tumeurs de la plèvre. 
 Cap. 1V. — De apostematibus lateris. 
-الورم الذى يعر بى الحم الذى بين لاصلاع وهذه‎ 
-ری :دات اجب‎ ill! (fol. 126 ¥). 
+الورم الذى يعر بى الحم الذى بين لاصلاع وهذه 
+ری :دات اجب ill! (fol. 126 ¥). 
 Des tumeurs intercostales. 
 Cap. V. — De scissura venarum et pectoris’. 
-ادشای عرف ی داحل الصدر‎ )f٥ا.‎ 126 
+ادشای عرف ی داحل الصدر )f٥ا. 126 
 Des r sanguins dans la cavité tho~ 
 racique. 
 Cap. VI.— De apostematibus que fiunt in panniculo quod 
 dividit pectus in longitudine in duo. 
-لاورام التى تعحدث جى الغشآء الذى يفسم الصدر طرلا‎ 
+لاورام التى تعحدث جى الغشآء الذى يفسم الصدر طرلا 
 (fol. 127 v*). 
 
 
 1, C'est « vulneribus » qu’il fallait écrire, Quant ù « seissuris », İl rend 
-très mal] le mot خروف‎ employé dans le texte. 
+très mal] le mot خروف employé dans le texte. 
 
-2. Les dictionnaires de Bocthor et de Belot considèrent شوصة‎ comme 
+2. Les dictionnaires de Bocthor et de Belot considèrent شوصة comme 
 équivalent ù plearésie : c’est une erreur. Avenzoar explique clairement 
 ce terme en disant: « Pour désigner İles tumeurs qui se produisent 
 sur la plèvre de Pun des deux cûtés de la poitrine, on a coutume 
 
 
-d'employer le mot cûşû » (عما کان م اد کی الغشاء ان من‎ 
+d'employer le mot cûşû » (عما کان م اد کی الغشاء ان من 
 3. Il aurait fallu 4 « in pectore ». En outre, « scissura » ne rend 
 pas l'arabe dlÃı| qui signifie « dêbordeınent ». 
 
@@ -5661,7 +5661,7 @@ pas l'arabe dlÃı| qui signifie « dêbordeınent ».
 AVENZOAR, SA VIE ET SES OEUVRES 121 
 Des tumeurs du médiastin. 
 Cap. YII. — De passionibus dyafragmatis. 
-امراص الججاب‎ )01. 129 
+امراص الججاب )01. 129 
 
 
 Des maladies du diaphragme. 
@@ -5674,15 +5674,15 @@ TRACTATUS I. — De @gritudinibus inlestinorum.
 
 
 .( 130 .1) امراض البطس اسول“ وما ويه 
-Des maladies des organes contenus dans la‏ 
-cavité abdominale.‏ 
+Des maladies des organes contenus dans la 
+cavité abdominale. 
 
 
 Cap. I. — De egritudinibus intestinorum generalium. 
 
 
-(fol. 130 v°).‏ امرأاضص البطن لاسبل واورأمه 
-Des maladies et des tumeurs des organes abdo-‏ 
+(fol. 130 v°). امرأاضص البطن لاسبل واورأمه 
+Des maladies et des tumeurs des organes abdo- 
 
 
 minaux. 
@@ -5697,13 +5697,13 @@ Cap. H. — De debilitate virtutis expulsivee intestinorum.
 De J'atonie intestinale. 
 
 
-1. Littéralement Jamil المطن‎ signihe » 1e bas ventre », Mais i est 
+1. Littéralement Jamil المطن signihe » 1e bas ventre », Mais i est 
 impossible de traduire ainsi, parce que celte expression a, chez nous, 
 un sens plus particulier et s”applique plutêt ù ensemble des organes 
 contenus dans le petit bassin. Chez les médecins arabes, 1a distinction 
 
 
-s"établit entre مراف‎ qui désigne la région située immêédiatement au- 
+s"établit entre مراف qui désigne la région située immêédiatement au- 
 dessous des fausses cûtes, et Jal abal qui se dit de la région sous- 
 jacente, La délimitation entre ces deux zones serait un plan horizontal 
 «tangent ù la partie la plus déclive de la grande courbure de Pestomac, 
@@ -5717,19 +5717,19 @@ Avenzoar l'emploie pour désigner le bol fécal.
 
 
 Cap. III. — De ventositate intestinorum. 
-ذكر ما يعرض جى العاء بسہب ریاح تحتف بیہا‎ 
+ذكر ما يعرض جى العاء بسہب ریاح تحتف بیہا 
 (fol. 132 v°). 
 Des effets produits par les gaz intestinaux non 
 évacués. 
 Cap. IV. — De retentione* fecum et suarum specierum. 
-انواع احثباس التفل‎ (fol. 132 vo). 
+انواع احثباس التفل (fol. 132 vo). 
 Des divers modes de constipation. 
 Cap. V.— De excoriatione intestinorum. 
-الذى يعرض بى البعاء‎ ١ الس‎ (lol. 133 r). 
+الذى يعرض بى البعاء ١ الس (lol. 133 r). 
 Des érosions intestinales. 
 Cap. VI. — De emorroydis. 
-انبعاث دم س اسھل ویکون ذلك الشرج* واذا تمادی‎ 
-ذلك سمی براسیر‎ )٤٥1. 134 
+انبعاث دم س اسھل ویکون ذلك الشرج* واذا تمادی 
+ذلك سمی براسیر )٤٥1. 134 
 
 
 Des hémorragies anales et des hêmorroides. 
@@ -5747,49 +5747,49 @@ Des maladies des reins.
 1 Le texle de la traduecliou porte « recoctione »; celui de la table donne 
 « relentione » qui traduit bien le terme arabe. 
 
-2. Les dictionnaires traduisent کي‎ par « dysenterie » ; e’est une 
+2. Les dictionnaires traduisent کي par « dysenterie » ; e’est une 
 de ses sigoilications. Les érosions intestinales peuvent coin cider avec Ja 
 dysenterie, mais il est trop clair que ces deux accidents ne se confondent 
 pas. 
 
-3. Le mot مر ج‎ désigne litléralement une fenle de rocher par laquelle 
+3. Le mot مر ج désigne litléralement une fenle de rocher par laquelle 
 l'eau s’éeoule. Cest, d’après nolre auleur, le nom que Fon donne au flux 
 sanguin du fondement lorsqu’il est passager; s'il se prolonge, c'est qu'on 
-a affaire aux ډواسیر‎ ou hémorroides. 
+a affaire aux ډواسیر ou hémorroides. 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 123 
 
 Cap. I. — De renibus. 
-اکل‎ )fo1. 135 r). 
+اکل )fo1. 135 r). 
 
 Des reins. 
 
 Cap. II, — De lapide renum. 
-.1ه) الحصاة الترلدة بى الكلى‎ 135 
+.1ه) الحصاة الترلدة بى الكلى 135 
 De la lithiase rénale. 
 
 Cap. II. — De restrictione sanguinis qui exit de virga. 
-فطع سیل الدم الحارج من الفضصيب‎ )01. 136 
+فطع سیل الدم الحارج من الفضصيب )01. 136 
 De l['hémostase dans les hématuries. 
 
 Cap. JV. — De lapide vesicie. 
-.1ه) حصاة المغانة رل الل‎ 137 °(. 
+.1ه) حصاة المغانة رل الل 137 °(. 
 Du calcul vésical. 
 
 Cap. V. — De apostemate renum. 
-ورم الکلی‎ )1. 138 
+ورم الکلی )1. 138 
 De la tumeur des reins. 
 
 Cap. YI. — De mala complexione renum. 
-ما خدث فی الکلی من امراص عن سوء امراج‎ )اا١‎ 
+ما خدث فی الکلی من امراص عن سوء امراج )اا١ 
 
 139 r°). 
 Des maladies des reins qui résultent d'une 
 dyscrasie. 
 
 Cap. VII. — De solulione conlinuitatis renum et vesica. 
-انتفاص انصال الكلى بالشانة‎ )٤ه1.‎ 141 (. 
+انتفاص انصال الكلى بالشانة )٤ه1. 141 (. 
 De la rupture des uretères. 
 
 1. lı auteur ajoute au nom de la maladie : « par la puissance de Dieu », 
@@ -5802,7 +5802,7 @@ doutes qui planent sur Pétiologie.
 124 AVENZOAR, SA YIE ET SES OEUVRES 
 Cap. VIII. — De debilitate vesicae et exitu involuntarie 
 urinêe. 
-ضعي الثانة وخروج البول منہا‎ )؟٥1.‎ 142 (۰ 
+ضعي الثانة وخروج البول منہا )؟٥1. 142 (۰ 
 De la faiblesse de vessie (hyperesthésie vési- 
 
 
@@ -5810,12 +5810,12 @@ cale)' et de Pincontinence d’urine.
 
 
 TRracTaTus III. — De raicis*, 
-.ا) الایاں‎ 143 
+.ا) الایاں 143 
 Des testicules. 
 Cap. I. — De ogritudinibus testiculorum et sterilitate que 
 ex mala complexione ipsorum procedit. 
-علل لادلیین وانفطاع ايلاد عند الرجل ھن سوء‎ 
-مزاجهما‎ )to1. 143 v°(. 
+علل لادلیین وانفطاع ايلاد عند الرجل ھن سوء 
+مزاجهما )to1. 143 v°(. 
 Des affections des teslicules, et de la stérilitê 
 qui résulte, chez homme, de leur mauvaise 
 syncrasile’. 
@@ -5838,36 +5838,36 @@ que les testicules étaient rangés par les ancieas parmi les parties nobles,
 nommées en arabe €el-a{û' er-ra’isd, Cest, sans doute, cette épithète 
 Fa’is que le traducteur a latinisée. 
 
-3. Avenzoar attribue cette stérilité ù ıı excès d'hu midilé (وطوبة وضلية)‎ 
+3. Avenzoar attribue cette stérilité ù ıı excès d'hu midilé (وطوبة وضلية) 
 dans Pidiosyncrasie. 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 125 
-اورام الانشين‎ (fol. 146 r"). 
+اورام الانشين (fol. 146 r"). 
 Des tumeurs des testicules +, 
 Cap. III. — De mala complexione sicca testiculorum. 
-ما یعرش کی الانشیی ٥ں سوء الزأج اليابس‎ 
+ما یعرش کی الانشیی ٥ں سوء الزأج اليابس 
 (fol. 148 r°). 
 Des conséquences d’ une syncrasie trop sèche 
 des testicules, 
 Cap. IV. — De crepatura. 
-.اه؟) لاسترخاء‎ 148 
+.اه؟) لاسترخاء 148 
 De l'impuissance virile. 
 Cap. Y. — De #«gritudinibus que fiunt in bursa testicu* 
 lorum. 
-علل الخريطة‎ )fه1.‎ 149 (. 
+علل الخريطة )fه1. 149 (. 
 
 
 Des maladies du scrotum. 
 
 
 TRracTaTus IV. — De #gritudinibus virge®. 
-امراص الفضیب‎ )٥1. 149 (. 
+امراص الفضیب )٥1. 149 (. 
 Des maladies de la verge. 
 Cap. I. — De opilatione que fit in virga causa lapidis vel 
 alterius alicujus rei. 
-السدة بى الفضيب اما لحصاة راما لفیے غالیظ او لام‎ 
-عط‎ (fol. 149 1°). 
+السدة بى الفضيب اما لحصاة راما لفیے غالیظ او لام 
+عط (fol. 149 1°). 
 
 
 De I'obstruction du canal de Yurèthre par un 
@@ -5879,12 +5879,12 @@ De I'obstruction du canal de Yurèthre par un
 126 AVENZOAR, SA VIE ET SES OEUVRES 
 calcul, par du pus épais ou par du sang frais’, 
 Cap. II. — De privatione sensibilitatis virg®. 
-.اه) عسر اجس بى الفضيب‎ 149 
+.اه) عسر اجس بى الفضيب 149 
 De l'anesthésie de la verge. 
 Cap. HI. — De foraminibus quce fiunlt in virga. 
 
 نوع س اكمرة عدت وى الفصيب وخاصة فى الكمرة 
-(fol. 149 vo).‏ 
+(fol. 149 vo). 
 
 Du bouton analogue ù la pustule charbonneuse 
 qui survient sur la verge et, en particulier 
@@ -5901,7 +5901,7 @@ TRACTATUS V. — De egritudinibus vulvee.
 
 
 .ا 150 .1) امرایں لارحام الفروج 
-Des maladies de la mairice’ et de la vulve.‏ 
+Des maladies de la mairice’ et de la vulve. 
 
 
 Cap. I. — De sterilitate propter malam complexionem. 
@@ -5910,7 +5910,7 @@ Cap. I. — De sterilitate propter malam complexionem.
 1. C’est-ù-dire par un caillot provenant dune hémorragie intra-uré- 
 thrale ou d’ une hématurie. 
 
-2. H s'agit du chancre mou ou chancrelle, Le mot وة‎ qui désigne 
+2. H s'agit du chancre mou ou chancrelle, Le mot وة qui désigne 
 la pustule charbonneuse s'applique aussi parfois ù I'érysipèle. Avenzoar 
 traitait la chancrelle par des applications d’absınthe associée ù Peau de 
 roses, el il prescrivait au malade de manger de Ja laitue, 
@@ -5918,77 +5918,77 @@ roses, el il prescrivait au malade de manger de Ja laitue,
 3. L’auteur s’oceupe dans ce chapitre de Yéjaculalion qui ne projeitte 
 
 
-. ر 2 ور ى‎ 8 2 
-pas le sperme assez loin (Jg3 ,(قێى اطژړی غير الى‎ ce ui peut être 
-une cause de stérilité, et de Yineurvation anormale de la verge gAۍll)‎ 
+. ر 2 ور ى 8 2 
+pas le sperme assez loin (Jg3 ,(قێى اطژړی غير الى ce ui peut être 
+une cause de stérilité, et de Yineurvation anormale de la verge gAۍll) 
 
 
-dont les conséquences peuvent être analogues»‏ ٫الذی‏ یعرض فی الذكر) 
-Le traducleur a omis ce mot qui existe dans le texte,‏ ,4 
+dont les conséquences peuvent être analogues» ٫الذی یعرض فی الذكر) 
+Le traducleur a omis ce mot qui existe dans le texte, ,4 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 121 
 
 
-(fol. 150 1°).‏ إاوساد المنى ٹں وء عزأج الرحم 
-De la destruction des qualités du sperme par la‏ 
-mauvaise syncrasie de la matrice,‏ 
-Cap. II. — De apostemate maltricis.‏ 
-(fol. 151 vo).‏ اورم الرحم 
-Des tumeurs de la matrice.,‏ 
-Cap. HIF. — De corrosione matricis.‏ 
-E2‏ 
-v°(.‏ 152 .1هf)‏ تاکل الرحم 
-De Pulcère phagédenique de la matrice.‏ 
-Cap. IV. — De dislocatione matricis,‏ 
-)]٥1. 152 ۷(.‏ استرخاء الرحم 
-Du déplacement de la matrice par relûchement‏ 
-des ligaments.‏ 
-Cap. VY. — De fluxu menstruorum’.‏ 
-)]٥1. 153 (۰‏ اجراط درور الطمث 
-De la métrorragie.‏ 
-Cap. VI. — De retentione menstruorum.‏ 
+(fol. 150 1°). إاوساد المنى ٹں وء عزأج الرحم 
+De la destruction des qualités du sperme par la 
+mauvaise syncrasie de la matrice, 
+Cap. II. — De apostemate maltricis. 
+(fol. 151 vo). اورم الرحم 
+Des tumeurs de la matrice., 
+Cap. HIF. — De corrosione matricis. 
+E2 
+v°(. 152 .1هf) تاکل الرحم 
+De Pulcère phagédenique de la matrice. 
+Cap. IV. — De dislocatione matricis, 
+)]٥1. 152 ۷(. استرخاء الرحم 
+Du déplacement de la matrice par relûchement 
+des ligaments. 
+Cap. VY. — De fluxu menstruorum’. 
+)]٥1. 153 (۰ اجراط درور الطمث 
+De la métrorragie. 
+Cap. VI. — De retentione menstruorum. 
 .1 154 .۵1ا) امتغاع الطمث 
-De Yaménorrhée.‏ 
-Cap. YII. — De opilatione et sigillatione que accidit collo‏ 
-matricis *.‏ 
-L’ auteur comprend sous cette rubrique I’antéversion, la rétrover-‏ .1 
-sion, la latéroversion et le prolapsus.,‏ 
-Cette traduction est très infidèle,‏ .2 
-Le traducteur s’esl mépris sur la nature de ce vice de conforma-‏ .3 
-tion; il ne s’agit pas du col de la matrice, mais des organes génilaux‏ 
+De Yaménorrhée. 
+Cap. YII. — De opilatione et sigillatione que accidit collo 
+matricis *. 
+L’ auteur comprend sous cette rubrique I’antéversion, la rétrover- .1 
+sion, la latéroversion et le prolapsus., 
+Cette traduction est très infidèle, .2 
+Le traducteur s’esl mépris sur la nature de ce vice de conforma- .3 
+tion; il ne s’agit pas du col de la matrice, mais des organes génilaux 
 
 
-externes de Ja femme (فرو چ(‎ ll peut y avoir soil des synéchies congé- 
+externes de Ja femme (فرو چ( ll peut y avoir soil des synéchies congé- 
 nitales ou cicatricielles, soit un hymen imperforé, 
 
 
 128 AVENZOAR, SA VIE ET SES GEUVRES 
 
 
-(lol.‏ الرشف الذى یعرض أن پکون ی البروج 
+(lol. الرشف الذى یعرض أن پکون ی البروج 
 .)1° 154 
-De I'occlusion vağinale.‏ 
-Cap. VIII. — De laniatione matricis',‏ 
-154 .1ه٤)‏ اجا القرج 
+De I'occlusion vağinale. 
+Cap. VIII. — De laniatione matricis', 
+154 .1ه٤) اجا القرج 
 
 
 De la déchirure de la vulve. 
 
 
 TracTaTus VI. — De #egritudinibus ossium. 
-امراضس العظام‎ )1. 154 (. 
+امراضس العظام )1. 154 (. 
 Des maladies des os. 
 Cap. I. — De mala complexione et fractura ossis. 
-ا‎ 
+ا 
 De la mauvaise constitution de Fos et de sa 
 fragilité. 
 Cap. II. — De superadditione ossis. 
 Mit “a 
-خشونة املاس العظام‎ )01. 156 °(. 
+خشونة املاس العظام )01. 156 °(. 
 De la périostite*. 
 Cap. III. — De scissura ossis in longitudine. 
-انشفافی العظم طول‎ )٤1. 156 (. 
+انشفافی العظم طول )٤1. 156 (. 
 Des fêlures osseuses. 
 Cap. IV. — De fractura ossis causa doloris. 
 
@@ -6004,26 +6004,26 @@ polie de os devient rugueuse,
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 129 
-انکسار العظم عند شدة الاوجاع‎ )٤ها.‎ 156 ۷(. 
+انکسار العظم عند شدة الاوجاع )٤ها. 156 ۷(. 
 De la fracture spontanée des os accompagnée 
 
 de violentes douleurs’. 
 
 Cap. V. — De ingrossitione ossis preter naturam. 
-الروادات' بی العظام‎ )]٥1. 157 (۰ 
+الروادات' بی العظام )]٥1. 157 (۰ 
 De Uhyperostose. 
 
 
 TracTaTus VII. — De egritudinibus qu® accidunt univer- 
 saliter in carne totius corporis. 
-عحدث ټی جسم الانساں عہونا من الامراض‎ la (fol. 
+عحدث ټی جسم الانساں عہونا من الامراض la (fol. 
 158 r”). 
 Des maladies qui affectent économie générale. 
 Cap. I. — De egritudinibus quse accidunt universaliter in 
 carne totius corporis sicut sunt vesic® et 
 pruritus. 
-الامراص التى تحدث فى الجسم عپرما مس اعلاء الى‎ 
-اسعله لاورام والدماميل والحكة والفروح‎ )٤۵1. 158. 
+الامراص التى تحدث فى الجسم عپرما مس اعلاء الى 
+اسعله لاورام والدماميل والحكة والفروح )٤۵1. 158. 
 Des maladies qui affectent le corps en général, 
 de haut en bas : des tumeurs, des abcès, du 
 
@@ -6038,7 +6038,7 @@ vives douleurs, comme Aveazoar Pindique fort bien. Le traducteur a mal
 rendu sa pensée en écrivant « causa doloris » : la douleur n’est pas la 
 cause de la fracture, elle accompagne. 
 
-2. Le mot رعادة‎ signifie litléralement « coussiu »; il fait image et 
+2. Le mot رعادة signifie litléralement « coussiu »; il fait image et 
 désigae d’heureuse façon les formations osseuses qui prennent l"aspect 
 d'un coussinet appliqué entre l'os et son périoslte. La traduclion latine 
 est mauvaise : elle laisse supposer qu"il s’agit d'une exagération du 
@@ -6048,7 +6048,7 @@ calibre de Ios,
 130 AVENZOAR, S4 VIE E SES OEUVRES 
 Cap. II. — De variolis'. 
 4 1 
-الجدرى والحصبة والبهف لاسود والسلع‎ )٤ها.‎ 161 
+الجدرى والحصبة والبهف لاسود والسلع )٤ها. 161 
 De la variole, de la rougeole, de la lèpre noire 
 et des tubercules fibro-crétacés. 
 
@@ -6060,14 +6060,14 @@ fricationem nec aliqua alia causa.
 
 
 .( 162 .ا) البرص 
-De la lèpre blanche*‏ 
+De la lèpre blanche* 
 
 
 Cap. 1V. — De morphea alba qu® rubescit ex fricatione. 
-البهف الابیض‎ )1. 162 
+البهف الابیض )1. 162 
 De la dartre farineuse*. 
 Cap. V. — De morphea nigra. 
-الهف الاسود‎ )٤ه1.‎ 162 °. 
+الهف الاسود )٤ه1. 162 °. 
 De la lèpre noire’. 
 
 
@@ -6080,12 +6080,12 @@ pore.
 1. Dans le latin médical du moyen ãge on entendait notamment par 
 « variol® » ce que nous appelons aujourd'hui « maladies éruptives ». 
 
-2. On oppose la lèpre blanche «(برص)‎ variété de la lèpre maculeuse 
+2. On oppose la lèpre blanche «(برص) variété de la lèpre maculeuse 
 ou lisse, ã la lèpre noueuse ou tuberculeuse (pli) L'auteur explique 
-le mot ڊرص‎ en disant : « Cest une blancheur brillante qui se produit sur 
+le mot ڊرص en disant : « Cest une blancheur brillante qui se produit sur 
 I'épiderme, qui ne rougit pas par le froltement et qui ne saigne pas lors- 
-qu’ on Penlame » (هو بیاض ساطع يکون کی المشرة اذا دک حمر‎ 
-جرم م يدم)‎ 151g. Cette affection portait, en latin, les noms de « morphea 
+qu’ on Penlame » (هو بیاض ساطع يکون کی المشرة اذا دک حمر 
+جرم م يدم) 151g. Cette affection portait, en latin, les noms de « morphea 
 alba » et de « vitiligo alba ». Cf. p. 69. 
 
 3. J'ai conservé la vieille expression de « dartre farineuse » bien quelle 
@@ -6100,8 +6100,8 @@ melas » ou « vitiligo nigra ». Cf. p, 69.
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 131 
-' الخیلار‎ )fه1.‎ 162 v(. 
-ر‎ 
+' الخیلار )fه1. 162 v(. 
+ر 
 
 
 Du purpura hémorragique. 
@@ -6111,33 +6111,33 @@ Cap. VII. — De vesicis duris quie arabice dicuntur alcella,
 
 
 id est petrosae*. 
-السلع‎ (fol. 163 r"). 
+السلع (fol. 163 r"). 
 
 
 Des tubercules fbro-cretacés. 
 
 
 Cap. VIII. — De verucis et poris. 
-الثوالل ۃ‎ )foا.‎ 163 °(. 
+الثوالل ۃ )foا. 163 °(. 
 
 
 Des végétations et des nievi. 
 
 
 Cap IX. — De tineositate, 
-ازاز‎ )٥1. 163 v( 
+ازاز )٥1. 163 v( 
 
 
 De l'eczéma. 
 
 
 1. Avenzoar explique ainsi ce terme : « Cette maladie est produite 
-simplement par une petite quantité de sang ا‎ s’extravase par les per- 
+simplement par une petite quantité de sang ا s’extravase par les per- 
 
 
-tuis des capillaires » las| (وذلک انما هو عن روج شیء من الدم م‎ 
-و الرفيغة الشعرية)‎ Les lexicographes roudront bien conslater 
-que le ınot 5| اور‎ (sing. : a4 اور‎ désigne les vecines en général, et non pas 
+tuis des capillaires » las| (وذلک انما هو عن روج شیء من الدم م 
+و الرفيغة الشعرية) Les lexicographes roudront bien conslater 
+que le ınot 5| اور (sing. : a4 اور désigne les vecines en général, et non pas 
 
 seulement 1 veincs abaliek comme is le prétendent. 
 
@@ -6151,7 +6151,7 @@ teur l'explique en disant : « Il y en a plusieurs espèces, une entre autres
 qui contient un liquide épais analogue au sang et qui ressemble û une 
 
 
-e tache de Purpura » وهی انواع مہا ما جیه رطوبة‎ 
+e tache de Purpura » وهی انواع مہا ما جیه رطوبة 
 4. Au sujet de cette maladie, Pauteur s 'exprime ainsi : « İl se produit 
 sur le corps une dermite hypertrophique et rugueuse, counue sous le 
 
@@ -6164,12 +6164,12 @@ le Lltempéêrament ».
 
 
 Cap. X. — De a cutis “. 
-انفصير الجلد‎ )٤٥1. 164 
+انفصير الجلد )٤٥1. 164 
 
 
 De la e 
 Cap. XI — De lepra*. 
-٠ الجذام وهو الذى يسمي العلة الكبرى‎ (fol. 164 r). 
+٠ الجذام وهو الذى يسمي العلة الكبرى (fol. 164 r). 
 
 
 De la lèpre tuberculeuse dite aussi « maladie 
@@ -6185,12 +6185,12 @@ Cap. XII. — De caldar’.
 De 1a paralysie et de la parésie. 
 Cap. XIII — De feleg*. 
 
-)fo1. 168 r).‏ الا 
+)fo1. 168 r). الا 
 
 De hémiplégie. 
 Cap. XIV. — De spasmo. 
 
-)٤٥1. 168 (.‏ التشتے ؛ 
+)٤٥1. 168 (. التشتے ؛ 
 
 
 f1. Cette traduction est mauvaise ; le nom arabe signifie littéralement 
@@ -6198,17 +6198,17 @@ f1. Cette traduction est mauvaise ; le nom arabe signifie littéralement
 de la sclérodermie, 
 
 2, Cette affection portait jadis le nom de lèpre tuberculeuse ou noueuse, 
-Les lexiques ont le tort de rendre جذام‎ par « éléphantiasis »; e'est 
+Les lexiques ont le tort de rendre جذام par « éléphantiasis »; e'est 
 
 
-qui a ce sens, comme on le verra plus loin (cap. xxv). Le‏ ڌgÎ‏ العبل 
-jJuddm (lèpre {uberculeuse), le barag (lèpre blanche) et le bahaq-aswad‏ 
-epre noire) sont trois variétés de la lèpre Yraie et reconnaissent pour‏ 
-cause le bacille de Hansen,‏ 
+qui a ce sens, comme on le verra plus loin (cap. xxv). Le ڌgÎ العبل 
+jJuddm (lèpre {uberculeuse), le barag (lèpre blanche) et le bahaq-aswad 
+epre noire) sont trois variétés de la lèpre Yraie et reconnaissent pour 
+cause le bacille de Hansen, 
 
 3. Ls texte êcrit en réalité \yaS : la substitution de U] au J final est 
 fréquente dans le manuscrit 2960, — Il est intéressant de remarquer que 
-le nom de « grande maladie » (المرض الكيير)‎ est donné, de nos jours, 
+le nom de « grande maladie » (المرض الكيير) est donné, de nos jours, 
 en Algérie, ù la syphilis, 
 
 4. Corrupliou de Parabe gadur., 
@@ -6221,7 +6221,7 @@ quelles que soient leur nature et leur gravité, Avenzoar dit que cet aceident
 
 
 ‘na! hS 
-est ordinairement app e1٤ .تراز‎ 
+est ordinairement app e1٤ .تراز 
 
 
 AVENZOAR, SA VIE ET SES OEUVRES 133 
@@ -6229,12 +6229,12 @@ AVENZOAR, SA VIE ET SES OEUVRES 133
 De la convulsion. 
 Cap. XV. — De pulsatione. 
 
-1 الاختلاج‎ (fol. 168 v°). 
+1 الاختلاج (fol. 168 v°). 
 
 Diu tremblement spasmodique. 
 Cap. XVI. — De saltu. 
 
-(fol. 168 v°).‏ الرقدة 
+(fol. 168 v°). الرقدة 
 
 Des sursauts., 
 Cap. XVII. — De tremore. 
@@ -6245,7 +6245,7 @@ De J’ataxie.
 
 
 Cap. XVIII. — De assoab qui latine dicitur pedoscelli, 
-الصوابة‎ )٤01. 169 (. 
+الصوابة )٤01. 169 (. 
 
 
 Du rouget, 
@@ -6259,7 +6259,7 @@ porte quel organe,
 naires lui attribuent les sens de « tremblement » et de « peur », C'est le 
 
 
-pluriel de عد‎ issu de la racine Ae, qui, û la 1"* forme, signifie « ton- 
+pluriel de عد issu de la racine Ae, qui, û la 1"* forme, signifie « ton- 
 ner », et û la 8° forme, « trembler», D'après Avenzoar, on appelle ra ‘ad 
 le mouvement brusque et parfois suivi d'évanouissement que produisent 
 une émotion subite, un saisissement, ou même la commotion qni résulte 
@@ -6273,9 +6273,9 @@ d'un violent coup de tonnerre,
 savez, n'est autre chose que le mouvement qui résulte d'un conflit et 
 d’une lutte entre la faculté motrice dun membre et le poids de celui-ci, 
 de sorte que, tour ã tour, la faculté motrice tend ã soulever le membre, 
-tandis que son poids tend û le ramener vers la lerre ». İS (واما الرعشة‎ 
-ھ ا اضطراب و بین الغوة اماملة لو‎ e علمت‎ 
-.بتعاقي)‎ Cette définilion 8 "applique ã merveille a aux troubles ataxiques 
+tandis que son poids tend û le ramener vers la lerre ». İS (واما الرعشة 
+ھ ا اضطراب و بین الغوة اماملة لو e علمت 
+.بتعاقي) Cette définilion 8 "applique ã merveille a aux troubles ataxiques 
 de la paralysie générale et du tabes, ainsi qu’au tremblement sénile, 
 
 4, Ce terme a déja été employé (i I, tr. I, c. xıı} pour désigner lea 
@@ -6287,13 +6287,13 @@ lentes de pouz, lci il prend un sens tout ù fait dilférent et s'applique
 
 Cap. XIX. — De vena que dicitur mediana et est egritudo 
 quae pro majori parte accidit nigris. 
-العرف الدنى ؛‎ (fol 169 r). 
+العرف الدنى ؛ (fol 169 r). 
 De la filaire de Médine. 
 
 
 Cap. XX. — De verme qui oritur sub cuti et de combus- 
 tione ejus. 
-دآء البفر‎ )٤01. 169 
+دآء البفر )٤01. 169 
 
 
 De la cysticercose*, 
@@ -6304,13 +6304,13 @@ récoltes) ; il suffit pour sen convaincre de lire ce que dit auteur : « Il
 se produit, ù la surface du corps, quelque chose que l'on nomme aş-şo'dhb 
 et qui est ionelus dans Ja peau. Si on desquame celle-ci, il en sort, ã cer- 
 tains endroits, un animal extrêmement petit et presque imperceptible » , 
-(وٹ#حدٿ ھی اددان کی ارا شسیء جعر وه الناس بالصۇاب وهو‎ 
-ڊدکون فی املد وخر ج فشر اجلد من مواضع منهة حبوان صعغير‎ 
+(وٹ#حدٿ ھی اددان کی ارا شسیء جعر وه الناس بالصۇاب وهو 
+ڊدکون فی املد وخر ج فشر اجلد من مواضع منهة حبوان صعغير 
 
 On ne saurait songer û acare de la lê 2 n'est pas visible û Peil 
 nu. 
 
-1. Le sens exact de العرف اللدنى‎ est « Îla veine de Médine ». Celle 
+1. Le sens exact de العرف اللدنى est « Îla veine de Médine ». Celle 
 dênomination rappelle l'aspect que prend la peau soulevée par le parasite 
 comme elle le serait par nne veine variqueuse. Avenzoar dit que cette 
 maladie atteint surtout les nègres : ce détail a été reproduit par le tra- 
@@ -6320,13 +6320,13 @@ ductear dans le titre latin.
 enire peau et chair un ver; on a coutame d appeler cet accident « mala= 
 « die bovine », ù cause de la fréquence de ce parasite chez les beeufs. Ce 
 ver rampe sous la peau, et si le médecin tarde ù intervenir, il arrive sou- 
-vent qu'il gagne eil, par où il sort en délruisant organe » )2ۍد‎ 
+vent qu'il gagne eil, par où il sort en délruisant organe » )2ۍد 
 
 
 بمن حلد المدن وتحمه دود جرت العادة جتسميته دآء البقر پسبست 
 
 
-انہا تکونِ کی ر قدي تین ا ان واا (pee‏ 
+انہا تکونِ کی ر قدي تین ا ان واا (pee 
 
 
 إلعين): 
@@ -6342,14 +6342,14 @@ sation, et de panser Ja brûlure suivant les règles de l'art,
 
 AVENZOAR, SA VIE ET SES OEUVRES 135 
 XXI. — De vermibus qui oriuntur in intestinis. 
-الصھار‎ )٥1. 170 .ا‎ 
+الصھار )٥1. 170 .ا 
 Des ascarides lombricoides. 
 XXII. — De cucurbitis. 
-حب الفرع؛‎ )٤1. 170 (. 
+حب الفرع؛ )٤1. 170 (. 
 Des tenias. 
 XXIII]. — De vermibus minutis et parvis qui oriuntur 
 in inferiori parte intestinorum. 
-الدود الصغار البيض‎ )01. 170 (. 
+الدود الصغار البيض )01. 170 (. 
 
 
 Des oxyures vermiculaires. 
@@ -6372,7 +6372,7 @@ Des varices.
 De Féléphantiasis®. 
 XXXVI, — De cancro. 
 
-(fol. 171 r°).‏ السرطان 
+(fol. 171 r°). السرطان 
 
 
 Du carcinome. 
@@ -6411,24 +6411,24 @@ confondu ces deux affections.
 
 136 AVENZOAR, SA VIE ET SES OEUVRES 
 Cap. XXYIII. — De dolore quri fit in substantia' intestini. 
-لاوجاع ی العضل جى تعس العاء‎ (fol. 171 vw). 
+لاوجاع ی العضل جى تعس العاء (fol. 171 vw). 
 Des entérites, 
 Cap. XXIX. — De dolore qui fit ex labore et fatigatione. 
 Des courbatures. 
 Cap. XXX. — De podagra que arabice dicitur anancras’, 
-ت‎ 
-النفرس‎ (fol. 172 r). 
+ت 
+النفرس (fol. 172 r). 
 De la goutte. 
 Cap. XXXI. — De scissuris qus& accidunt pedibus et ma- 
 nibus et aliis membris. 
-الشف‎ ) f01. 173 °. 
-خشفو‎ 
+الشف ) f01. 173 °. 
+خشفو 
 Des crevasses. 
 Cap. XXXII. — De egritudinibus unguium. 
-مراص للاظعار‎ )٥1. 173 
+مراص للاظعار )٥1. 173 
 Des maladies des ongles. 
 Cap. XXXII. De sciatica. 
-عر النسًاه‎ )؟٥1.‎ 173 
+عر النسًاه )؟٥1. 173 
 1. Le mot substantia rend très mal le texte : ce n'est pas toute la 
 « substance » de l"intestin qui est intéressée dans les douleurs de Jenté- 
 rite; celles-ci sont dunes ù la contraction tétanique de la tunique muscu- 
@@ -6441,12 +6441,12 @@ en arabe vılgaire en-naqras.,
 3. Avenzoar dit que c'est ainsi qu'on appelle eouramment cette affec- 
 
 
-tion. Le mot عرف‎ est pris ici non pas dans Je sens de « vaisseau » mais 
+tion. Le mot عرف est pris ici non pas dans Je sens de « vaisseau » mais 
 
 
-dans celui de « fibre »; quant فسا‎ (duel ,سيان‎ pluriel ,(اتنساي‎ 
+dans celui de « fibre »; quant فسا (duel ,سيان pluriel ,(اتنساي 
 o"est le nom du nerf soiatique. En rêalité, il seraıt plus logique d"appeler 
-1a cia) ue .وع عرق السا‎ 
+1a cia) ue .وع عرق السا 
 
 
 AVENZOAR, SA VIE ET SES dJEUVRES 137 
@@ -6456,30 +6456,30 @@ De la sciatique.
 
 
 Cap. XXXIV. — De doloribus hypocondriorum. 
-' اوجاع الشراسیی‎ )٤۵1. 173 
+' اوجاع الشراسیی )٤۵1. 173 
 
 
 Des névralgies intercostales. 
-Cap. XXXV. — De apostemalibus quڱ®‎ fiunt sub spatula 
+Cap. XXXV. — De apostemalibus quڱ® fiunt sub spatula 
 
 
 dextra vel sinisira. 
 
 
-)f01. 174 (.‏ النغلان ہ 
+)f01. 174 (. النغلان ہ 
 
 
 Des verrues séniles û dégénérescence épithé- 
 liomateuse. 
 ` Cap. XXXVI. — De apostematibus que dicuntur doggaz’. 
-الداحس‎ (fol. 175 v°). 
+الداحس (fol. 175 v°). 
 
 
 Du panaris. 
 
 
-1. Le mot SE (ou (شرسب‎ signife « cûle asternale », 
-Avenzoar dit que ces douleurs partent des hypochondres (خاصرتان)‎ et 
+1. Le mot SE (ou (شرسب signife « cûle asternale », 
+Avenzoar dit que ces douleurs partent des hypochondres (خاصرتان) et 
 s’étendent un peu plus haut. . 
 
 2, Au sujet de cette maladie, Avenzoar s’exprime ainsi : « Il peut se 
@@ -6491,8 +6491,8 @@ versilé, qui se sont adounées aıı travail intellectuel et qui ont été obs�
 dées par les préoccupations : c’ était le cas de mon père, a qui Dieu fasse 
 
 
-misêéricorde1 » (م#عدث فى البدن النغلات وھی اورام تکورن سىت‎ 
-الكت عابر الى داحل تعرض جى الممين وهی الشمال ... وانما تعرضٍ‎ 
+misêéricorde1 » (م#عدث فى البدن النغلات وھی اورام تکورن سىت 
+الكت عابر الى داحل تعرض جى الممين وهی الشمال ... وانما تعرضٍ 
 Les petites tumeurs dites « verrues séniles » dont il s’agit ici acquiè- 
 rent un volume variant de celui dune lentille ã celui dune fève ; elles 
 siègent û la poitrine et sur le dos, le plus souvent vers les épaules, La 
@@ -6503,7 +6503,7 @@ travaux et les chagrins.
 3. Corruption de Iarabe dihdûs (lg), forme vulgaire employée 
 
 
-en Syrie pour dû/ûs (eg=.|5). Avenzoar em ploie دانجسس‎ p1. (دواحسس‎ 
+en Syrie pour dû/ûs (eg=.|5). Avenzoar em ploie دانجسس p1. (دواحسس 
 2 
 
 
@@ -6515,17 +6515,17 @@ LIBER Ili
 
 [TRacrTarus J] —*, 
 — Rememoratio’* de febribus. 
-ا ییات‎ )fه1.‎ 176 (. 
+ا ییات )fه1. 176 (. 
 (Rappel du) Traité des fièvres, 
 
 
 —  Gapitulum de febre colerica. 
-الممى الق تحدث تعفن الحلط الصھراوی وهی‎ 
-جى يوم ون ف‎ )؟٥.‎ 7 ۷). 
+الممى الق تحدث تعفن الحلط الصھراوی وهی 
+جى يوم ون ف )؟٥. 7 ۷). 
 De la fièvre qui vicie la bile jaune, cٌest-a-dire 
 de la fièvre diaire’* et de la fièvre tierce. 
 ¬.  Capitulum de febre cotidiana flegmatica. 
-اجى البلغمية‎ )٥١. 178 
+اجى البلغمية )٥١. 178 
 De la fièvre pituiteuse*. 
 —  Capitulum de sanguinea febre. 
 
@@ -6533,13 +6533,13 @@ De la fièvre pituiteuse*.
 178 .اه؟) المي الدموية 
 
 
-et non داحوس‎ (pl. .(دواحیس‎ Il prétend que cette affection est facile- 
+et non داحوس (pl. .(دواحیس Il prétend que cette affection est facile- 
 
 
 ment guérie par des applications de cêrımen ou de pain mûchêé, Il ajoute 
 
 
-que le vulgaire dit plutût 2û’ ec-cûkù (dکوشلا‎ s Î5), qui sigoifie « maladie 
+que le vulgaire dit plutût 2û’ ec-cûkù (dکوشلا s Î5), qui sigoifie « maladie 
 produite par Pépine », Op sait que le pararis survient précisément ù la 
 suite de IJ"introduction dans les Lissus d'un corps acéré recouyert de 
 germes palhogènes. 
@@ -6562,20 +6562,20 @@ des fièyres » avait déjû vu le jour au moment de la publication du Teysfr.
 AVENZOAR, SA VIE ET SES OEUVRES 139 
 De la fièvre de sang. 
 — Gapitulaum de melancolica febre. 
-انتفال جی یوم جیمن هو سوداوی الى جی ربع‎ )1. 
+انتفال جی یوم جیمن هو سوداوی الى جی ربع )1. 
 178 v°). 
 De la transformation de la fièvre quotidienne 
 en fièvre quarte chez les atrabilaires. 
 — Cura febris tertiane non pure que fit in colera 
 mixta flegwmate grossicit. 
-.اه؟) علا اللكرائية والزجارية‎ 179 
+.اه؟) علا اللكرائية والزجارية 179 
 Du traitement des fièvres [tierces ictériques] 
 dites Kurrdtiyda et zinjdriyat. 
 — De febribus compositis. 
-.1ه؟) ميات المتزجة خلال‎ 179 (. 
+.1ه؟) ميات المتزجة خلال 179 (. 
 Des fièvres mixtes. 
 — Signa febris terliante. 
-علامات جى الغب‎ )٤٥1. 179 ۷ 
+علامات جى الغب )٤٥1. 179 ۷ 
 Des symptêmes de la fièvre tierce. 
 
 
@@ -6598,15 +6598,15 @@ fièvre de sang,
 
 140 AVENZOAR, SA VIE ET SES GEUVRES 
 
-)٥1. 179 v°-180 (.‏ صعة جچی سودوخس' 
-Description de la fièvre synoque.‏ 
+)٥1. 179 v°-180 (. صعة جچی سودوخس' 
+Description de la fièvre synoque. 
 
 — Signa febris quartanee. 
-.1ه؟) صهة العليل بالحمى السوداوية‎ 180 ”(. 
+.1ه؟) صهة العليل بالحمى السوداوية 180 ”(. 
 Description clinique de la fièvre atrabilaire. 
 
 ~— De ethica et cura ejus. 
-جى الدف‎ )f٥1. 180 .ا‎ 
+جى الدف )f٥1. 180 .ا 
 
 
 De la fièvre hectique’. 
@@ -6616,7 +6616,7 @@ TRacTaATus IL,
 
 
 —~ De crisi. 
-البعرانات‎ (fol. 182 r). 
+البعرانات (fol. 182 r). 
 
 
 1. Le mot gig n'est que la transcription du grec ovoyoç (con- 
@@ -6629,13 +6629,13 @@ ou embarras gastrique fébrile,
 2. C’est un des noms de la fièvre quarte. Le titre arabe signifie litté- 
 ralement « Description du malade atteint de f{ièvre quarte » : c'est donc 
 ce que nous appelons aujourd’hui uae « description clinique », Bien que 
-les mots صعفة‎ ٤t وصعی‎ soient tous deux des msşdars dc la 1"* forme de 
-5ئ ,وصف‎ ne sont pas absolument synonymes dans la technologie médi- 
-cale; tandis que صعة‎ conserve le sens de « deseription » qu'il affecte 
+les mots صعفة ٤t وصعی soient tous deux des msşdars dc la 1"* forme de 
+5ئ ,وصف ne sont pas absolument synonymes dans la technologie médi- 
+cale; tandis que صعة conserve le sens de « deseription » qu'il affecte 
 daê la langue littéraire, Şe g prend plutêt celui d' « ordonnance » et 
 
 
-devient ainsi l'équivalent de .وة‎ 
+devient ainsi l'équivalent de .وة 
 
 3. Si le mot « hectique » vient manifestement du gree Éxrrxéç auquel 
 on le rattache, je ne crois pas qu'on puisse admettre que le bas-latin 
@@ -6655,22 +6655,22 @@ Des phénomènes critiques’.
 
 
 TRacTaTus III, — De epidemia. 
-هراض الو باثية‎ (fol. 185 °). 
+هراض الو باثية (fol. 185 °). 
 Des maladies épidémiques. 
 Cap. I. — De epidemia quae provenit ex corruptione aeris*. 
-الحميات الو باثة‎ )fه1.‎ 185 (. 
+الحميات الو باثة )fه1. 185 (. 
 Des fièvres épidémiques. 
 Cap. II. — De epidemia quse provenit ex potu aqu&® pu- 
 tride fetidee. 
-الوبآء النى يدث ع المياه الراكدة‎ )٤٥1. 186 (. 
+الوبآء النى يدث ع المياه الراكدة )٤٥1. 186 (. 
 Des maladies épidémiques causées par Jab- 
 sorption d'eaux stagnantes. 
 
 
 Cap. III] — De squinantia et de dislocatione spondilium 
 colli. 
-الذجة الق تحدث بسبب باد الهوآء وانمزال حَرّز‎ 
-` .1ه) الففار س العنق‎ 186 
+الذجة الق تحدث بسبب باد الهوآء وانمزال حَرّز 
+` .1ه) الففار س العنق 186 
 
 
 De Yesquinancie’ causée par l’air vicié, et de la 
@@ -6681,9 +6681,9 @@ luxation des verlèbres cervicales’*.
 
 1. L’édition de 1496 divise ce traité en deux chapitres : Capitulum pri» 
 mum, De diebus criticis ; Capitulam secundum, De signis et accidenti- 
-bus ipsius crisis, Avenzoar y étudie : 1° les crises لمڪرانات)‎ 1); 20 les 
-pronostics tirés des crises :#نذارات بالمڪارین)‎ 3* les jours critiques 
-et révélateurs des pronostics .ایاج انذارات والمعارين)‎ 
+bus ipsius crisis, Avenzoar y étudie : 1° les crises لمڪرانات) 1); 20 les 
+pronostics tirés des crises :#نذارات بالمڪارین) 3* les jours critiques 
+et révélateurs des pronostics .ایاج انذارات والمعارين) 
 
 2. Cette traduction diffère notablement du titre arabe. 
 
@@ -6702,10 +6702,10 @@ tion des vertèbres cervicales vers la droile ou vers la gauche », et un
 Ce chapitre, le dernier de ouvrage, est suivi dun para- 
 
 
-graphe consacré au traitement du paludisme ءlڊڪف (عدج‎ 
+graphe consacré au traitement du paludisme ءlڊڪف (عدج 
 
 
-(f° 187 v°).‏ الہاٹی) 
+(f° 187 v°). الہاٹی) 
 
 Le Teysir est suivi dun Antidotaire ou, comme nous 
 dirions aujourd’ hui, d'un Formulaire; c est un complé- 
@@ -6807,10 +6807,10 @@ Telle est cetle euvre pleine d’observations personnelles,
 qui brilla d’un gi vif éclat au moyen ûge et porta si haut la 
 réputation de son auteur et celle de la Médecine arabe. 
 Produire un tel ouvrage, ù cette époque, était une tenta- 
-tive originale èڍ‎ laquelle l'auteur fut convié par son ami 
+tive originale èڍ laquelle l'auteur fut convié par son ami 
 Averroès. « Dieu m’est témoin, dit-il dans le préambule, 
 que je n'ai composé ce livre que contraint par une néces- 
-sité impérieuse résultant èڍ‎ la fois du manque absolu d’ou- 
+sité impérieuse résultant èڍ la fois du manque absolu d’ou- 
 vrages dece genre et des injonctions pressantes etformelles 
 m’invitant û J'écrire. » Quand, après avoir subi la banalité 
 de quelques-uns des Traités de médecine que nous ont 
@@ -7018,7 +7018,7 @@ gée parmi les animaux qui marchent,
 3. Le classement de cette racine parmi les fruits est aussi étrange au 
 point de vue de la gastronomie qu’ celui de la bolanique. 
 
-&, Avenzoar condamne tous les légumes herbacés ( Jgêڊ)‎ sauf la laitue 
+&, Avenzoar condamne tous les légumes herbacés ( Jgêڊ) sauf la laitue 
 et la bourrache, Celle-ci est utilisée dans lI'alimentation par les Arabes 
 et les Kabyles, comme VPindique le Dr L, Leclerc dans une note de sa 
 traduction du Kecf er-rumdz (p. 208). Mais c’est ù tort qu'il a eru que 
@@ -7057,11 +7057,11 @@ Hachis* et pûtes alimentaires’,
 
 
 ‘Abderrezzêq, auteur de Pouvrage, donnait Jui-même ce détail : le DrL, 
-Leclerc a mal lu et mal traduit. Il a cru voir yذilغۈطlg یدخل فی المطابيغ‎ 
+Leclerc a mal lu et mal traduit. Il a cru voir yذilغۈطlg یدخل فی المطابيغ 
 
 
 qu'il a rendu par « On les fait entrer dans les cuisines et les maisons », 
-alors que le texte dit : lغطla پدخل وى المطابي‎ » Cest une des plantes 
+alors que le texte dit : lغطla پدخل وى المطابي » Cest une des plantes 
 
 
 avec lesquelles on prépare des extraits concentrés et des décoctions ». 
@@ -7069,11 +7069,11 @@ Cf. Kecf er-rumûz, texte arabe (Alger, Ahmed ben Mûrad Et-Terkî et
 
 
 2ع س ا 
-(مغافی .۱م) مغعلی frère, 1231 H, in-8), p. 145. Dans la langue médicale,‏ 
-,(مطا بیغ signifie « décoction obtenne par simple ébullition », et È gıطظم (p1,‏ 
-extrait concentré obtenu par cuisson », C'est ù tort que le D" Guigues‏ « 
-(Livre du traitement, de Najm Ad-Dyn Mahmoud. Beyrouth, 1903, in-4)‏ 
-donne ã ce dernier terme le sens de décoction : cela tient ù ce qu’il n'a‏ 
+(مغافی .۱م) مغعلی frère, 1231 H, in-8), p. 145. Dans la langue médicale, 
+,(مطا بیغ signifie « décoction obtenne par simple ébullition », et È gıطظم (p1, 
+extrait concentré obtenu par cuisson », C'est ù tort que le D" Guigues « 
+(Livre du traitement, de Najm Ad-Dyn Mahmoud. Beyrouth, 1903, in-4) 
+donne ã ce dernier terme le sens de décoction : cela tient ù ce qu’il n'a 
 
 
 jamais rencontréê le mot an, qu'il ne mentionne pas dans son glossaire 
@@ -7087,14 +7087,14 @@ traduction du Kecf er-rumdiz, n°* 270 et 520,
 puis en latin, sous le titre Abamaruan, Liber medicine ad regem Aben- 
 zoar, sive libellus Abenzoar de melle et saccharo. Cf. ch. III, p. 52, note. 
 
-3. Avenzoar la désigne sous le nom de ;ق‎ on dit ھu881 زوت اه فار‎ . 
+3. Avenzoar la désigne sous le nom de ;ق on dit ھu881 زوت اه فار . 
 
-4&. 1e صot هراس‎ )pا.‎ de (هريسة‎ désigne littéralement un mets fait 
+4&. 1e صot هراس )pا. de (هريسة désigne littéralement un mets fait 
 de froment cuit et de viande pétrie. 
 
 
-5, L"auteur les appelle .افرية‎ 
-۶ ق‎ 
+5, L"auteur les appelle .افرية 
+۶ ق 
 
 
 150 AVENZOAR, SA VIE ET SES OEUVRES 
@@ -7138,10 +7138,10 @@ de trois pages. Puis le lecteur est ramené û des sujets
 plus positifs et plus intéressants. 
 
 
-1, Cette plante 2۰16٩ خیا يار شیر‎ était inconnue des Grecs. 
+1, Cette plante 2۰16٩ خیا يار شیر était inconnue des Grecs. 
 
 
-2. Le mot (ادهاری .ام دهُن)‎ O, dans le texte signifie a graisse » 
+2. Le mot (ادهاری .ام دهُن) O, dans le texte signifie a graisse » 
 en arabe littéral; en arabe vulgaire il conserve ce sens auquel vient 
 s’ajouter celui de « pommade ». Mais dans la langue médicale, il désigne 
 proprement les huiles exlraites par expressiod des graines oléagineuses, 
@@ -7202,12 +7202,12 @@ Conditions ã réaliser dans un bon feu de cuisson.
 
 
 2ے 
-qui signifie littérale-‏ نخاكة Avenzoar désigne les pellicules par‏ ,1 
-ment « son ». Ce mot répond donc exactement au gre€ rirupoy d’ où nous‏ 
-avous tiré le français « pityriasis », et au latin « furfur » d'’où dérive‏ 
-Padjectif « furfuracé »,‏ 
-qui signifie liltérale-‏ ڊشرة L'auteur désigne ici la peau par le mot‏ .2 
-meuat « épiderme ».‏ 
+qui signifie littérale- نخاكة Avenzoar désigne les pellicules par ,1 
+ment « son ». Ce mot répond donc exactement au gre€ rirupoy d’ où nous 
+avous tiré le français « pityriasis », et au latin « furfur » d'’où dérive 
+Padjectif « furfuracé », 
+qui signifie liltérale- ڊشرة L'auteur désigne ici la peau par le mot .2 
+meuat « épiderme ». 
 
 
 152 AVENZOAR, SA VIE ET SES OEUVRES 
@@ -7244,7 +7244,7 @@ Ce n’est pas la comme le suppose Steinschneider une
 ceuvre de début. On y trouve des faits d'expérience per- 
 
 
-1, « Porter une bague ã chaton » se dit en arabe takattame ( ;ب‎ 
+1, « Porter une bague ã chaton » se dit en arabe takattame ( ;ب 
 t"était une habitude fort courante au moyen ûge On gravait généralement 
 sur le chaton un mot magique ou le non du propriétaire, qui se servait 
 de cette pierre pour apposer son sceau (Hêlam, „šlš.). De la le nom de 
@@ -7317,7 +7317,7 @@ tion èù limmensité de leur synonymie et ù la richesse de
 leurs flexions verbales, les Arabes, tout au moins depuis 
 Vislamisme, sont restés fidèles ã la simplicité, on pourrait 
 presque dire ù la raideur, de leur phraséologie, Par la 
-même ils ont imprimé èڍ‎ leur littérature un caractère 
+même ils ont imprimé èڍ leur littérature un caractère 
 d’uniformité et, tout ensemble, de pérennité qui tranche 
 avec la mobilité incessante des littératures aryennes; si 
 bien quun livre comme celui d’ Avenzoar, vieux déja 
@@ -7415,10 +7415,10 @@ Il y aurait beaucoup ã dire, en ce qui concerne la termi=
 
 1. C'est un fait dont on pourrait miultiplier les ezeriples; je me bor» 
 
-2 ر‎ E 2 
+2 ر E 2 
 
-nerai û citer 2, son féminin A_») , et son comparatif ا رى‎ ploy 
-رر ر‎ 
+nerai û citer 2, son féminin A_») , et son comparatif ا رى ploy 
+رر ر 
 
 
 couramment dans le sens de « mauvais » qu'ils prennent en arabe parlé, 
@@ -7508,9 +7508,9 @@ en ce qui touche û la pathologie. Mais pris entre leur désir
 correspondance régulière entre celui-ci et le célèbre Harîrî démontrent 
 suffisamment le contraire. 
 
-2. Le kahrabdû (کییریا)‎ est l'ambre jaune ou succin. 
+2. Le kahrabdû (کییریا) est l'ambre jaune ou succin. 
 
-3. Le mot benj (بي)‎ désigne tantöt la jusquiame, tautêt un électuaire 
+3. Le mot benj (بي) désigne tantöt la jusquiame, tautêt un électuaire 
 
 
 ébriant dans lequel cette plante est associée au chènevis, 
@@ -7518,7 +7518,7 @@ suffisamment le contraire.
 4, Dozy traduit ces mots par « cıunelle de qualité inférieure » ; en 
 réalité, c'est le cinnamome. 
 
-5, Le mot composé persan sikenjubin رسکنییین)‎ équivaut étymologi«= 
+5, Le mot composé persan sikenjubin رسکنییین) équivaut étymologi«= 
 
 
 quement au français « oxymel », 
@@ -7580,9 +7580,9 @@ d'en retracer les grandes lignes.
 Aux yeux de Galien, la matière cosmique est composée 
 de quatre éléments : le feu, la terre, lair et eau. Chacun 
 deux possède une qualité particulière : le feu est caracté- 
-risé par la chaleur ;(الرارة)‎ la terre, par la froideur ;)روڈ(‎ 
+risé par la chaleur ;(الرارة) la terre, par la froideur ;)روڈ( 
 lair, par la sécheresse (ãwgıJl) ; Peau, par l'humidité 
-.(الرطوبة)‎ ous les cerps matériels comprennent en plus ou 
+.(الرطوبة) ous les cerps matériels comprennent en plus ou 
 moins grande quantité ces quatre principes élémentaires, 
 et la proportion dans laquelle ils se trouvent mélangés, 
 variant d’un corps ù autre, donne è chacun ses vertus 
@@ -7593,8 +7593,8 @@ est, lui aussi, constitué selon ce système quaternaire. Il
 comprend quatre liquides ou humeurs qui sont : la bile 
 
 
-noire ou atrabile (sul ,(الرة‎ la bile jaune ,(المرة الصعرآء)‎ 
-la pituite ,(البلغم)‎ et le sang .(الدم)‎ Chacune de ces humeurs 
+noire ou atrabile (sul ,(الرة la bile jaune ,(المرة الصعرآء) 
+la pituite ,(البلغم) et le sang .(الدم) Chacune de ces humeurs 
 possède la qualité impartie ù un des quatre principes 
 cosmiques. Ainsi la bile noire est le siège de la séche- 
 resse ; la bile jaune, celui de la chaleur; la pituite, celui de 
@@ -7837,7 +7837,7 @@ veautés telles que la description des tumeurs du médias-
 tin et de I'abcès du péricarde qui n’avaient jamais été 
 mentionnés avant lui. ll fut le premier des Arabes û ad- 
 mettre l'opération de la trachéotomie. L’alimentation arti- 
-ficielle, soit par la voie esophagienne èڍ‎ aide d’une ca- 
+ficielle, soit par la voie esophagienne èڍ aide d’une ca- 
 nule métallique, soit par la voie rectale, ne lui est pas 
 inconnue et il en explique assez judicieausement le méca- 
 nisme. 
@@ -7925,7 +7925,7 @@ dallah ibn El-Hafid, 45.
 Abû Merwûn ‘Abdelmalik ibn Abt 
 1-“Alû' Zohr (Avenzoar), passim. 
 
-Abt Merwan ‘؟Abdelmalik‎ ibn Mo- 
+Abt Merwan ‘؟Abdelmalik ibn Mo- 
 hammed ibn Merwdn ibn Zohr, 
 14, 15. 
 
@@ -7971,7 +7971,7 @@ malik ibn Zohkr, surnommé El-
 Abû Bakr Mohammed ibn Merwdûn, 
 13. 
 
-Abû ‘؟Imrdn‎ ibn Abt ‘Imrûn, 39. 
+Abû ‘؟Imrdn ibn Abt ‘Imrûn, 39. 
 
 Abi ’i-‘Ald Mohammed ibn ‘*Abd- 
 allah ibn El-Hafid, 45. 
@@ -9179,32 +9179,32 @@ NOTA. — Les noms sont rargêés dans J'ordre alphabétique et non
 d'après leur racine. 
 
 
-palpitations, 114,‏ ,أخقلاج ,القلب) 
+palpitations, 114, ,أخقلاج ,القلب) 
 .113 
 
 
- & س ي ت‎ 
-المفعدة‎ ls |, maladies du fonde- ,اختلال مراج‎ trouble de com- 
+ & س ي ت 
+المفعدة ls |, maladies du fonde- ,اختلال مراج trouble de com- 
 
 
 ment, 67. plexion. 
-اجر يه‎ pityriasis alba simplex, 9. ,آختناقی‎ étouffement, oppression, 
-.آتساع الحدقة‎ mydriase, 100. 149. 
-,اکڪاي.‎ déchirure, 428, س‎ rétrécissement du col 
+اجر يه pityriasis alba simplex, 9. ,آختناقی étouffement, oppression, 
+.آتساع الحدقة mydriase, 100. 149. 
+,اکڪاي. déchirure, 428, س rétrécissement du col 
 2 
-,آحتباس‎ engorgement, 72. utérin, 66. 
+,آحتباس engorgement, 72. utérin, 66. 
 
 
 2 سر 5 
-meurtrissures causées par‏ ,| ر تھامی .122 constipation,‏ ,حياس اك ۳ 
+meurtrissures causées par ,| ر تھامی .122 constipation, ,حياس اك ۳ 
 
 
 ٔ س 
-cedèmê, 12. Fentrechoquement des pieds, 68.‏ ,احتاس اہی 
-pertes utérines, 67.‏ ,اشتعاة RT‏ تلاج 
+cedèmê, 12. Fentrechoquement des pieds, 68. ,احتاس اہی 
+pertes utérines, 67. ,اشتعاة RT تلاج 
 
 
-impuissance virile, 125.‏ ,استرخاء tremblement spasmodique,‏ س 
+impuissance virile, 125. ,استرخاء tremblement spasmodique, س 
 
 
 133. parésie, 132. 
@@ -9213,84 +9213,84 @@ impuissance virile, 125.‏ ,استرخاء tremblement spasmodique,‏ س
 INDEX 
 
 
-T'hypogastre, 107,‏ ,الع اسعل 
+T'hypogastre, 107, ,الع اسعل 
 .121 
 
 -«م ا ,البطن الاوسط من الدماغ 
-tricule moyen du cerveau, 405.‏ 
-ت ص٤‏ . 
+tricule moyen du cerveau, 405. 
+ت ص٤ . 
 
-agglutination des‏ ,الام ااجعان 
-paupières, 98.‏ 
+agglutination des ,الام ااجعان 
+paupières, 98. 
 
-agglutination des‏ ار اق #حعان 
-.السام الاجعار .¥ paupières.‏ 
+agglutination des ار اق #حعان 
+.السام الاجعار .¥ paupières. 
 
-مرآ e‏ م 
+مرآ e م 
 
-la portion‏ ,اء الغدم من الدماغ 
-antérieure de I'encéphale, le cer-‏ 
-veau, Û04.‏ 
+la portion ,اء الغدم من الدماغ 
+antérieure de I'encéphale, le cer- 
+veau, Û04. 
 
-la portion‏ ,اتجترء اهت الدماغ 
-postérieure de Vencéphale, le cerve:-‏ 
-let, 105.‏ 
+la portion ,اتجترء اهت الدماغ 
+postérieure de Vencéphale, le cerve:- 
+let, 105. 
 
-si, la portion‏ الوا مرى الدماغ 
-moyenne de J'erneéphale, le méso-‏ 
-céphale, 104.‏ 
+si, la portion الوا مرى الدماغ 
+moyenne de J'erneéphale, le méso- 
+céphale, 104. 
 
-le péri--‏ ,الغشاء الذی دوق العظم 
-crãne, Fépicrãne, 92.‏ 
+le péri-- ,الغشاء الذی دوق العظم 
+crãne, Fépicrãne, 92. 
 
 ,الغشاء الدى يغسم الصدر طَولا 
-le médiastin, 4120.‏ 
+le médiastin, 4120. 
 
-la faculté de raison-‏ ,الغو الناطفة 
-ner, 62.‏ 
+la faculté de raison- ,الغو الناطفة 
+ner, 62. 
 
 
 و 
 
 
-le polype, 64, 9#.‏ ,الكتمر إل رجل 
+le polype, 64, 9#. ,الكتمر إل رجل 
 
 
 180 
 
 
-déplacement de Ja‏ ,أستقرخاء الرحم 
-matrice par relachement des liga-‏ 
-ments, 127.‏ 
+déplacement de Ja ,أستقرخاء الرحم 
+matrice par relachement des liga- 
+ments, 127. 
 
-paralysıe de Ja‏ ,أستر. خاء اللسان 
-langue, 63.‏ 
+paralysıe de Ja ,أستر. خاء اللسان 
+langue, 63. 
 
-hydropisie, 116.‏ أستسفاء 
+hydropisie, 116. أستسفاء 
 
-.6 رeاiەsە‏ ,آستسفاء زفّی 
+.6 رeاiەsە ,آستسفاء زفّی 
 
-edème tyşmpa-‏ ,استسفاء طبلی 
-nique, météorisme, 72, 116.‏ 
+edème tyşmpa- ,استسفاء طبلی 
+nique, météorisme, 72, 116. 
 
-anasarque, 72, 116.‏ ا نمقاء کي 
+anasarque, 72, 116. ا نمقاء کي 
 
-flux menstruel,‏ ,استعراغ لمث 
+flux menstruel, ,استعراغ لمث 
 .61 
 
-mélanoglossie, 97.‏ ,سمو داد اللسأان 
+mélanoglossie, 97. ,سمو داد اللسأان 
 
 ر 
 
 
-pêtes alimentaires, 449.‏ ,| طر يه 
+pêtes alimentaires, 449. ,| طر يه 
 
 
 2 
 
 
 آعو چاج شعر ااجعان الى داخل. 
-trichiasis, 99.‏ ,متا 
+trichiasis, 99. ,متا 
 6 ر - 
 
 ,اجراط درور الطمٿث 
@@ -9307,8 +9307,8 @@ ASÎ, chancre, 63, 67.
 m2 CE Coa 
 \, les parties nobles 
 (cerveau, c@ur, foie, testicules), 407. 
-,اأفشية الت تحت الب‎ 1 
-عضټه لی العظم‎ , les 
+,اأفشية الت تحت الب 1 
+عضټه لی العظم , les 
 membranes 
 
 
@@ -9321,36 +9321,36 @@ méningès, 93.
 181 
 مر 
 
-uation des‏ ,ا رال غار الرقية 
-vertèbres cervicales, 411, 141.‏ 
+uation des ,ا رال غار الرقية 
+vertèbres cervicales, 411, 141. 
 
-(P. | ,1i1), pronostic, indi-‏ نذا 
+(P. | ,1i1), pronostic, indi- نذا 
 
 ر اجار 
-cation, 141.‏ 
+cation, 141. 
 
-fêlure osseuse,‏ ,\ نشغانی العظم طولا 
+fêlure osseuse, ,\ نشغانی العظم طولا 
 .128 
 
-stérilité, 124.‏ ,اتُغطاع الايلاد 
+stérilité, 124. ,اتُغطاع الايلاد 
 
 2 ڪڪ 
 
-entropion,‏ ,اغلاب شعر اجعان 
+entropion, ,اغلاب شعر اجعان 
 .99 
 
-fracture spontanée‏ ,انکسار العظم 
-de Tos, 129.‏ 
+fracture spontanée ,انکسار العظم 
+de Tos, 129. 
 
-Gbranlement des‏ ,هنار از لاسنان 
-dents, 96.‏ 
+Gbranlement des ,هنار از لاسنان 
+dents, 96. 
 
-JSlgl, chancres des fosses‏ الأتی 
-nasales, 94.‏ 
+JSlgl, chancres des fosses الأتی 
+nasales, 94. 
 
 2 
 
-gÎ, chancres des lèvres,‏ اکل الشعاة 
+gÎ, chancres des lèvres, اکل الشعاة 
 .971 
 
 «اورام الغشاآء الذى مون العظم 
@@ -9360,7 +9360,7 @@ tumeuars extra-crûniennes, 92.
 
 
 ر 
-pte, 95, 3.‏ ,(چشور .۴) جر 
+pte, 95, 3. ,(چشور .۴) جر 
 
 
 püustule, 99. 
@@ -9376,79 +9376,79 @@ la caroncule Jacrymale, 99, 100.
 
 
 8 ۴ ۴ رر اي 
-,لصنصة مو٠‏ ,التعسى الحيو انية 
+,لصنصة مو٠ ,التعسى الحيو انية 
 .61 
 
 
-esprit physique,‏ , اغىس الطببعية 
+esprit physique, , اغىس الطببعية 
 .64 
 
-esprit raison-‏ ,الشZسى‏ الشاطفة 
-nable, intelligence, 61 .‏ 
+esprit raison- ,الشZسى الشاطفة 
+nable, intelligence, 61 . 
 
-congestion de la‏ ,امشلاء آلمتَم 
-conjonctive, 103.‏ 
+congestion de la ,امشلاء آلمتَم 
+conjonctive, 103. 
 
-aménorrhée, 121.‏ ,أمقناع الطمٽت 
+aménorrhée, 121. ,أمقناع الطمٽت 
 
-é&panchement san-‏ اغاق عرق 
-guin, 420.‏ 
+é&panchement san- اغاق عرق 
+guin, 420. 
 
-hémorragie‏ ,آتبعاٿ دم من اسعل 
+hémorragie ,آتبعاٿ دم من اسعل 
 
 ر 
 
 anale, 122. 
 
-cataracte, 1041.‏ ,أنتشار 
+cataracte, 1041. ,أنتشار 
 
-ptosis, 99.‏ بأنتشار #اشعار 
+ptosis, 99. بأنتشار #اشعار 
 
-enaflure de la Iuette,‏ ,انقعاخ اللهاة 
+enaflure de la Iuette, ,انقعاخ اللهاة 
 ,142 
 
-enflure, tuméfaction‏ ,انتجاح اللكم 
-de la conjonctive, 402.‏ 
+enflure, tuméfaction ,انتجاح اللكم 
+de la conjonctive, 402. 
 
-rupture, 4123.‏ ,أتغاض 
+rupture, 4123. ,أتغاض 
 
 
 اپ 
-.5 ,124 ,esاtestieu‏ ,| قان 
+.5 ,124 ,esاtestieu ,| قان 
 
 
 2 < 
 
 
-strabisme, 64#, 91.‏ ,1 لرا اف 
+strabisme, 64#, 91. ,1 لرا اف 
 
 
 INDEX 
 
 
-tae de la cornée, 64.‏ ,يماض 
+tae de la cornée, 64. ,يماض 
 
 
-selérotique, 102.‏ ,يماض العجن 
+selérotique, 102. ,يماض العجن 
 
 
-eéphalalgie, 109, 110.‏ ,بيضة 
+eéphalalgie, 109, 110. ,بيضة 
 
 
-destruction de Ja ma-‏ کال الرحم 
-trice par un ulcère phagédénique,‏ 
+destruction de Ja ma- کال الرحم 
+trice par un ulcère phagédénique, 
 .127 
 
 منانصه ,تمض موضع من الشعر 
-partielle, 90.‏ 
+partielle, 90. 
 
-di 6t6tique, 5.‏ ,تدییر 
+di 6t6tique, 5. ,تدییر 
 
-crevasse, 136.‏ ,تشفّ 
+crevasse, 136. ,تشفّ 
 
-Monilithrix, 90.‏ ,تشغى الشعر 
+Monilithrix, 90. ,تشغى الشعر 
 
-gerçure des ves,‏ ,تشغ الش عاد 
+gerçure des ves, ,تشغ الش عاد 
 
 
 96. 
@@ -9457,25 +9457,25 @@ gerçure des ves,‏ ,تشغ الش عاد
 e 
 
 
-contracture musculaire ;‏ ,قشني 
-crampe, conyvulsior, 30, 65, 132.‏ 
-torticolis, 30, 111.‏ — 
+contracture musculaire ; ,قشني 
+crampe, conyvulsior, 30, 65, 132. 
+torticolis, 30, 111. — 
 
-onychogrypose, 69.‏ اقشتم اظعار 
+onychogrypose, 69. اقشتم اظعار 
 
-gangréne, 113.‏ ,تعفن 
+gangréne, 113. ,تعفن 
 
-solution de conti-‏ ارف #تصال 
-nuité, 412.‏ 
+solution de conti- ارف #تصال 
+nuité, 412. 
 
 
-.132 ,érodermieاءء‏ ,تفصير الجلد 
+.132 ,érodermieاءء ,تفصير الجلد 
 
 
 182 
 
 
-granulation de Ja‏ وشرة دی اطلتحم 
+granulation de Ja وشرة دی اطلتحم 
 
 
 conjonctive, 4103. 
@@ -9487,37 +9487,37 @@ conjonctive, 4103.
 <, enrouement, 112. 
 
 ,رښعارین ه جعرانات .۲) ران 
-erise, phénomène critique, MH, 140,‏ 
-A141.‏ 
+erise, phénomène critique, MH, 140, 
+A141. 
 
-délire,‏ ,(شرسام (synonyme de‏ برسام 
+délire, ,(شرسام (synonyme de برسام 
 .108 
 
-Ièpre blanche, morphea alba,‏ برص 
-vitiligo alba, 47, 69, 136.‏ 
+Ièpre blanche, morphea alba, برص 
+vitiligo alba, 47, 69, 136. 
 
-#3 ,ڍر‎ froideur (des corps et des mé- 
+#3 ,ڍر froideur (des corps et des mé- 
 dicaments), 164. 
 
 šya, 6piderme, 181. 
 
-légumes herbacés, 148.‏ ربغول 
+légumes herbacés, 148. ربغول 
 
-pituite, phlegme, 11, 161.‏ يلغم 
+pituite, phlegme, 11, 161. يلغم 
 
-jusquiame ; êélectuaire ébriant‏ جن 
-composé de jusquiame et de chè-‏ 
-nevis, 4159.‏ 
+jusquiame ; êélectuaire ébriant جن 
+composé de jusquiame et de chè- 
+nevis, 4159. 
 
-dartre, 41.‏ بیان 
+dartre, 41. بیان 
 
-dartre farineuse, 69,‏ ,اق ایہض 
+dartre farineuse, 69, ,اق ایہض 
 .130 
 
-noire, morphea‏ epreا‏ ,بی اسود 
-nigra, vitiligo nigra, 69, 130.‏ 
+noire, morphea epreا ,بی اسود 
+nigra, vitiligo nigra, 69, 130. 
 
-hémorragies anales chro-‏ «جواسیر 
+hémorragies anales chro- «جواسیر 
 
 
 niques, hémorroides, 122. 
@@ -9529,28 +9529,28 @@ niques, hémorroides, 122.
 INDEX 
 
 
-blessure, trau-‏ ,(جراحات (P.‏ جُراح ineurvaltion de la‏ ,قوس الدكم 
+blessure, trau- ,(جراحات (P. جُراح ineurvaltion de la ,قوس الدكم 
 
 
-matisme, 68, 69, 120.‏ 
+matisme, 68, 69, 120. 
 مر 
-gale, 69.‏ جوب 
-ciliaire,‏ éphariteاb‏ ,چرپ #جعان 
+gale, 69. جوب 
+ciliaire, éphariteاb ,چرپ #جعان 
 .98 
 
 
 ر 
-sclérose de la rale,‏ بس ٤‏ الطحال 
+sclérose de la rale, بس ٤ الطحال 
 
 
 116. 
-مي م‎ 
-,سحسا‎ induration, 64. 
+مي م 
+,سحسا induration, 64. 
 2 
-dوi>,,‎ folie furieuse, rage, 108. 
+dوi>,, folie furieuse, rage, 108. 
 
 
-substance cérébrale,‏ ,جور الدماغ 
+substance cérébrale, ,جور الدماغ 
 
 
 93. 
@@ -9559,16 +9559,16 @@ substance cérébrale,‏ ,جور الدماغ
 € 
 
 
-acide, 96.‏ ,حامصض 
-tenia, 4135.‏ بخ الفرع 
-diaphragme, 121.‏ ,جاب 
-prunelles, pupilles, 64.‏ ,پحداق 
-chaleur (des corps et des mé- ,‏ ,حرا رة 
-dıcaments), 16t.‏ 
-inflammation, 107.‏ ,حرارة فارێة 
+acide, 96. ,حامصض 
+tenia, 4135. بخ الفرع 
+diaphragme, 121. ,جاب 
+prunelles, pupilles, 64. ,پحداق 
+chaleur (des corps et des mé- , ,حرا رة 
+dıcaments), 16t. 
+inflammation, 107. ,حرارة فارێة 
 ر 
-eczéma, 10. 131.‏ ,راز 
-vêsical, 123,‏ اeuلaه‏ ,حصاة المشادة 
+eczéma, 10. 131. ,راز 
+vêsical, 123, اeuلaه ,حصاة المشادة 
 
 
 4125. 
@@ -9576,43 +9576,43 @@ vêsical, 123,‏ اeuلaه‏ ,حصاة المشادة
 
 verge, 126. 
 
-onychomycose tricho-‏ ,تسار لاظعا. 
-phytique, 68.‏ 
+onychomycose tricho- ,تسار لاظعا. 
+phytique, 68. 
 
-fragilité (des os), 128.‏ کو 
+fragilité (des os), 128. کو 
 
-lesاong canneluıre des‏ ,تکمىشى #«اظعار 
-(dans Fhypertrophie unguéale), 69.‏ 
+lesاong canneluıre des ,تکمىشى #«اظعار 
+(dans Fhypertrophie unguéale), 69. 
 
 
 ص 
-gî, nausée, 149.‏ 
+gî, nausée, 149. 
 
 
 ث 
 
 
 ,(ثالیل مەم ,نوالیل .۶) ا 
-végétation; verrue; nevus; produc-‏ 
-tion épidermique indolore, 67, 68,‏ 
+végétation; verrue; nevus; produc- 
+tion épidermique indolore, 67, 68, 
 .131 ,98 
 
-vrég6tations de 1a‏ ,الول الاحليل 
-e‏ 
+vrég6tations de 1a ,الول الاحليل 
+e 
 
-carie dentaire, 96.‏ ب الاسمان 
+carie dentaire, 96. ب الاسمان 
 
-diminution de Pacuıté‏ ثل السمع 
+diminution de Pacuıté ثل السمع 
 
 
 auditive, 93. 
-ح‎ 
+ح 
 
 
-varıole, 130.‏ در ف 
+varıole, 130. در ف 
 2 
 شم .‌ 
-lA, lJèpre noueuse, tuberculeuse,‏ 
+lA, lJèpre noueuse, tuberculeuse, 
 
 
 69, 130, 132, 435. 
@@ -9622,39 +9622,39 @@ INDEX
 
 
 ww ّ e 3 4 5 0 
-می و باتیة‎ flere épidemique, 
+می و باتیة flere épidemique, 
 AM. 
-خم ۽ بوم‎ , fèvre diaire, fêèvre éphé - 
-چ‎ 
+خم ۽ بوم , fèvre diaire, fêèvre éphé - 
+چ 
 mère, 10, 138, 139. 
 
 
-.diplopie, 971.‏ ,حول 
+.diplopie, 971. ,حول 
 
 
-hypochondre,‏ ,خاصرٽان (D.‏ خاصرة 
+hypochondre, ,خاصرٽان (D. خاصرة 
 .137 
-Eg‏ 
-paralysie, 132.‏ ,حدر 
-AJ, parésie, 10.‏ 
+Eg 
+paralysie, 132. ,حدر 
+AJ, parésie, 10. 
 4 
-y3, apophyse épineuse (d'une ver-‏ زک 
-tèbre), 141.‏ 
+y3, apophyse épineuse (d'une ver- زک 
+tèbre), 141. 
 ا 
 5 ,خرو ج الرحم الى خارج 
-de la matrice, 61.‏ 
+de la matrice, 61. 
 و‌ 
-perforations de la‏ ,روف الصدر 
-cage thoracique, 120.‏ 
-serotum, 123.‏ , يطة 
-a‏ 
-u ۰. „2‏ 2 
-,riostiteئر‏ ,خشوتة املاس العظم 
+perforations de la ,روف الصدر 
+cage thoracique, 120. 
+serotum, 123. , يطة 
+a 
+u ۰. „2 2 
+,riostiteئر ,خشوتة املاس العظم 
 .128 
 رر 
-tachycardie, 115.‏ ,خعZغان‏ 
+tachycardie, 115. ,خعZغان 
 . 42 ا 
-mueosité nasale, 94,‏ , خلط "خاطی 
+mueosité nasale, 94, , خلط "خاطی 
 
 
 AwaiÈ, scarabée, parafe, 152. 
@@ -9663,45 +9663,45 @@ AwaiÈ, scarabée, parafe, 152.
 184 
 
 
-thls‏ ,حص اة متلولدة ھی الكلَّى 
-rénale, 123.‏ 
+thls ,حص اة متلولدة ھی الكلَّى 
+rénale, 123. 
 
-rougeole, 130.‏ بحصبة 
+rougeole, 130. بحصبة 
 
-prurit, picotement, 64, 129.‏ حح 
+prurit, picotement, 64, 129. حح 
 
-pustule charbonneuse, 126.‏ ,محمرة 
+pustule charbonneuse, 126. ,محمرة 
 
-idi, 6.‏ ,حيضةه 
+idi, 6. ,حيضةه 
 
 5 ,ميات ممتارجة اخلاط 
-mixtes, 139.‏ 
+mixtes, 139. 
 
-fièvre hectique, 140.‏ ,تم الد 
+fièvre hectique, 140. ,تم الد 
 
-fièrre infectieuse, 11.‏ ,حمی الععونة 
+fièrre infectieuse, 11. ,حمی الععونة 
 
-fièvre pituiteuse, adé-‏ نین بلَحَيية 
-noméningée, TH, 438.‏ 
+fièvre pituiteuse, adé- نین بلَحَيية 
+noméningée, TH, 438. 
 
-fièvre tierce, 70.‏ ,سحمی ثانية 
+fièvre tierce, 70. ,سحمی ثانية 
 
-fièvre sanguine, 138.‏ ,حھچی دمو ية 
+fièvre sanguine, 138. ,حھچی دمو ية 
 
-fèvre quarte, 139.‏ بحمی رج 
+fèvre quarte, 139. بحمی رج 
 
-fièvre quarte atrabi-‏ ,ہحمی سوداویه 
-laire, 140.‏ 
+fièvre quarte atrabi- ,ہحمی سوداویه 
+laire, 140. 
 
-fièvre synoque,‏ ,ہحمی سوذوخوس 
-fièvre putride, embarras gastrique‏ 
-fébrile, 4140.‏ 
+fièvre synoque, ,ہحمی سوذوخوس 
+fièvre putride, embarras gastrique 
+fébrile, 4140. 
 
-a4, fidvre tierce, 70, 138.‏ غب 
+a4, fidvre tierce, 70, 138. غب 
 
 ږ 
 
-fièvre conti-‏ پنکھجی متصدة داتہة 
+fièvre conti- پنکھجی متصدة داتہة 
 
 
 nue, 70. 
@@ -9709,11 +9709,11 @@ nue, 70.
 
 185 
 و‌ 8 
-oxyures vermicu-‏ ,343 صغار بیض 
-laires, 135.‏ 
+oxyures vermicu- ,343 صغار بیض 
+laires, 135. 
 د 
 : مه 2 
-tumeur intercostale,‏ ,3ا النبت 
+tumeur intercostale, ,3ا النبت 
 
 
 120. 
@@ -9723,30 +9723,30 @@ tumeur intercostale,‏ ,3ا النبت
 
 
 ¢! 
-,رة‎ esquinancie, angine, 141. 
+,رة esquinancie, angine, 141. 
 
 
-.4 ,zbneه‏ ,راقصة فیعة فی انی 
+.4 ,zbneه ,راقصة فیعة فی انی 
 و 
-hygiene, 61.‏ ,ر an‏ 
+hygiene, 61. ,ر an 
 ر 
-occlusion, 128.‏ ,ر تق 
-matrice, utérus, 126,‏ ,(أرحام (P.‏ رخم 
+occlusion, 128. ,ر تق 
+matrice, utérus, 126, ,(أرحام (P. رخم 
 ص 
 .127 
-fracture des vertèbres cervicales,‏ ق 
+fracture des vertèbres cervicales, ق 
 .110 
-humidité (des corps et des‏ .رطو ده 
-médicaments), 161.‏ 
+humidité (des corps et des .رطو ده 
+médicaments), 161. 
 ج ‌ ت 
-Bume )de‏ ,(رطویات .۴) رطویة 
-Teil), 102.‏ 
-f . 0‏ 
-6pistaxis, 64.‏ ,و عاي 
-sursaut, 133.‏ ووعد 
-.3 ,eنماة‏ ,رعشة 
+Bume )de ,(رطویات .۴) رطویة 
+Teil), 102. 
+f . 0 
+6pistaxis, 64. ,و عاي 
+sursaut, 133. ووعد 
+.3 ,eنماة ,رعشة 
 ا 
-tremblement rythmique, 411.‏ 
+tremblement rythmique, 411. 
 
 
 13 
@@ -9759,73 +9759,73 @@ INDEX
 e 
 
 
-cassia fistula, 150.‏ بخيار شتير 
+cassia fistula, 150. بخيار شتير 
 
 
-purpura hémorragique, 131.‏ بخیلان 
+purpura hémorragique, 131. بخیلان 
 
 
-cysticercose, 134.‏ ,دآع البقر 
+cysticercose, 134. ,دآع البقر 
 
-alopécie, 64, 89.‏ ,£2 التَعَلّب 
+alopécie, 64, 89. ,£2 التَعَلّب 
 
-herpès tonsurant, 65, 89.‏ ,دآء اة 
+herpès tonsurant, 65, 89. ,دآء اة 
 
-panaris, 138.‏ ,اء الشوكة 
+panaris, 138. ,اء الشوكة 
 
-s3, parésie, 10.‏ العطال 
+s3, parésie, 10. العطال 
 
-s2, éléphantiasis, 135.‏ اليل 
+s2, éléphantiasis, 135. اليل 
 
-panaris, 437.‏ ,اخس 
+panaris, 437. ,اخس 
 
-cinnamome, 159.‏ ,دارصوص 
+cinnamome, 159. ,دارصوص 
 
-ulcère de 'estomac, 28, 29, 30,‏ ,دَجيّدة 
+ulcère de 'estomac, 28, 29, 30, ,دَجيّدة 
 .119 
 
-myocardite, 145.‏ ,دق القلّب 
+myocardite, 145. ,دق القلّب 
 
-atrophie de Pestomac,‏ دق المعدة 
+atrophie de Pestomac, دق المعدة 
 .111 
 
-sang, 161.‏ ,2۾ 
+sang, 161. ,2۾ 
 
-p2, sang frais, 125.‏ بیط 
+p2, sang frais, 125. بیط 
 ر 
 
-bees, 9.‏ ,دال 
+bees, 9. ,دال 
 
-huile extraite par expression‏ ,دهن 
+huile extraite par expression ,دهن 
 
 
 des graines oléagineuses, 450. 
 
 
 ْ م 
-varices, 135,‏ ,2 والی 
+varices, 135, ,2 والی 
 
 
 INDEX 
 
 
 ا 
-apoplexie, 107.‏ ,سکتەة 
+apoplexie, 107. ,سکتەة 
 
 
 r 
 
 
-.59 ,اeصoxym‏ ,سکتکىمن 
-eti‏ 
+.59 ,اeصoxym ,سکتکىمن 
+eti 
 
 
 a» € 2 
-سلعه‎ (P. ,(سلعح‎ serofule, tubercule 
+سلعه (P. ,(سلعح serofule, tubercule 
 fibro-erétacé, kyste, 98, 130, 131. 
 
 
-.9 ,aireاatrabi‏ ,سوداوى 
+.9 ,aireاatrabi ,سوداوى 
 
 
 & 
@@ -9834,51 +9834,51 @@ fibro-erétacé, kyste, 98, 130, 131.
 س 
 
 
-ectropion, 98.‏ , مر ال ۱ 
-س٣ر‏ . 
+ectropion, 98. , مر ال ۱ 
+س٣ر . 
 
 
 u 
 
 
-yi, hémorragie anale passagère, 122.‏ ج 
+yi, hémorragie anale passagère, 122. ج 
 
-délire aigu, 108.‏ ,شرسام حار 
+délire aigu, 108. ,شرسام حار 
 
-délire chronique, 108.‏ ,شرسام يارد 
+délire chronique, 108. ,شرسام يارد 
 
-cûte aster-‏ ,(شرا اسیہف .۲) ری 
-nale, 437.‏ 
+cûte aster- ,(شرا اسیہف .۲) ری 
+nale, 437. 
 
-orgelet, 99.‏ ,شعيرة 
+orgelet, 99. ,شعيرة 
 
-(P. راaشا), bord libre des pau-‏ ا 
-pières, 99.‏ 
+(P. راaشا), bord libre des pau- ا 
+pières, 99. 
 
-migraine, 110.‏ .شقيقة 
+migraine, 110. .شقيقة 
 
 
 2 
 
 
-attaque convulsive, 29, 30.‏ ,شاج 
+attaque convulsive, 29, 30. ,شاج 
 
 
 چ 
 
-tumeur de la plèvre, 4120.‏ ,شوصة 
+tumeur de la plèvre, 4120. ,شوصة 
 2 
 
-canitie, 65.‏ ,س 
+canitie, 65. ,س 
 
 
 کں 
 
 
-céphal6e, 110.‏ ,داع 
+céphal6e, 110. ,داع 
 
 
-épilepsie, 106.‏ ,صرع 
+épilepsie, 106. ,صرع 
 
 
 186 
@@ -9886,19 +9886,19 @@ céphal6e, 110.‏ ,داع
 
 š2ls), hyperostose, 129. 
 
-blépharite cilio-glandulaire, 63.‏ رمد 
+blépharite cilio-glandulaire, 63. رمد 
 
-zg), puissance sensorielle de‏ ڊاصر 
-Teil, acuité visuelle, 102.‏ 
+zg), puissance sensorielle de ڊاصر 
+Teil, acuité visuelle, 102. 
 
-lg, Matuosités ıntestinales,‏ غلبظة 
+lg, Matuosités ıntestinales, غلبظة 
 
 
 66. 
 
 
-coryza, 64.‏ كام 
-jı fièvre tierce ictérıque quı‏ ڪارية 
+coryza, 64. كام 
+jı fièvre tierce ictérıque quı ڪارية 
 2 2 
 
 
@@ -9914,24 +9914,24 @@ vert-de-gris, 439.
 7 
 Jem, pannus, 6%, 103. 
 cu 
-وج‎ érosion (de la muqucuse intes- 
+وج érosion (de la muqucuse intes- 
 tnale), 122. 
-م بت‎ 
+م بت 
 s3n, Cataracte, 64. 
-ے2 ف ۰ه‎ 
-سغض±‎ e ,س‎ engorgement, 110, 112, 
+ے2 ف ۰ه 
+سغض± e ,س engorgement, 110, 112, 
 116, 125. 
 — thrombose, 107. 
-ےم‎ 
-,خر‎ vertige stomacal, 109. 
-مرم‎ ۴ 
-,سرطان‎ cancer, carcinome, 135. 
+ےم 
+,خر vertige stomacal, 109. 
+مرم ۴ 
+,سرطان cancer, carcinome, 135. 
 2 
-,سشعال‎ toux, 114. 
+,سشعال toux, 114. 
 
 
 “ Ç2 
-غdععس,‎ acné, 90. 
+غdععس, acné, 90. 
 
 
 181 
@@ -9940,12 +9940,12 @@ s3n, Cataracte, 64.
 ط 
 
 
-tache hémorragique de la‏ ,طروة 
-selérotique, 103.‏ 
+tache hémorragique de la ,طروة 
+selérotique, 103. 
 
-crème, cosmétique, 10.‏ ,طعرة 
+crème, cosmétique, 10. ,طعرة 
 
-allongement hypertro-‏ ,طول الرحم 
+allongement hypertro- ,طول الرحم 
 
 
 phique du col de la matrice, 66. 
@@ -9955,32 +9955,32 @@ phique du col de la matrice, 66.
 
 
 چ 
-ptérygion, 63.‏ ,ظعرة 
+ptérygion, 63. ,ظعرة 
 
 
-anorchidie, 66.‏ رڪم البيضتين 
+anorchidie, 66. رڪم البيضتين 
 
-anomie, 94.‏ ,عم وجي الرواثع 
+anomie, 94. ,عم وجي الرواثع 
 
-seiatique, 16.‏ ,عرق السا 
+seiatique, 16. ,عرق السا 
 
-re de Medine, 134.‏ ,عرنی مکی 
+re de Medine, 134. ,عرنی مکی 
 
-anesthésie, insensibilité,‏ بعشر ۱ ڪس 
+anesthésie, insensibilité, بعشر ۱ ڪس 
 
 , 126. 
 
-Pre in uale,‏ ,عر خر كة اللسان 
+Pre in uale, ,عر خر كة اللسان 
 .95 
 
-diminution, d6-‏ ,عسمر حنس الذوق 
-Pravation du sens du goût, 95.‏ 
+diminution, d6- ,عسمر حنس الذوق 
+Pravation du sens du goût, 95. 
 
 
 و کے ا و 
 
 
-Aree, nerf optique, 102.‏ گکوقە 
+Aree, nerf optique, 102. گکوقە 
 
 
 »سه 
@@ -9989,46 +9989,46 @@ Aree, nerf optique, 102.‏ گکوقە
 INDEX 
 
 
-E ا‎ 
-,صصعر لبیضتين‎ atrophie testicu- 
+E ا 
+,صصعر لبیضتين atrophie testicu- 
 laire, 66. 
 
 
-reduction exagérée du‏ ,صقر مغر ط 
-volume d'un organe; atrophic, 6.‏ 
+reduction exagérée du ,صقر مغر ط 
+volume d'un organe; atrophic, 6. 
 
-a lormbricoides, 135.‏ ,صعار 
+a lormbricoides, 135. ,صعار 
 
 Aş, induration, 66. 
 
-durilon de a plante‏ ,لاي الغاع 
-diu pied, 68.‏ 
+durilon de a plante ,لاي الغاع 
+diu pied, 68. 
 
-calvitie, 90.‏ ,صلع 
+calvitie, 90. ,صلع 
 
-lentes, 65, 91.‏ ,صاب 
-rouget (Acarus des récoltes),‏ — 
+lentes, 65, 91. ,صاب 
+rouget (Acarus des récoltes), — 
 
 
 433, 
 
 
 شض 
-coups de fouet, 69.‏ ,صرب الوط 
-agacementdes dents,‏ ,رس #استان 
+coups de fouet, 69. ,صرب الوط 
+agacementdes dents, ,رس #استان 
 .96 
-a, amaurose, amblyopie,‏ المصر 
+a, amaurose, amblyopie, المصر 
 .102 
-by perestbésie vé-‏ ,عى الانة 
-cale, faiblesse de vessie, 124.‏ 
+by perestbésie vé- ,عى الانة 
+cale, faiblesse de vessie, 124. 
 ~~ 4 چ 
 ,ضعي المعاء ات تدهع التعل 
 2 . : : 
-atonie intestinale, 121.‏ 
+atonie intestinale, 121. 
 
 
 ا 
-1M.‏ ,100 ,وص ,ضیق الكَدَذة 
+1M. ,100 ,وص ,ضیق الكَدَذة 
 
 
 INDEX 
@@ -10038,15 +10038,15 @@ INDEX
 
 
 „Js, hémiplégie, 132. 
-ت‎ 
+ت 
 
-bernie, 65, 111.‏ ,وق 
-uz‏ 
+bernie, 65, 111. ,وق 
+uz 
 
-vulve, 126, 127, 128.‏ ,(گروج (P.‏ فرج 
+vulve, 126, 127, 128. ,(گروج (P. فرج 
 2 
 
-luxation des vertèbres cervicales,‏ ,چس 
+luxation des vertèbres cervicales, ,چس 
 
 
 110. 
@@ -10055,33 +10055,33 @@ luxation des vertèbres cervicales,‏ ,چس
 رر 
 
 
-éerasement, 65.‏ ,وطس 
+éerasement, 65. ,وطس 
 جي ر 
-éerasement‏ ,وطس الاصابع للفدم 
+éerasement ,وطس الاصابع للفدم 
 
 
 des orteils en flexion sur le pied, 68. 
-,ڭ‎ luxation, 68. 
-,فك الغدم عند اتصاله بالساق‎ 
+,ڭ luxation, 68. 
+,فك الغدم عند اتصاله بالساق 
 luxation tibio-tarsienne, 68. 
 
 
-hoquet, 119.‏ ,هوان 
+hoquet, 119. ,هوان 
 
 
 ف 
-astringent, 96.‏ ,فاچەسى 
-e‏ 
-abaissement de la cataracte, 101.‏ ,فدح 
+astringent, 96. ,فاچەسى 
+e 
+abaissement de la cataracte, 101. ,فدح 
 2 2ے 
-jean, 66, 16-‏ ,قذف المغی 
+jean, 66, 16- ,قذف المغی 
 . 2 
-ulcère, 89, 95, 113, 129.‏ ,(فروح (P.‏ قرح 
+ulcère, 89, 95, 113, 129. ,(فروح (P. قرح 
 4 
-teigne, 89.‏ ,قوع 
+teigne, 89. ,قوع 
 2 
-borborygme, 66.‏ ,کر گرة 
-ez62 seborrhique‏ ,قرو ج الرامس 
+borborygme, 66. ,کر گرة 
+ez62 seborrhique ,قرو ج الرامس 
 
 
 de ÛÜnna, 89. 
@@ -10090,21 +10090,21 @@ de ÛÜnna, 89.
 188 
 
 
-tunique musculaire de |‏ ,عسل المری 
+tunique musculaire de | ,عسل المری 
 2 
 
 
 Faesophage, 113. 
 
 
-ç2‏ ا 
-partie noble du corps,‏ ,عصو رتیی 
+ç2 ا 
+partie noble du corps, ,عصو رتیی 
 2 
 .4107 
 
 
 ا 
-Partie uohاe du corps,‏ ,عمو سر يى 
+Partie uohاe du corps, ,عمو سر يى 
 2 
 .107 
 
@@ -10113,57 +10113,57 @@ Partie uohاe du corps,‏ ,عمو سر يى
 hypertropbie de la caroneule lacry- 
 
 
-male, 99.‏ 
+male, 99. 
 سا اا 
-catalepsie, 107.‏ ,عله امو د 
-e, 1thargie, 108.‏ السات 
-maladie maxime (lJèpre‏ ,علد کہر ی 
+catalepsie, 107. ,عله امو د 
+e, 1thargie, 108. السات 
+maladie maxime (lJèpre ,علد کہر ی 
 
 
 tubereuleuse), 132. 
 
-riearde, 15‏ 6م ,غشاء الغلی 
+riearde, 15 6م ,غشاء الغلی 
 
-syncope, 10.‏ ,فی 
+syncope, 10. ,فی 
 
-diminution de‏ ,غلّظ الروح الياصر 
-I'acuité visuelle, 103.‏ 
-GW, épaississement anormal du‏ 
-pavillon de J'oreille, 93.‏ 
+diminution de ,غلّظ الروح الياصر 
+I'acuité visuelle, 103. 
+GW, épaississement anormal du 
+pavillon de J'oreille, 93. 
 
 غلظ خارج عن الطبيعة عرض جى 
-maeroglossie, 95.‏ ,اللسان 
+maeroglossie, 95. ,اللسان 
 
 
-décoction, 27.‏ ,غُليات 
+décoction, 27. ,غُليات 
 
 
 189 
 
 
 ع 
-ly yS, arbre jaune, sucein, 159.‏ 
+ly yS, arbre jaune, sucein, 159. 
 
 
 INDEX 
 
 
 u . 
-,مس4 الرگە‎ trachée, 12. 
+,مس4 الرگە trachée, 12. 
 2 
 
 
-chyme, 116.‏ ,کیموس raccourcissement du col‏ ,فصر الور حم 
+chyme, 116. ,کیموس raccourcissement du col ,فصر الور حم 
 
 
-Tiquides organiques, 45.‏ ,کیموسات 
+Tiquides organiques, 45. ,کیموسات 
 
 
 ل 
 
 
-augmentation‏ ,لطامة الروۓ الباصر 
-de Tacuité visuelle, 103.‏ 
+augmentation ,لطامة الروۓ الباصر 
+de Tacuité visuelle, 103. 
 
 šsÃJ, distorsion de la bouche (dans 
 la paralysie faciale), 63, 97. 
@@ -10173,73 +10173,73 @@ Flay, luette, 95, 112.
 .12 ,95 ,5فرص ,(لوژتان .0) وز 
 
 
-(P. gall), ecehymose, 69.‏ ون 
+(P. gall), ecehymose, 69. ون 
 
 
 » 1 
 
 
-ÎÎ), angle interne de‏ ماق 
-Tail, 99, 400.‏ 
+ÎÎ), angle interne de ماق 
+Tail, 99, 400. 
 
 .ماکول ومشروب يطلنق الطمٿث 
-emménagogue solide ou Jiquide, 66.‏ 
+emménagogue solide ou Jiquide, 66. 
 
 šlgl, thérapeutique, 15. 
 
 
-casophage, 413.‏ ,مری 
+casophage, 413. ,مری 
 
 
-hémostase, 423.‏ ,فطع سيل الدم 
+hémostase, 423. ,فطع سيل الدم 
 1 
 
 
 de Putérus, 66. 
 
 
-verge, 123, 125, 126.‏ ,فضيیب 
+verge, 123, 125, 126. ,فضيیب 
 
 
 ء۶ 
-stomatite ulcéreuse, 96.‏ ,قلاع 
-impuissance virile, 67.‏ ,فلة #انتشار 
-anaphrodisie, 67.‏ ,فة الشي وة 
-aspermatisme, 61.‏ ,فة الماء 
-u‏ 
+stomatite ulcéreuse, 96. ,قلاع 
+impuissance virile, 67. ,فلة #انتشار 
+anaphrodisie, 67. ,فة الشي وة 
+aspermatisme, 61. ,فة الماء 
+u 
 .1 ,65 ,0م ,قملى 
-phhiriase des pau‏ ,فمل می #اشعار 
-pières, 99.‏ 
-ct‏ 
-coli, 66.‏ ,قو لے 
+phhiriase des pau ,فمل می #اشعار 
+pières, 99. 
+ct 
+coli, 66. ,قو لے 
 
 
 u2 
-فی‎ Pus, 125. 
-ك‎ 
+فی Pus, 125. 
+ك 
 
 
 o2 < 
 éré 
-,مر ر ظط‎ dévelappement exagéré 
+,مر ر ظط dévelappement exagéré 
 d'un organe, bypertrophie, 65. 
-نت ,بت‎ 
-,کر اي4‎ frre tierce ictérique «ui 
-ر‎ 
+نت ,بت 
+,کر اي4 frre tierce ictérique «ui 
+ر 
 donne au teint du malade la nuance 
 
 
 vert de poireau, 4139. 
 
 
-2 س a u‏ ۶ يب 
-hypogastre, abdomen,‏ ,تمر اق الط | convulsion (synonyme de‏ ,کارا از 
+2 س a u ۶ يب 
+hypogastre, abdomen, ,تمر اق الط | convulsion (synonyme de ,کارا از 
 
 
 106, 147, 421. 
 
 
-bypochond rie, 106.‏ ,مر اڭ 
+bypochond rie, 106. ,مر اڭ 
 
 
 .132 نشت 
@@ -10247,44 +10247,44 @@ bypochond rie, 106.‏ ,مر اڭ
 
 1 
 | ر 
-gland, 126. |‏ ,کرد 
+gland, 126. | ,کرد 
 
 
 fNDEX 
 
 
 44 
-,تن‎ tdi, 66. 
+,تن tdi, 66. 
 0 4 
-6ا6 ,تمن العم‎ de la bouche, 97. 
+6ا6 ,تمن العم de la bouche, 97. 
 4 
 g3, stapbylome, 100. 
-,اع‎ moelle épinière, 114. 
+,اع moelle épinière, 114. 
 w2 
-,تخالة‎ pellicules du cuir chevelu, 
+,تخالة pellicules du cuir chevelu, 
 134. 
 e 
-,”عسة العصب‎ مزqüre‎ des nerfs, 
+,”عسة العصب مزqüre des nerfs, 
 65, 105. 
-رت‎ 
-,تو‎ relêvement exagéré de Putérus, 
+رت 
+,تو relêvement exagéré de Putérus, 
 66. 
 “o 4 
 Aa, verrue sénıle û dégénéres- 
 cence malıgoe ; épıthélioma, 28, 29, 
 20, 131. 
-م‎ 
-,قاض‎ flexion de Putérus, 66. 
-زه‎ 36. 
-,غرم‎ goutte, 13 
-تغصان اللاحمة الى مى اماق‎ 
-.لعن‎ atrophie de lk caroncule Ja- 
+م 
+,قاض flexion de Putérus, 66. 
+زه 36. 
+,غرم goutte, 13 
+تغصان اللاحمة الى مى اماق 
+.لعن atrophie de lk caroncule Ja- 
 crymale, 100. 
 0 
 ga, maceration, 27. 
 C4 c+ 
-نہملغ‎ e ,ىمل‎ myrm€cie, 1 
-,نوع من التاليل بعرض دى المعدة‎ 
+نہملغ e ,ىمل myrm€cie, 1 
+,نوع من التاليل بعرض دى المعدة 
 espèce de veı rue qui prend naissance 
 
 
@@ -10297,58 +10297,58 @@ dans Festomaec, cancer gastrique,
 190 
 
 
-bile noire, atrabile, 164.‏ مر سوداء 
+bile noire, atrabile, 164. مر سوداء 
 
-bie jaune, 161.‏ ,مر صعرآء 
+bie jaune, 161. ,مر صعرآء 
 
-amy date, 112.‏ ,مرضش اللوز 
+amy date, 112. ,مرضش اللوز 
 
-maladie épidemigue,‏ ,مرضى و بائی 
+maladie épidemigue, ,مرضى و بائی 
 .144 
 
 م س 
 
-galactagogue, 72.‏ دمر ى 
+galactagogue, 72. دمر ى 
 
 
-clou, furoncle,‏ ,(مسامير (P.‏ مسمار 
+clou, furoncle, ,(مسامير (P. مسمار 
 
 
 69. 
 
 2 
 
-connexion vicieuse,‏ ,مشار كھ موو فة 
+connexion vicieuse, ,مشار كھ موو فة 
 .106 
 
 
 2 
-,مطمو ج‎ extrait mou, obtenu par Cuis- 
+,مطمو ج extrait mou, obtenu par Cuis- 
 
 
 son, 149. 
 
 
 ا 2 س 
-déeostion, 19.‏ ,(مغالی .۶) مغلی 
+déeostion, 19. ,(مغالی .۶) مغلی 
 2 
-cerveau, 104.‏ ,قىم الدمأع 
+cerveau, 104. ,قىم الدمأع 
 بے 
 
 
-conjonctive, 102.‏ ,ملم 
+conjonctive, 102. ,ملم 
 2 
 
 
 lyn, Iypémanie, 106. 
 
 
-inflammation, 69.‏ ,نار 
+inflammation, 69. ,نار 
 
-stole, 9.‏ ,(نواسیر ۔P)‏ ناسو ر 
+stole, 9. ,(نواسیر ۔P) ناسو ر 
 
 -آ ,تبات الشعر فی غير موضعد 
-plantation anormale des cheveux,‏ 
+plantation anormale des cheveux, 
 
 
 asyméirie eapillajre, 90. : 
@@ -10358,7 +10358,7 @@ asyméirie eapillajre, 90. :
 
 
 رم 
-tumeur, 63, 65, 61, 68,‏ «(اورام )P.‏ ورم 
+tumeur, 63, 65, 61, 68, «(اورام )P. ورم 
 
 
 69, 92, 93, 95, 102, 112, 114, 415 
@@ -10371,7 +10371,7 @@ tumeur, 63, 65, 61, 68,‏ «(اورام )P.‏ ورم
 
 
 129, 137. 
-الطحال الصلتب‎ tyg, tumêéfaction 
+الطحال الصلتب tyg, tumêéfaction 
 scléreuse de la rate, hypertrophie 
 
 
@@ -10389,18 +10389,18 @@ seléreuse du foie, hypertrophie hé-
 patique, cırrhose hypertrophique, 
 E 
 
-aise cap‏ ,و رډد رقیق شعری 
-laire, 131.‏ 
+aise cap ,و رډد رقیق شعری 
+laire, 131. 
 
 
-trouble mental, 406, 107.‏ ,وسّواس 
+trouble mental, 406, 107. ,وسّواس 
 
 
 ^ 
 ت 
 
 
-sécheresse (des corps et des‏ ,ییوسه 
+sécheresse (des corps et des ,ییوسه 
 
 
 médıcaments}, 4161. 
@@ -10409,7 +10409,7 @@ médıcaments}, 4161.
 INDEX 
 
 
-hacks de fro-‏ ,(ھرائىس .) هريسة 
+hacks de fro- ,(ھرائىس .) هريسة 
 
 
 ment cuit et de viande, 149. 
@@ -10418,23 +10418,23 @@ ment cuit et de viande, 149.
 2 
 
 
-palndime, 142.‏ ,و بء قى 
+palndime, 142. ,و بء قى 
 
 اط6 ,وبآء جحدث عر الاد الراكدة 
-démie cause par I'absorption d'eaux‏ 
-stagnantes, 141.‏ 
+démie cause par I'absorption d'eaux 
+stagnantes, 141. 
 
-otalgie, 93.‏ «وجع ادن 
+otalgie, 93. «وجع ادن 
 
-ce, 2.‏ اophaە‏ ,و جع الراس 
+ce, 2. اophaە ,و جع الراس 
 
-g>-g, névralgie inter-‏ الشر اسیيی 
-costale, 131.‏ 
+g>-g, névralgie inter- الشر اسیيی 
+costale, 131. 
 
-courba ture, 136.‏ ,وچ يىمeممسپ‏ الاعیاء 
+courba ture, 136. ,وچ يىمeممسپ الاعیاء 
 
-névralgie du nerf‏ ,۾->g‏ عرق السا 
-seıatique, 136.‏ 
+névralgie du nerf ,۾->g عرق السا 
+seıatique, 136. 
 
 ,وجع ھی العضّل جی نجس العا 
 
@@ -10443,7 +10443,7 @@ entéralgıe, entérite, 136.
 
 
 . 2 
-نعو المعاصل‎ aa. g, arthropathie, 135. رفانت اصعر‎ ictère, jaunisse, 117. 
+نعو المعاصل aa. g, arthropathie, 135. رفانت اصعر ictère, jaunisse, 117. 
 
 
 INDEX BIBLIOGRAPHIQUE 
@@ -10458,7 +10458,7 @@ Beaussier, du Cange, Diefenbach, Freund, Foreellini, etc,
 duite en français par E. Fagnan (Alger, Jourdan, 1893, 
 in-8). 
 
-‘Abderrezzaq El-Jezê’irî. — feef er-rumûz (janرل| ,)کشی‎ 
+‘Abderrezzaq El-Jezê’irî. — feef er-rumûz (janرل| ,)کشی 
 texte arabe (Alger, Ahmed ben Murad Et-Terkt et frère, 
 1832 H., in-8, lithographie). 
 
@@ -10525,7 +10525,7 @@ par les Drs Barthélemy et A. Cholson (Paris, Massor,
 , 1883, i-8). 
 
 
-Fagnan (E.). — Bayano ’-Moghrih ( ,(یہان المعر‎ 1b Adar, 
+Fagnan (E.). — Bayano ’-Moghrih ( ,(یہان المعر 1b Adar, 
 traduction française (Alger, Fontana, 1901, in-8). ` 
 
 Fernelius (D" J.).— Medici antiqui, Grazct, Latini et Arabes qui 
@@ -10582,17 +10582,17 @@ Houdas (O). — V. Berthelot et Houdas.
 
 
 Ibn Abî Osaybi'a. — ‘ÛUyiûn el-anbd ft tabaqdt el attbbd’ 
-,(عیوت کانیآء می طبغات کاطماء)‎ مubاie‎ au aire, ù Pim- 
+,(عیوت کانیآء می طبغات کاطماء) مubاie au aire, ù Pim- 
 primerie de Mustafa Efendi Wahbi, par Imru ’l-Qays ibn 
 Tahhan, 1299 H. (1882 C.) [Cette édition a élé reproduite 
 par August Müller, ù Kaenigsberg, en 1884. } 
 
-Ibn El-Abbãar. — L£-JMu jam ,(اجم)‎ texte arabe publié par 
+Ibn El-Abbãar. — L£-JMu jam ,(اجم) texte arabe publié par 
 Codera sous le titre d’ Al-Mocham (Madrid, Joseph de 
 Rojas, 1886, in-8). 
 
-—  fitdb et-tekmilaû (i Kitûb esş-şilڂ‎ بفاۈlتکل (كتاب التكملة‎ 
-,الصى33(‎ publié par Codera sous le titre de « CGomple- 
+—  fitdb et-tekmilaû (i Kitûb esş-şilڂ بفاۈlتکل (كتاب التكملة 
+,الصى33( publié par Codera sous le titre de « CGomple- 
 mentum libri Assilah » (Madrid, Joseph de Rojas, 1837, 
 et Miguel Romero, 1839, in-8). 
 
@@ -10603,7 +10603,7 @@ Leyde, n° 331.
 196 INDEX 
 
 
-Ibn Kallikên. — Kiıdb wafaydt el-a'yûn ,(كتاب وعيات كاعيان(‎ 
+Ibn Kallikên. — Kiıdb wafaydt el-a'yûn ,(كتاب وعيات كاعيان( 
 édition Wüstenfeld (Göttingen, Dauerlich, 1835, in-8), 
 
 
@@ -10662,11 +10662,11 @@ Kaiserltichen Academie der Wissenschaften in Wien
 INDEX 191 
 
 
-Die hebrGĞischen Handschriften der Königiichen flof-und‏ س 
-Staatsbibliothek in Müùnchen (Munich, 1875, in-4).‏ 
-Die hebrĞischen Uebersetzungen des Mittelalters, und die‏ 
-Juden als Dolmetscher (Berlin, Kommissionsverlag des‏ 
-bibliographischen Bureaus, 1893, in-8).‏ 
+Die hebrGĞischen Handschriften der Königiichen flof-und س 
+Staatsbibliothek in Müùnchen (Munich, 1875, in-4). 
+Die hebrĞischen Uebersetzungen des Mittelalters, und die 
+Juden als Dolmetscher (Berlin, Kommissionsverlag des 
+bibliographischen Bureaus, 1893, in-8). 
 
 
 Wiüstenfeld (Ferdinand). — Geschichte der arabischen Aerzle 
@@ -10691,17 +10691,17 @@ V, suprd Arnold de Villeneuve.
 —  Bibliothèque de FEscurial, Ms, n° 344 [ancien 839] 
 (fonds arabe) : Tedkirèa d’Abû ’l-‘Alè’. 
 
-Bibliothèque nationale, Ms. n° 2113 (fonds arabe) :‏ س 
-1n Abi Oşaybi‏ ,عون افباء 
+Bibliothèque nationale, Ms. n° 2113 (fonds arabe) : س 
+1n Abi Oşaybi ,عون افباء 
 
 ~ Bibliothèque nationale, Ms. n 2{14 (fonds arabe) : 
-,عون کاذیاء‎ 1b Abi Oşaybi 
+,عون کاذیاء 1b Abi Oşaybi 
 
 . Bibliothèque nationale, Ms. n° 2959 (fonds arabe) : 
-,کقاںی اکافقصاد‎ Avena. 
+,کقاںی اکافقصاد Avena. 
 
-Bibliotheque nationale, Ms. n° 2960 (fonds arabe) :‏ س 
-Diverses euvres dJ’ Avenzoar et de son père Abû ’1-‘Ala’.‏ 
+Bibliotheque nationale, Ms. n° 2960 (fonds arabe) : س 
+Diverses euvres dJ’ Avenzoar et de son père Abû ’1-‘Ala’. 
 
 — Bibliothèque nationale, Ms. n° 6948 (fonds latin) : Tra- 
 dueclion }atine du Teysir par Jean de Capoue. 
@@ -10724,9 +10724,9 @@ conjunctiva.
 .مام 
 
 c'est le synonyme du participe. 
-.ەر‎ 
+.ەر 
 
-us‏ ر 
+us ر 
 
 : .حمس ع 
 
@@ -10735,8 +10735,8 @@ amygdalite.
 
 Au leu de : 
 in-4, 
-تة‎ 
-,الغولنے‎ 
+تة 
+,الغولنے 
 insenpsibilıté gustative, 
 conunctiva, 
 
@@ -10748,7 +10748,7 @@ c'est le participe,
 
 
 ,سکىس ء۶ 
-amydalite,‏ 
+amydalite, 
 
 
 note 2, 
@@ -10774,11 +10774,11 @@ TABLE DES MATIERES
 
 
 Pages 
-INTRODUCTION. ., . 2 و‎ 1 
-CHAPITRE Î, — Les E d' E س‎ 9 
+INTRODUCTION. ., . 2 و 1 
+CHAPITRE Î, — Les E d' E س 9 
 CHAPITRE II, —~ [ba vie d@Avenzoar . . . . 2. 23 
 CuarıTRE III]. — Les ceuvres dQ’ Avenzoar E 41 
-CUHAPITRE IV, — Le Kirtdb e بک‎ 4 53 
+CUHAPITRE IV, — Le Kirtdb e بک 4 53 
 CHAPITRE V. — Le Teysir. . . ALM 4S 15 
 CHAPITRE VI. — Le Kitdb el-ardiyû. . . 145 
 CuapITRE VII. — Le style et la philoso pliiê êd alê 
@@ -10786,7 +10786,7 @@ dAvenzoar. . . . su, 55
 CONCLUSION . . . . | e Û. a E * 107 
 Innex Î. . u, 169 
 Inox Î . .. o 109 
-Iinpex JH. . ,. 1 .ا و و ا‎ 93 
+Iinpex JH. . ,. 1 .ا و و ا 93 
 ERRATA. . . |, A n, 4098 
 
 
